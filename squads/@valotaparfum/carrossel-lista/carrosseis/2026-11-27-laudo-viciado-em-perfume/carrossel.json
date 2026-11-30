@@ -1,0 +1,24 @@
+{
+  "capa": {
+    "tag": "RESULTADO DO EXAME",
+    "grande": "VICIADO",
+    "fino": "em perfume",
+    "carimbo_topo": "RESULTADO",
+    "carimbo": "POSITIVO",
+    "apoio": "São 7 sintomas.\nSe você tiver 4, *não tem cura.*"
+  },
+  "sintomas": [
+    {"titulo": "Cheira o próprio pulso escondido.", "apoio": "No ônibus, na reunião, na fila do banco.", "n": 1, "nivel": "Leve"},
+    {"titulo": "Prateleira cheia e *nada* pra usar.", "apoio": "E ainda sai atrasado testando três.", "n": 2, "nivel": "Moderada"},
+    {"titulo": "Segue estranho no mercado.", "apoio": "Só pra sentir o rastro de novo.", "n": 2, "nivel": "Moderada"},
+    {"titulo": "Escolhe o perfume *antes* da roupa.", "apoio": "A roupa que lute pra combinar.", "n": 3, "nivel": "Alta"},
+    {"titulo": "Na Black Friday, era \"só um\".", "apoio": "O carrinho fechou com *quatro*.", "n": 4, "nivel": "Alta"},
+    {"titulo": "Guarda até o frasco *vazio*.", "apoio": "Porque é bonito, ué.", "n": 4, "nivel": "Grave"},
+    {"titulo": "Te elogiam e você dá uma *aula*.", "apoio": "Saída, fundo, fixação…\nela só queria o nome.", "n": 5, "nivel": "Sem cura"}
+  ],
+  "final": {
+    "rot": "Diagnóstico confirmado",
+    "titulo": "Manda pro amigo que tem *todos* os sintomas.",
+    "apoio": "E segue a Valota Parfum pra mais dicas e achados de perfumaria."
+  }
+}

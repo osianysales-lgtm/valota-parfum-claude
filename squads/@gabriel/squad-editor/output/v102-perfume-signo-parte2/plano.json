@@ -1,0 +1,210 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v102 PERFUME DO SIGNO PARTE 2",
+  "referencia": "Reel @la.utileria Dd2oG7goD5z ('Perfume según tu signo', parte 1 com 4 signos), em português, narração · parte 2 com os outros 8 signos (pesquisa própria, 4 árabes + 4 grifes)",
+  "legenda": {
+    "usar": true,
+    "destaque": "nomes de perfume e marca em âmbar",
+    "palavras_chave": [
+      "Liquid Brun",
+      "French Avenue",
+      "Althaïr",
+      "Prada L'Homme",
+      "Terre d'Hermès",
+      "Hawas",
+      "Rasasi",
+      "Sauvage",
+      "Dior",
+      "Phantom",
+      "Rabanne",
+      "Club de Nuit Sillage",
+      "Armaf",
+      "Silver Mountain Water",
+      "Creed",
+      "Club de Nuit Intense Man",
+      "Aventus",
+      "Valota Parfum"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 7.75,
+      "fala": "Na parte um eu mostrei que…",
+      "ideia": "chamada",
+      "layout": "cheia",
+      "visual": "PARTE 2 · SEU PERFUME / ENTREGA O / SEU SIGNO + foto do encontro + 7 medalhões + ?",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 5.42
+      }
+    },
+    {
+      "id": "touro",
+      "inicio": 7.75,
+      "fim": 14.03,
+      "fala": "Começando por Touro…",
+      "ideia": "Liquid Brun",
+      "layout": "cheia",
+      "visual": "TOURO + frasco + baunilha bourbon, canela + LEMBRA O ALTHAÏR",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 12.15
+      }
+    },
+    {
+      "id": "cancer",
+      "inicio": 14.03,
+      "fim": 18.87,
+      "fala": "Já o canceriano…",
+      "ideia": "Prada L'Homme",
+      "layout": "cheia",
+      "visual": "CÂNCER + frasco + íris, âmbar + foto do abraço + CHEIRO DE PELE LIMPA",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 17.42
+      }
+    },
+    {
+      "id": "virgem",
+      "inicio": 18.87,
+      "fim": 24.61,
+      "fala": "Agora, Virgem repara…",
+      "ideia": "Terre d'Hermès",
+      "layout": "cheia",
+      "visual": "VIRGEM + frasco + laranja, pimenta, vetiver + ELEGANTE SEM EXAGERO",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 22.89
+      }
+    },
+    {
+      "id": "libra",
+      "inicio": 24.61,
+      "fim": 29.13,
+      "fala": "E o libriano…",
+      "ideia": "Hawas",
+      "layout": "cheia",
+      "visual": "LIBRA + frasco + maçã, canela + MEIO FRESCO, MEIO DOCE",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 27.77
+      }
+    },
+    {
+      "id": "ponte",
+      "inicio": 29.13,
+      "fim": 31.04,
+      "fala": "Só que daqui pra frente…",
+      "ideia": "ponte",
+      "layout": "cheia",
+      "visual": "DAQUI PRA FRENTE / FICA MAIS DIFÍCIL + 4 ✓ e 4 acesos",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 30.47
+      }
+    },
+    {
+      "id": "sagitario",
+      "inicio": 31.04,
+      "fim": 36.31,
+      "fala": "O sagitariano não para quieto…",
+      "ideia": "Sauvage",
+      "layout": "cheia",
+      "visual": "SAGITÁRIO + frasco + bergamota, pimenta + foto do deserto",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 34.73
+      }
+    },
+    {
+      "id": "aquario",
+      "inicio": 36.31,
+      "fim": 40.53,
+      "fala": "Já o aquariano…",
+      "ideia": "Phantom",
+      "layout": "cheia",
+      "visual": "AQUÁRIO + frasco + lavanda, limão + O FRASCO É UM ROBÔ",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 39.26
+      }
+    },
+    {
+      "id": "peixes",
+      "inicio": 40.53,
+      "fim": 46.6,
+      "fala": "E Peixes…",
+      "ideia": "CDN Sillage",
+      "layout": "cheia",
+      "visual": "PEIXES + frasco + fresquinho + LEMBRA O SILVER MOUNTAIN WATER",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 44.78
+      }
+    },
+    {
+      "id": "capricornio",
+      "inicio": 46.6,
+      "fim": 54.05,
+      "fala": "Mas o mais perigoso ficou pro final…",
+      "ideia": "CDN Intense Man escondido",
+      "layout": "cheia",
+      "visual": "O MAIS PERIGOSO + frasco borrado com ? → CAPRICÓRNIO + revelação + LEMBRA O AVENTUS",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 51.81
+      }
+    },
+    {
+      "id": "final",
+      "inicio": 54.05,
+      "fim": 58.83,
+      "fala": "Então, se ela sentir esse no encontro…",
+      "ideia": "a volta",
+      "layout": "cheia",
+      "visual": "foto do encontro + frasco + ELA NÃO ADIVINHOU / SENTIU CHEIRO DE / DINHEIRO",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 57.4
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 58.83,
+      "fim": 66.94,
+      "fala": "Salva esse vídeo pra não esquecer…",
+      "ideia": "CTA salva + segue",
+      "layout": "cheia",
+      "visual": "SALVA PRA NÃO ESQUECER + pergunta + SEGUE A VALOTA PARFUM + 8 frascos + assinatura",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 64.51
+      }
+    }
+  ],
+  "encerramento": "SALVA PRA NÃO ESQUECER + SEGUE A VALOTA PARFUM + assinatura VALOTA PARFUM @valotaparfum",
+  "audio": {
+    "narracao": "narracao_175.wav",
+    "efeitos": "spray no 1º quadro, whoosh nas trocas, pop nos frascos e notas, flash nas fotos, brilho no LEMBRA O, ding no segue"
+  },
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-11-28T21:46:05.193Z",
+    "nota": "Osiany 28/11: roteiro 'manda bala' + voz aprovada com 'manda bala' (montar os dois vídeos)",
+    "impressao": "1047bb5b8f5b2b54"
+  }
+}

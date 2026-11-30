@@ -1,0 +1,3 @@
+prompt: bathroom shower turning on, water spraying from shower head onto tiles, short and clean
+duracao: 2
+fonte: ElevenLabs Sound Effects (eleven_text_to_sound_v2)

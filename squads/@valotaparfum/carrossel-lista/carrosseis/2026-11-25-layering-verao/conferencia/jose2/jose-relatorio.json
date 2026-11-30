@@ -1,0 +1,55 @@
+[
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/9am.png",
+  "largura": 387,
+  "altura": 917,
+  "halo_pct": 4,
+  "problemas": []
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/mil.png",
+  "largura": 550,
+  "altura": 878,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/fak.png",
+  "largura": 569,
+  "altura": 951,
+  "halo_pct": 5,
+  "problemas": []
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/man.png",
+  "largura": 564,
+  "altura": 796,
+  "halo_pct": 1,
+  "problemas": []
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/yt.png",
+  "largura": 419,
+  "altura": 957,
+  "halo_pct": 9,
+  "problemas": []
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/may.png",
+  "largura": 389,
+  "altura": 999,
+  "halo_pct": 40,
+  "problemas": [
+   "possível halo branco na borda (40% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ },
+ {
+  "arquivo": "/Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-lista/carrosseis/2026-11-25-layering-verao/frascos/cdnw.png",
+  "largura": 444,
+  "altura": 785,
+  "halo_pct": 44,
+  "problemas": [
+   "possível halo branco na borda (44% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ }
+]

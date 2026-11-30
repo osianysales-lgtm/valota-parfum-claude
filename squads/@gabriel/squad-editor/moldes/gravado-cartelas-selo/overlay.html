@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Mont;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900}
+@font-face{font-family:Mont;font-style:italic;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-Italic-VariableFont_wght.ttf');font-weight:100 900}
+@font-face{font-family:Anton;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@gabriel/squad-editor/marcas/valota-parfum/arquivos/Anton-Regular.ttf')}
+@font-face{font-family:Figtree;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@gabriel/squad-editor/marcas/valota-parfum/arquivos/Figtree.ttf');font-weight:300 900}
+@font-face{font-family:Bodoni;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@gabriel/squad-editor/marcas/valota-parfum/arquivos/BodoniModa.ttf');font-weight:400 900}
+:root{--pet:#0A1F23;--bege:#F2E8D8;--ambar:#D49A4E;--amarelo:#FFC93C}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+.el{position:absolute;opacity:0;will-change:transform,opacity}
+/* cartela petróleo, discreta */
+.card{left:50%;top:200px;transform:translateX(-50%);background:rgba(10,31,35,.84);border:1px solid rgba(212,154,78,.5);
+  border-radius:22px;padding:26px 46px 28px;text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.18);box-sizing:border-box;white-space:nowrap}
+.rot{font:600 17px Mont;letter-spacing:.42em;color:var(--ambar);text-transform:uppercase;margin-left:.42em}
+.fio{width:40px;height:1px;background:var(--ambar);margin:16px auto;opacity:.9}
+.fonte{font:400 14px Mont;letter-spacing:.3em;color:rgba(242,232,216,.5);margin-top:14px;text-transform:uppercase;margin-left:.3em}
+/* capa */
+.nome{font:300 46px/1 Mont;letter-spacing:.46em;margin-left:.46em;color:var(--bege);margin-top:12px}
+.perg{font:italic 300 25px Mont;letter-spacing:.04em;color:rgba(242,232,216,.88)}
+/* preço */
+.preco{font:300 74px/1 Mont;color:var(--bege);margin-top:12px;letter-spacing:.02em}
+.preco small{font:400 28px Mont;vertical-align:.95em;margin-right:8px;color:var(--ambar)}
+/* cta */
+.cta1{font:600 38px/1.1 Mont;letter-spacing:.14em;margin-left:.14em;color:var(--bege);margin-top:14px}
+.cta2{font:italic 300 25px Mont;color:rgba(242,232,216,.88);margin-top:8px}
+/* fotos das notas */
+.fotos{display:flex;justify-content:center;gap:22px;margin-top:2px}
+.ft{width:150px;text-align:center;opacity:0}
+.ft .im{width:150px;height:150px;border-radius:18px;background:#fff center/cover no-repeat;box-shadow:0 0 0 1px rgba(212,154,78,.55),0 8px 20px rgba(0,0,0,.28)}
+.ft .nm{font:500 21px/1.2 Mont;color:var(--bege);margin-top:12px;white-space:normal}
+/* selo */
+#selo{left:770px;top:340px;width:240px;height:240px;filter:drop-shadow(0 10px 22px rgba(0,0,0,.28))}
+/* legenda */
+#leg{position:absolute;left:70px;right:70px;top:1400px;text-align:center;font:700 54px/1.18 Mont;color:#fff;letter-spacing:.005em;
+  text-shadow:0 0 2px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.55),0 4px 24px rgba(0,0,0,.6)}
+#leg b{color:var(--ambar);font-weight:800}
+</style></head><body>
+
+<div id="capa" class="el card">
+  <div class="rot">Lattafa</div>
+  <div class="nome">DYNASTY</div>
+  <div class="fio"></div>
+  <div class="perg">vale o frasco?</div>
+</div>
+
+<div id="nota" class="el card">
+  <div class="rot" id="nrot"></div>
+  <div class="fio"></div>
+  <div class="fotos" id="nfotos"></div>
+  <div class="fonte" id="nfonte">notas · Fragrantica</div>
+</div>
+
+<div id="tag" class="el card">
+  <div class="rot" id="trot"></div>
+  <div class="nome" id="ttxt" style="font-size:40px;letter-spacing:.34em;margin-left:.34em"></div>
+  <div class="fio"></div>
+  <div class="perg" id="tsub"></div>
+</div>
+
+<div id="preco" class="el card">
+  <div class="rot">Paguei na oferta do grupo</div>
+  <div class="preco"><small>R$</small>134</div>
+</div>
+
+<div id="cta" class="el card">
+  <div class="rot">Perfume original, preço bom</div>
+  <div class="cta1">ENTRA NO MEU GRUPO</div>
+  <div class="cta2">o link tá na bio</div>
+  <div class="fio"></div>
+  <div class="rot">Segue a Valota Parfum</div>
+</div>
+
+<svg id="selo" class="el" viewBox="0 0 300 300">
+  <defs>
+    <path id="arcTop" d="M 30,150 A 120,120 0 0 1 270,150"/>
+    <path id="arcBot" d="M 24,150 A 126,126 0 0 0 276,150"/>
+  </defs>
+  <circle cx="150" cy="150" r="147" fill="#FFC93C"/>
+  <circle cx="150" cy="150" r="139" fill="none" stroke="#0A1F23" stroke-width="5"/>
+  <circle cx="150" cy="150" r="103" fill="none" stroke="#0A1F23" stroke-width="2.5"/>
+  <text font-family="Figtree" font-weight="800" font-size="19" letter-spacing="3.2" fill="#0A1F23" text-anchor="middle">
+    <textPath href="#arcTop" startOffset="50%">VALOTA PARFUM</textPath></text>
+  <text font-family="Figtree" font-weight="800" font-size="15.5" letter-spacing="2.4" fill="#0A1F23" text-anchor="middle">
+    <textPath href="#arcBot" startOffset="50%">NA PELE, NÃO NO HYPE</textPath></text>
+  <circle cx="29" cy="150" r="4" fill="#0A1F23"/><circle cx="271" cy="150" r="4" fill="#0A1F23"/>
+  <text x="150" y="112" font-family="Bodoni" font-weight="700" font-size="34" fill="#0A1F23" text-anchor="middle">V</text>
+  <text x="150" y="146" font-family="Anton" font-size="31" letter-spacing="2" fill="#0A1F23" text-anchor="middle">VALE O</text>
+  <text x="150" y="200" font-family="Anton" font-size="56" letter-spacing="1" fill="#0A1F23" text-anchor="middle">FRASCO</text>
+</svg>
+
+<div id="leg"></div>
+
+<script>
+let TL = null;
+const $ = id => document.getElementById(id);
+const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+const back = x => { x = Math.max(0, Math.min(1, x)); const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+function env(t, s, e, tin = .4, tout = .3) {
+  if (t < s || t >= e) return null;
+  const a = s === 0 ? 1 : (t - s) / tin, b = (e - t) / tout;
+  return { op: Math.min(1, ease(a), ease(b)), p: s === 0 ? 1 : Math.min(1, a), anim: a < 1 || b < 1 };
+}
+window.render = function (t) {
+  const key = [];
+  ['capa', 'nota', 'tag', 'preco', 'cta', 'selo'].forEach(id => { $(id).style.opacity = 0; });
+  for (const [k, ev] of TL.ev.entries()) {
+    const v = env(t, ev.s, ev.e, ev.tipo === 'selo' ? .35 : .45);
+    if (!v) continue;
+    const el = $(ev.tipo);
+    el.style.opacity = v.op;
+    if (ev.tipo === 'selo') el.style.transform = `rotate(-8deg) scale(${1.35 - .35 * back(v.p)})`;
+    else el.style.transform = `translateX(-50%) translateY(${(1 - ease(v.p)) * 20}px)`;
+    if (ev.tipo === 'tag') { $('trot').textContent = ev.rot; $('ttxt').textContent = ev.txt; $('tsub').textContent = ev.sub; }
+    if (ev.tipo === 'nota') {
+      if ($('nota').dataset.k !== String(k)) {
+        $('nota').dataset.k = k; $('nrot').textContent = ev.rot;
+        $('nfotos').innerHTML = ev.fotos.map(f => `<div class="ft"><div class="im" style="background-image:url('notas/${f[0]}.jpg')"></div><div class="nm">${f[1].includes(' ') ? f[1] : `<span style="white-space:nowrap">${f[1]}</span>`}</div></div>`).join('');
+      }
+      $('nfonte').style.display = ev.fonte ? 'block' : 'none';
+      // cada foto entra quando ela fala a nota
+      [...$('nfotos').children].forEach((d, j) => {
+        const t0 = Math.max(ev.s, ev.fotos[j][2] - 0.12), q = ease((t - t0) / .4);
+        d.style.opacity = .28 + .72 * q; d.style.transform = `scale(${.94 + .06 * q})`; d.style.filter = `saturate(${.3 + .7 * q})`;
+        if (t >= t0 && t - t0 < .4) key.push('f' + j + ':' + Math.round(t * 30));
+        else key.push('f' + j + (t >= t0 ? '1' : '0'));
+      });
+    }
+    key.push(k + ':' + (v.anim ? Math.round(t * 30) : 'h'));
+  }
+  const c = TL.cap.find(c => t >= c.s && t < c.e);
+  $('leg').innerHTML = c ? c.html : '';
+  key.push('c' + (c ? c.s : '-'));
+  return key.join('|');
+};
+window.setTL = tl => { TL = tl; return document.fonts.ready.then(() => document.fonts.size); };
+</script>
+</body></html>

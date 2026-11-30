@@ -1,0 +1,542 @@
+{
+  "fonte": "elevenlabs",
+  "voz": "Osiany Sales v2",
+  "voice_id": "LajrwgPkHCxzLCvnEwi7",
+  "palavras": [
+    {
+      "word": "Esse",
+      "start": 0,
+      "end": 0.418
+    },
+    {
+      "word": "é",
+      "start": 0.441,
+      "end": 0.464
+    },
+    {
+      "word": "o",
+      "start": 0.511,
+      "end": 0.534
+    },
+    {
+      "word": "perfume",
+      "start": 0.58,
+      "end": 0.964
+    },
+    {
+      "word": "original.",
+      "start": 0.998,
+      "end": 1.718
+    },
+    {
+      "word": "Esse",
+      "start": 1.904,
+      "end": 2.148
+    },
+    {
+      "word": "aqui",
+      "start": 2.171,
+      "end": 2.31
+    },
+    {
+      "word": "é",
+      "start": 2.345,
+      "end": 2.368
+    },
+    {
+      "word": "uma",
+      "start": 2.403,
+      "end": 2.543
+    },
+    {
+      "word": "boa",
+      "start": 2.589,
+      "end": 2.81
+    },
+    {
+      "word": "versão",
+      "start": 2.844,
+      "end": 3.297
+    },
+    {
+      "word": "acessível.",
+      "start": 3.332,
+      "end": 4.18
+    },
+    {
+      "word": "E",
+      "start": 4.586,
+      "end": 4.714
+    },
+    {
+      "word": "esse",
+      "start": 4.795,
+      "end": 4.899
+    },
+    {
+      "word": "aqui,",
+      "start": 4.923,
+      "end": 5.132
+    },
+    {
+      "word": "com",
+      "start": 5.166,
+      "end": 5.329
+    },
+    {
+      "word": "certeza,",
+      "start": 5.375,
+      "end": 5.805
+    },
+    {
+      "word": "é",
+      "start": 5.991,
+      "end": 6.06
+    },
+    {
+      "word": "a",
+      "start": 6.118,
+      "end": 6.142
+    },
+    {
+      "word": "melhor",
+      "start": 6.2,
+      "end": 6.49
+    },
+    {
+      "word": "versão",
+      "start": 6.548,
+      "end": 6.896
+    },
+    {
+      "word": "acessível.",
+      "start": 6.931,
+      "end": 7.581
+    },
+    {
+      "word": "Perfume",
+      "start": 7.767,
+      "end": 8.278
+    },
+    {
+      "word": "original.",
+      "start": 8.301,
+      "end": 9.021
+    },
+    {
+      "word": "Ó,",
+      "start": 9.485,
+      "end": 9.764
+    },
+    {
+      "word": "versão",
+      "start": 9.81,
+      "end": 10.147
+    },
+    {
+      "word": "acessível,",
+      "start": 10.182,
+      "end": 10.913
+    },
+    {
+      "word": "uma",
+      "start": 10.96,
+      "end": 11.134
+    },
+    {
+      "word": "boa",
+      "start": 11.192,
+      "end": 11.378
+    },
+    {
+      "word": "versão",
+      "start": 11.413,
+      "end": 11.749
+    },
+    {
+      "word": "acessível.",
+      "start": 11.773,
+      "end": 12.434
+    },
+    {
+      "word": "Mas",
+      "start": 12.771,
+      "end": 13.003
+    },
+    {
+      "word": "essa",
+      "start": 13.131,
+      "end": 13.317
+    },
+    {
+      "word": "aqui,",
+      "start": 13.34,
+      "end": 13.619
+    },
+    {
+      "word": "gente,",
+      "start": 13.642,
+      "end": 13.967
+    },
+    {
+      "word": "não",
+      "start": 13.99,
+      "end": 14.118
+    },
+    {
+      "word": "tem",
+      "start": 14.176,
+      "end": 14.327
+    },
+    {
+      "word": "como,",
+      "start": 14.42,
+      "end": 14.779
+    },
+    {
+      "word": "é",
+      "start": 14.861,
+      "end": 14.93
+    },
+    {
+      "word": "a",
+      "start": 14.965,
+      "end": 14.988
+    },
+    {
+      "word": "melhor",
+      "start": 15.034,
+      "end": 15.302
+    },
+    {
+      "word": "versão",
+      "start": 15.36,
+      "end": 15.661
+    },
+    {
+      "word": "acessível.",
+      "start": 15.685,
+      "end": 16.416
+    },
+    {
+      "word": "Calma,",
+      "start": 16.753,
+      "end": 17.182
+    },
+    {
+      "word": "calma,",
+      "start": 17.206,
+      "end": 17.565
+    },
+    {
+      "word": "calma,",
+      "start": 17.589,
+      "end": 17.902
+    },
+    {
+      "word": "calma.",
+      "start": 17.925,
+      "end": 18.25
+    },
+    {
+      "word": "Se",
+      "start": 18.274,
+      "end": 18.332
+    },
+    {
+      "word": "você",
+      "start": 18.378,
+      "end": 18.552
+    },
+    {
+      "word": "gostou",
+      "start": 18.634,
+      "end": 18.889
+    },
+    {
+      "word": "desse",
+      "start": 18.935,
+      "end": 19.121
+    },
+    {
+      "word": "formato",
+      "start": 19.168,
+      "end": 19.644
+    },
+    {
+      "word": "de",
+      "start": 19.702,
+      "end": 19.771
+    },
+    {
+      "word": "vídeo,",
+      "start": 19.818,
+      "end": 20.166
+    },
+    {
+      "word": "curte",
+      "start": 20.201,
+      "end": 20.549
+    },
+    {
+      "word": "aqui",
+      "start": 20.584,
+      "end": 20.932
+    },
+    {
+      "word": "e",
+      "start": 21.269,
+      "end": 21.432
+    },
+    {
+      "word": "salva",
+      "start": 21.501,
+      "end": 21.78
+    },
+    {
+      "word": "pra",
+      "start": 21.826,
+      "end": 21.942
+    },
+    {
+      "word": "consultar",
+      "start": 21.989,
+      "end": 22.511
+    },
+    {
+      "word": "depois.",
+      "start": 22.569,
+      "end": 23.301
+    },
+    {
+      "word": "Vamos",
+      "start": 23.521,
+      "end": 23.765
+    },
+    {
+      "word": "lá.",
+      "start": 23.788,
+      "end": 24.16
+    },
+    {
+      "word": "Perfume",
+      "start": 24.346,
+      "end": 24.833
+    },
+    {
+      "word": "original.",
+      "start": 24.868,
+      "end": 25.53
+    },
+    {
+      "word": "Não",
+      "start": 25.867,
+      "end": 26.018
+    },
+    {
+      "word": "tem",
+      "start": 26.064,
+      "end": 26.18
+    },
+    {
+      "word": "como",
+      "start": 26.227,
+      "end": 26.447
+    },
+    {
+      "word": "não",
+      "start": 26.494,
+      "end": 26.621
+    },
+    {
+      "word": "amar",
+      "start": 26.644,
+      "end": 26.865
+    },
+    {
+      "word": "isso",
+      "start": 26.9,
+      "end": 27.062
+    },
+    {
+      "word": "aqui,",
+      "start": 27.086,
+      "end": 27.492
+    },
+    {
+      "word": "né,",
+      "start": 27.62,
+      "end": 27.829
+    },
+    {
+      "word": "gente.",
+      "start": 27.864,
+      "end": 28.223
+    },
+    {
+      "word": "Que",
+      "start": 28.247,
+      "end": 28.328
+    },
+    {
+      "word": "perfumaço.",
+      "start": 28.386,
+      "end": 29.152
+    },
+    {
+      "word": "Ó,",
+      "start": 29.559,
+      "end": 29.965
+    },
+    {
+      "word": "versão",
+      "start": 30.301,
+      "end": 30.673
+    },
+    {
+      "word": "acessível,",
+      "start": 30.708,
+      "end": 31.427
+    },
+    {
+      "word": "uma",
+      "start": 31.497,
+      "end": 31.671
+    },
+    {
+      "word": "boa",
+      "start": 31.718,
+      "end": 31.903
+    },
+    {
+      "word": "versão",
+      "start": 31.938,
+      "end": 32.275
+    },
+    {
+      "word": "acessível.",
+      "start": 32.298,
+      "end": 33.053
+    },
+    {
+      "word": "Mas",
+      "start": 33.39,
+      "end": 33.575
+    },
+    {
+      "word": "essa",
+      "start": 33.645,
+      "end": 33.784
+    },
+    {
+      "word": "aqui",
+      "start": 33.807,
+      "end": 33.982
+    },
+    {
+      "word": "é",
+      "start": 34.028,
+      "end": 34.051
+    },
+    {
+      "word": "a",
+      "start": 34.075,
+      "end": 34.098
+    },
+    {
+      "word": "melhor",
+      "start": 34.156,
+      "end": 34.434
+    },
+    {
+      "word": "versão",
+      "start": 34.492,
+      "end": 34.829
+    },
+    {
+      "word": "acessível.",
+      "start": 34.864,
+      "end": 35.468
+    },
+    {
+      "word": "Perfume",
+      "start": 35.503,
+      "end": 35.897
+    },
+    {
+      "word": "original,",
+      "start": 35.921,
+      "end": 36.501
+    },
+    {
+      "word": "versão",
+      "start": 36.547,
+      "end": 36.896
+    },
+    {
+      "word": "acessível,",
+      "start": 36.919,
+      "end": 37.592
+    },
+    {
+      "word": "muito",
+      "start": 37.639,
+      "end": 37.975
+    },
+    {
+      "word": "boa.",
+      "start": 38.034,
+      "end": 38.521
+    },
+    {
+      "word": "Mas",
+      "start": 39.253,
+      "end": 39.427
+    },
+    {
+      "word": "essa",
+      "start": 39.485,
+      "end": 39.636
+    },
+    {
+      "word": "aqui",
+      "start": 39.659,
+      "end": 39.845
+    },
+    {
+      "word": "é",
+      "start": 39.88,
+      "end": 39.903
+    },
+    {
+      "word": "a",
+      "start": 39.938,
+      "end": 39.961
+    },
+    {
+      "word": "melhor",
+      "start": 40.019,
+      "end": 40.297
+    },
+    {
+      "word": "versão",
+      "start": 40.356,
+      "end": 40.704
+    },
+    {
+      "word": "acessível",
+      "start": 40.727,
+      "end": 41.273
+    },
+    {
+      "word": "de",
+      "start": 41.319,
+      "end": 41.4
+    },
+    {
+      "word": "todas.",
+      "start": 41.458,
+      "end": 42.352
+    }
+  ]
+}

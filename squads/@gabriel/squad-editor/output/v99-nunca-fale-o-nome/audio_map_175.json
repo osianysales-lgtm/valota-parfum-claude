@@ -1,0 +1,143 @@
+{
+ "narracao": {
+  "file": "narracao_175.wav",
+  "volume": 1
+ },
+ "sfx": [
+  {
+   "file": "../../biblioteca_audio/efeitos/spray_perfume.mp3",
+   "t": 0.0,
+   "volume": 0.32
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 3.816,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 4.985,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 5.625,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 7.397,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 8.947,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/caixa_registradora.mp3",
+   "t": 11.015,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/flash_camera.mp3",
+   "t": 6.355,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 13.16,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 13.714,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 16.964,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 18.851,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/caixa_registradora.mp3",
+   "t": 21.29,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 15.028,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 15.685,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 15.917,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 22.483,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 23.289,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 23.945,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 24.551,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 25.287,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/flash_camera.mp3",
+   "t": 25.824,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 27.435,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/riser_curto.mp3",
+   "t": 29.102,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/plim_brilho_magico.mp3",
+   "t": 30.002,
+   "volume": 0.32
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 30.966,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_notificacao.mp3",
+   "t": 32.051,
+   "volume": 0.3
+  }
+ ]
+}

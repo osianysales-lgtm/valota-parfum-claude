@@ -1,0 +1,131 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v101 PERFUME DO SIGNO PARTE 1",
+  "referencia": "Reel @la.utileria Dd2oG7goD5z ('Perfume según tu signo', parte 1 com 4 signos), em português, narração",
+  "legenda": {
+    "usar": true,
+    "destaque": "nomes de perfume e marca em âmbar",
+    "palavras_chave": [
+      "Le Male Elixir",
+      "Jean Paul Gaultier",
+      "King",
+      "Bharara",
+      "Musamam Black Intense",
+      "Lattafa",
+      "Born in Roma Coral Fantasy",
+      "Valentino",
+      "Valota Parfum"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 7.03,
+      "fala": "Imagina ela perguntando o seu signo no primeiro encontro…",
+      "ideia": "chamada",
+      "layout": "cheia",
+      "visual": "PARTE 1 · SEU PERFUME / ENTREGA O / SEU SIGNO + foto do encontro + 4 medalhões",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 4.92
+      }
+    },
+    {
+      "id": "escorpiao",
+      "inicio": 7.03,
+      "fim": 14.47,
+      "fala": "Começando por Escorpião…",
+      "ideia": "Le Male Elixir",
+      "layout": "cheia",
+      "visual": "ESCORPIÃO + traço + frasco + lavanda, mel, baunilha + INTENSO E DIFÍCIL DE ESQUECER",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 12.24
+      }
+    },
+    {
+      "id": "leao",
+      "inicio": 14.47,
+      "fim": 19.64,
+      "fala": "Já o leonino não nasceu pra passar despercebido…",
+      "ideia": "Bharara King",
+      "layout": "cheia",
+      "visual": "LEÃO + foto do leão + frasco + laranja, frutas, âmbar",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 18.09
+      }
+    },
+    {
+      "id": "aries",
+      "inicio": 19.64,
+      "fim": 27.85,
+      "fala": "E o ariano nem pergunta…",
+      "ideia": "Musamam Black Intense",
+      "layout": "cheia",
+      "visual": "ÁRIES + frasco + lavanda, noz-moscada + FORTE, DIRETO",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 25.39
+      }
+    },
+    {
+      "id": "gemeos",
+      "inicio": 27.85,
+      "fim": 34.72,
+      "fala": "Agora, o geminiano…",
+      "ideia": "Coral Fantasy",
+      "layout": "cheia",
+      "visual": "GÊMEOS + frasco + maçã, sálvia, tabaco + VERSÁTIL",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 32.66
+      }
+    },
+    {
+      "id": "prox",
+      "inicio": 34.72,
+      "fim": 39.29,
+      "fala": "E se o seu signo não apareceu…",
+      "ideia": "parte 2",
+      "layout": "cheia",
+      "visual": "OS OUTROS 8 SIGNOS / SAEM NA PARTE 2 / NO PRÓXIMO VÍDEO + 7 medalhões + ? (cheiro de dinheiro)",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 37.92
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 39.29,
+      "fim": 44.33,
+      "fala": "Segue a Valota Parfum…",
+      "ideia": "CTA seguir",
+      "layout": "cheia",
+      "visual": "4 medalhões + SEGUE A VALOTA PARFUM + 4 frascos + assinatura",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 42.82
+      }
+    }
+  ],
+  "encerramento": "SEGUE A VALOTA PARFUM + assinatura VALOTA PARFUM @valotaparfum",
+  "audio": {
+    "narracao": "narracao_175.wav",
+    "efeitos": "spray no 1º quadro, whoosh nas trocas, pop nos frascos e notas, flash nas fotos, brilho no LEMBRA O, ding no segue"
+  },
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-11-28T21:45:57.714Z",
+    "nota": "Osiany 28/11: roteiro 'manda bala' + voz aprovada com 'manda bala' (montar os dois vídeos)",
+    "impressao": "9771fce13a4adc24"
+  }
+}

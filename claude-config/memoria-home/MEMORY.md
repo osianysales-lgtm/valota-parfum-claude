@@ -1,0 +1,41 @@
+- [Direção de arte do Instagram Valota](valota-instagram-direcao-de-arte.md) — sempre checar últimas 9 publicações + cadência Petróleo & Âmbar antes de criar capa
+- [Tipografia de posts e vídeos](tipografia-posts-videos.md) — usar Montserrat (ExtraBold, Regular, Light/Thin) + Gotham em todo post/vídeo novo
+- [Nome sempre "Valota Parfum"](nome-valota-parfum.md) — ESCRITO sempre "Valota Parfum" (tela, legenda, tudo); FALADO "Valota Parfã" (só na voz)
+- [Controle de conteúdo 6 posts/dia](valota-parfum-controle-conteudo.md) — sistema local em Documentos + plano 10/11–09/12/2026, como usar e dados do TikTok
+- [PADRÃO de carrossel estilo tweet](valota-carrossel-tweet.md) — template + estrutura de copy aprovados; pedir print das 3 últimas publicações antes de gerar
+- [Não cortar quando cheira/mostra perfume](video-nao-cortar-cheirando-perfume.md) — conferir quadros de todo trecho removido antes de montar
+- [Vídeo gravado sem espelhar](video-sem-espelhar.md) — nunca hflip nos vídeos dela, manter orientação original
+- [Formato dos vídeos de avatar](video-avatar-formato.md) — avatar pequeno em card embaixo (v13/v14), osianyreal + voz ElevenLabs, squad-editor
+- [Sempre mostrar o nome do arquivo](sempre-mostrar-nome-arquivo.md) — escrever nome exato + pasta de todo arquivo entregue, pra ela pesquisar
+- [Modelo "Que perfume é esse?"](modelo-que-perfume-e-esse.md) — vídeo que MAIS viralizou; virou vencedores.md no squad de copy; registrar todo novo vencedor lá
+- [Roteiro sempre com o squad](roteiro-sempre-com-squad.md) — todo roteiro passa por Lara/Nina/Otto e toda legenda pelo Téo; direto sai genérico e é reprovado
+- [Moldes de vídeo em pasta própria](moldes-video-pasta-propria.md) — ela apaga outputs por falta de espaço; moldes ficam em squad-editor/moldes/
+- [Vídeo limpo e formal + CTA do grupo](video-estilo-limpo-formal.md) — sem emojis/ícones; frasco+nome+notas; CTA grupo WhatsApp link na bio
+- [Molde NOIR de carrossel (foto da nota)](carrossel-noir-foto-de-nota.md) — gerar_noir.py; capa com sujeito grande acima do texto; fotos do Commons, Unsplash bloqueado
+- [Roteiro sem pedir interação](roteiro-sem-pedir-interacao.md) — nada de "me conta/comenta"; frase-ponte engraçada antes do CTA, nunca corte seco
+- [Narração com fotos reais](video-narracao-fotos-reais.md) — 1–2 fotos de cena em card inclinado (padrão v37), nunca o vídeo todo em fotos
+- [Molde "N% de chance de ser elogiado"](carrossel-chance-elogiado.md) — gerar_chance.py (Harvey 16/11); busca de fotos/frascos via Bing headless
+- [Vídeo de tipos = identificação](video-tipos-identificacao.md) — gancho "existem N tipos… qual é você, vamos descobrir", formato teste, sem cena em volta; legenda: "Qual dos N tipos de pessoas é você?" + tipo ligado ao grupo do WhatsApp, sem dica
+- [Não citar nº de borrifadas](nao-citar-numero-borrifadas.md) — "de duas a quatro" é polêmico; só "não adianta borrifar até sentir"
+- [Aprovar a voz antes do vídeo](aprovar-voz-antes-do-video.md) — mandar o MP3 da voz e esperar o ok dela antes de montar/renderizar
+- [Voz sempre no padrão](voz-sempre-padrao.md) — tools/voz.js inteiro, ajustes do config, nunca em blocos; voz reprovada = apagar sem backup
+- [Revisar arte antes de entregar](arte-revisar-antes-de-entregar.md) — conferir tudo em zoom; nada de vai-e-volta; foto ruim de produto = pedir foto real logo
+- [Molde "Eu sei" (carro)](carrossel-eu-sei.md) — gerar_eusei.py; capa Raleway + "Eu sei" Poppins creme em arco; 3:4
+- [Molde MELHOR · ACESSÍVEL · ORIGINAL](molde-melhor-acessivel-original.md) — v48: trios com mãozinha, narração petróleo, sem legenda corrida, CTA só no meio
+- [Molde O MELHOR DOS 3 com mão na mesa](molde-melhor-dos-3-mao-mesa.md) — v49: mão real (Gemini) coloca frascos, sem música, card do perfil sem seguidores; prompt de IA sempre na resposta final
+- [Molde cena repetida + frases](molde-cena-repetida-frases.md) — v66 "Quero um perfume…": clipe 1 s repetido, Montserrat ExtraBold branca + contorno preto grosso, SEM música
+- [Capa legível no feed + sem 'testei'](capa-legivel-no-feed.md) — chamada grande no miolo 3:4 (y 240–1680), prévia feed34.png; nunca 'testei' copiado da referência
+- [Molde APRESENTADOR DE TELÃO](molde-apresentador-telao.md) — avatar no canto + telão só com imagem real (prints da pesquisa, fotos oficiais); máscara da cadeira em limpar_cadeira.js
+- [Legenda desde o 1º quadro](legenda-desde-o-inicio.md) — inclusive na capa/gancho (caixinha escura opaca); quem assiste sem som pula se não tiver
+- [Molde BOM x SURREAL](molde-bom-vs-surreal.md) — gerar_surreal.py: capa 8 frascos + bom|inspiração|surreal, bege/petróleo, destaque amarelo em caixa petróleo
+- [Legenda sem citar carrossel](legenda-sem-citar-carrossel.md) — nunca "carrossel/slides/passa os slides" na legenda; falar do perfume e da pessoa
+- [Baixar vídeo do TikTok de referência](baixar-video-tiktok-referencia.md) — yt-dlp falha (certificado); puppeteer + faster-whisper com numpy funcionam
+- [Molde LAUDO (exame olfativo, pouco texto)](carrossel-laudo.md) — gerar_laudo.py: número vazado + medidor de gravidade; pra quando ela pedir moderno e sem textão
+- [Molde ICEBERG (v98)](molde-iceberg-narracao.md) — iceberg 7 níveis, câmera desce, '?' no fundo; ref com 'parte 2' vira vídeo único ~250 palavras; IG baixa com tools/baixar_instagram.js
+- [Molde GRAVADO cartelas + selo (v100)](molde-gravado-cartelas-selo.md) — review gravada: cartelas petróleo clean, fotos das notas Fragrantica (o.ID.jpg), selo VALE O FRASCO 1x (~7 s) no "vale o frasco", legenda em y 1400
+- [Molde FALA QUE É (v99)](molde-fala-que-e.md) — "não fala que é o árabe, fala que é a grife", 3º escondido; frascos Fragrantica por curl; pronúncias de marca
+- [Série perfume de cada signo](serie-perfume-por-signo.md) — v101/v102 (28/11), molde narracao-signos-petroleo; ela é de Touro, Liquid Brun no lugar do Khamrah
+- [Molde NOTAS (guia de notas)](carrossel-notas-guia.md) — gerar_notas.py: foto real da nota + 6 frascos Fragrantica com nome; WebSearch allowed_domains fragrantica; estampa vazada = recortar-por-borda
+- [Recortes passam pela Lupa](recortes-lupa-revisao.md) — fonte oficial + recorte_fino.py + zoom no petróleo; nunca crédito escrito na foto
+- [Molde CADA UM NA SUA HORA (v103)](molde-cada-um-na-sua-hora.md) — família por horário: letreiro de aeroporto + cenários SVG na paleta; frascos da loja oficial (Shopify), notas da Fragrantica via Playwright
+- [v104 árabes que não saem no banho](v104-arabes-nao-saem-no-banho.md) — molde narracao-ranking-creme (ranking 4→1 creme); Hawas Black, Vulcan Feu, Asad Elixir, Liquid Brun; IG logado via cópia do perfil

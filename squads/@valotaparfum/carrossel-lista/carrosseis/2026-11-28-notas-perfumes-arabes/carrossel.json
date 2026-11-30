@@ -1,0 +1,230 @@
+{
+  "capa": {
+    "pre": "Escolha seu árabe",
+    "grande": "PELA",
+    "destaque": "NOTA",
+    "apoio": "5 notas e *os árabes que têm cada uma.*",
+    "frascos": [
+      "hawas-black.png",
+      "marwa.png",
+      "odyssey-limoni.png",
+      "vulcan-feu.png",
+      "fakhar-black.png",
+      "cdn-milestone.png",
+      "pacific-aura.png"
+    ],
+    "fundo": "fundos/frutado-topo.jpg",
+    "pos_fundo": "20% 50%"
+  },
+  "notas": [
+    {
+      "nome": "Bergamota",
+      "desc": "Cítrica e um pouco amarga: o frescor *com cara de caro.*",
+      "foto": "fundos/bergamota-topo.jpg",
+      "pos": "center 45%",
+      "frascos": [
+        [
+          "hawas-black.png",
+          "Hawas Black",
+          "Rasasi"
+        ],
+        [
+          "marwa.png",
+          "Marwa",
+          "Arabiyat Prestige"
+        ],
+        [
+          "cdn-sillage.png",
+          "Club de Nuit Sillage",
+          "Armaf"
+        ],
+        [
+          "gos-full-house.png",
+          "Game of Spades\nFull House",
+          "Jo Milano"
+        ],
+        [
+          "dynasty.png",
+          "Dynasty",
+          "Lattafa"
+        ],
+        [
+          "cdn-urban-elixir.png",
+          "Club de Nuit Urban Elixir",
+          "Armaf"
+        ]
+      ],
+      "fundo": "fundos/bergamota.jpg",
+      "pos_fundo": "center 30%"
+    },
+    {
+      "nome": "Cítrico",
+      "desc": "Limão, laranja e toranja: *cheiro de banho tomado.*",
+      "foto": "fundos/citrico.jpg",
+      "pos": "center 55%",
+      "frascos": [
+        [
+          "cdnim.png",
+          "Club de Nuit Intense Man",
+          "Armaf"
+        ],
+        [
+          "precieux-1.png",
+          "Club de Nuit Précieux I",
+          "Armaf"
+        ],
+        [
+          "blue-iconic.png",
+          "Club de Nuit Iconic",
+          "Armaf"
+        ],
+        [
+          "odyssey-aqua.png",
+          "Odyssey Aqua",
+          "Armaf"
+        ],
+        [
+          "maahir-legacy.png",
+          "Maahir Legacy",
+          "Lattafa"
+        ],
+        [
+          "odyssey-limoni.png",
+          "Odyssey Limoni",
+          "Armaf"
+        ]
+      ],
+      "fundo": "fundos/citrico-fundo.jpg",
+      "pos_fundo": "center"
+    },
+    {
+      "nome": "Frutado",
+      "desc": "Manga, abacaxi e fruta madura: *doce, suculento e alegre.*",
+      "foto": "fundos/frutado-topo.jpg",
+      "pos": "0% 55%",
+      "pos_bola": "20% 60%",
+      "zoom_bola": "auto 160%",
+      "frascos": [
+        [
+          "vulcan-feu.png",
+          "Vulcan Feu",
+          "French Avenue"
+        ],
+        [
+          "tropical-vibe.png",
+          "Tropical Vibe",
+          "Rayhaan"
+        ],
+        [
+          "hawas-tropical.png",
+          "Hawas Tropical",
+          "Rasasi"
+        ],
+        [
+          "9am-dive.png",
+          "9am Dive",
+          "Afnan"
+        ],
+        [
+          "supremacy-silver.png",
+          "Supremacy Silver",
+          "Afnan"
+        ],
+        [
+          "9pm-rebel.png",
+          "9pm Rebel",
+          "Afnan"
+        ]
+      ],
+      "zoom": "190%",
+      "fundo": "fundos/frutado.jpg",
+      "pos_fundo": "70% 50%",
+      "zoom_fundo": "auto 160%"
+    },
+    {
+      "nome": "Maçã",
+      "desc": "Verde e crocante: a doçura fresca que *agrada todo mundo.*",
+      "foto": "fundos/maca.jpg",
+      "pos": "center 45%",
+      "frascos": [
+        [
+          "fakhar-black.png",
+          "Fakhar Black",
+          "Lattafa"
+        ],
+        [
+          "9pm.png",
+          "9pm",
+          "Afnan"
+        ],
+        [
+          "hawas-ice.png",
+          "Hawas Ice",
+          "Rasasi"
+        ],
+        [
+          "aether.png",
+          "Aether",
+          "French Avenue"
+        ],
+        [
+          "shaghaf-ahmar.png",
+          "Shaghaf Oud Ahmar",
+          "Swiss Arabian"
+        ],
+        [
+          "ramz-gold.png",
+          "Ramz Lattafa Gold",
+          "Lattafa"
+        ]
+      ],
+      "fundo": "fundos/maca-fundo.jpg",
+      "pos_fundo": "center"
+    },
+    {
+      "nome": "Aquático",
+      "desc": "Brisa do mar e pele salgada: *feito pro calor.*",
+      "foto": "fundos/aquatico.jpg",
+      "pos": "center 50%",
+      "frascos": [
+        [
+          "hawas.png",
+          "Hawas for Him",
+          "Rasasi"
+        ],
+        [
+          "hawas-atlantis.png",
+          "Hawas Atlantis",
+          "Rasasi"
+        ],
+        [
+          "cdn-milestone.png",
+          "Club de Nuit Milestone",
+          "Armaf"
+        ],
+        [
+          "pacific-aura.png",
+          "Pacific Aura",
+          "Rayhaan"
+        ],
+        [
+          "bahamas.png",
+          "Odyssey Bahamas",
+          "Armaf"
+        ],
+        [
+          "beach-party.png",
+          "Beach Party",
+          "Armaf"
+        ]
+      ],
+      "fundo": "fundos/aquatico-fundo.jpg",
+      "pos_fundo": "center"
+    }
+  ],
+  "final": {
+    "rot": "Guarda esse guia",
+    "titulo": "Salva pra lembrar na *hora da compra.*",
+    "apoio": "E segue a Valota Parfum pra mais achados de perfumaria."
+  }
+}

@@ -1,0 +1,937 @@
+{
+  "fonte": "elevenlabs",
+  "voz": "Osiany Sales v2",
+  "voice_id": "LajrwgPkHCxzLCvnEwi7",
+  "palavras": [
+    {
+      "word": "Imagina",
+      "start": 0,
+      "end": 0.778
+    },
+    {
+      "word": "ela",
+      "start": 0.836,
+      "end": 1.022
+    },
+    {
+      "word": "perguntando",
+      "start": 1.08,
+      "end": 1.73
+    },
+    {
+      "word": "o",
+      "start": 1.753,
+      "end": 1.776
+    },
+    {
+      "word": "seu",
+      "start": 1.846,
+      "end": 2.043
+    },
+    {
+      "word": "signo",
+      "start": 2.171,
+      "end": 2.717
+    },
+    {
+      "word": "no",
+      "start": 2.775,
+      "end": 2.868
+    },
+    {
+      "word": "primeiro",
+      "start": 2.914,
+      "end": 3.274
+    },
+    {
+      "word": "encontro",
+      "start": 3.297,
+      "end": 4.075
+    },
+    {
+      "word": "e",
+      "start": 4.481,
+      "end": 4.644
+    },
+    {
+      "word": "adivinhando",
+      "start": 4.702,
+      "end": 5.526
+    },
+    {
+      "word": "antes",
+      "start": 5.596,
+      "end": 5.863
+    },
+    {
+      "word": "de",
+      "start": 5.886,
+      "end": 5.933
+    },
+    {
+      "word": "você",
+      "start": 5.979,
+      "end": 6.177
+    },
+    {
+      "word": "responder,",
+      "start": 6.246,
+      "end": 7.036
+    },
+    {
+      "word": "só",
+      "start": 7.442,
+      "end": 7.697
+    },
+    {
+      "word": "pelo",
+      "start": 7.755,
+      "end": 7.988
+    },
+    {
+      "word": "cheiro",
+      "start": 8.046,
+      "end": 8.371
+    },
+    {
+      "word": "do",
+      "start": 8.417,
+      "end": 8.487
+    },
+    {
+      "word": "seu",
+      "start": 8.545,
+      "end": 8.673
+    },
+    {
+      "word": "perfume,",
+      "start": 8.719,
+      "end": 9.323
+    },
+    {
+      "word": "então",
+      "start": 9.369,
+      "end": 9.671
+    },
+    {
+      "word": "bora",
+      "start": 9.718,
+      "end": 9.961
+    },
+    {
+      "word": "descobrir",
+      "start": 9.996,
+      "end": 10.403
+    },
+    {
+      "word": "o",
+      "start": 10.426,
+      "end": 10.449
+    },
+    {
+      "word": "perfume",
+      "start": 10.495,
+      "end": 11.273
+    },
+    {
+      "word": "de",
+      "start": 11.494,
+      "end": 11.633
+    },
+    {
+      "word": "cada",
+      "start": 11.703,
+      "end": 12.04
+    },
+    {
+      "word": "signo.",
+      "start": 12.109,
+      "end": 12.783
+    },
+    {
+      "word": "Começando",
+      "start": 13.421,
+      "end": 14.141
+    },
+    {
+      "word": "por",
+      "start": 14.187,
+      "end": 14.35
+    },
+    {
+      "word": "Escorpião,",
+      "start": 14.396,
+      "end": 15.29
+    },
+    {
+      "word": "que",
+      "start": 15.418,
+      "end": 15.534
+    },
+    {
+      "word": "precisa",
+      "start": 15.581,
+      "end": 16.173
+    },
+    {
+      "word": "que",
+      "start": 16.219,
+      "end": 16.3
+    },
+    {
+      "word": "o",
+      "start": 16.335,
+      "end": 16.358
+    },
+    {
+      "word": "perfume",
+      "start": 16.393,
+      "end": 16.892
+    },
+    {
+      "word": "chegue",
+      "start": 16.927,
+      "end": 17.322
+    },
+    {
+      "word": "antes",
+      "start": 17.38,
+      "end": 17.693
+    },
+    {
+      "word": "dele,",
+      "start": 17.763,
+      "end": 18.227
+    },
+    {
+      "word": "por",
+      "start": 18.32,
+      "end": 18.564
+    },
+    {
+      "word": "isso",
+      "start": 18.645,
+      "end": 19.017
+    },
+    {
+      "word": "é",
+      "start": 19.144,
+      "end": 19.226
+    },
+    {
+      "word": "o",
+      "start": 19.295,
+      "end": 19.319
+    },
+    {
+      "word": "Lê",
+      "start": 19.365,
+      "end": 19.458
+    },
+    {
+      "word": "Méil",
+      "start": 19.539,
+      "end": 19.783
+    },
+    {
+      "word": "Elixír,",
+      "start": 19.911,
+      "end": 20.665
+    },
+    {
+      "word": "da",
+      "start": 20.793,
+      "end": 20.921
+    },
+    {
+      "word": "Jã",
+      "start": 21.048,
+      "end": 21.211
+    },
+    {
+      "word": "Pól",
+      "start": 21.281,
+      "end": 21.432
+    },
+    {
+      "word": "Gotiê,",
+      "start": 21.49,
+      "end": 22.128
+    },
+    {
+      "word": "com",
+      "start": 22.175,
+      "end": 22.326
+    },
+    {
+      "word": "lavanda,",
+      "start": 22.36,
+      "end": 23.011
+    },
+    {
+      "word": "mel",
+      "start": 23.08,
+      "end": 23.324
+    },
+    {
+      "word": "e",
+      "start": 23.37,
+      "end": 23.394
+    },
+    {
+      "word": "baunilha,",
+      "start": 23.452,
+      "end": 24.055
+    },
+    {
+      "word": "intenso",
+      "start": 24.102,
+      "end": 24.891
+    },
+    {
+      "word": "e",
+      "start": 24.961,
+      "end": 25.031
+    },
+    {
+      "word": "difícil",
+      "start": 25.077,
+      "end": 25.553
+    },
+    {
+      "word": "de",
+      "start": 25.576,
+      "end": 25.634
+    },
+    {
+      "word": "esquecer.",
+      "start": 25.658,
+      "end": 26.308
+    },
+    {
+      "word": "Já",
+      "start": 26.842,
+      "end": 27.039
+    },
+    {
+      "word": "o",
+      "start": 27.097,
+      "end": 27.12
+    },
+    {
+      "word": "leonino",
+      "start": 27.155,
+      "end": 27.596
+    },
+    {
+      "word": "não",
+      "start": 27.655,
+      "end": 27.794
+    },
+    {
+      "word": "nasceu",
+      "start": 27.829,
+      "end": 28.27
+    },
+    {
+      "word": "pra",
+      "start": 28.305,
+      "end": 28.421
+    },
+    {
+      "word": "passar",
+      "start": 28.456,
+      "end": 28.723
+    },
+    {
+      "word": "despercebido,",
+      "start": 28.781,
+      "end": 29.779
+    },
+    {
+      "word": "então",
+      "start": 29.814,
+      "end": 30.232
+    },
+    {
+      "word": "vai",
+      "start": 30.267,
+      "end": 30.394
+    },
+    {
+      "word": "de",
+      "start": 30.429,
+      "end": 30.499
+    },
+    {
+      "word": "Kín,",
+      "start": 30.592,
+      "end": 30.929
+    },
+    {
+      "word": "da",
+      "start": 30.975,
+      "end": 31.103
+    },
+    {
+      "word": "Barára,",
+      "start": 31.161,
+      "end": 31.741
+    },
+    {
+      "word": "com",
+      "start": 31.822,
+      "end": 31.985
+    },
+    {
+      "word": "laranja,",
+      "start": 32.031,
+      "end": 32.542
+    },
+    {
+      "word": "frutas",
+      "start": 32.577,
+      "end": 32.949
+    },
+    {
+      "word": "e",
+      "start": 33.018,
+      "end": 33.053
+    },
+    {
+      "word": "âmbar,",
+      "start": 33.122,
+      "end": 33.494
+    },
+    {
+      "word": "um",
+      "start": 33.564,
+      "end": 33.645
+    },
+    {
+      "word": "perfume",
+      "start": 33.691,
+      "end": 34.214
+    },
+    {
+      "word": "que",
+      "start": 34.26,
+      "end": 34.353
+    },
+    {
+      "word": "chama",
+      "start": 34.4,
+      "end": 34.643
+    },
+    {
+      "word": "atenção",
+      "start": 34.667,
+      "end": 35.143
+    },
+    {
+      "word": "de",
+      "start": 35.189,
+      "end": 35.27
+    },
+    {
+      "word": "longe.",
+      "start": 35.328,
+      "end": 35.816
+    },
+    {
+      "word": "E",
+      "start": 35.886,
+      "end": 35.967
+    },
+    {
+      "word": "o",
+      "start": 36.025,
+      "end": 36.048
+    },
+    {
+      "word": "ariano",
+      "start": 36.095,
+      "end": 36.431
+    },
+    {
+      "word": "nem",
+      "start": 36.478,
+      "end": 36.594
+    },
+    {
+      "word": "pergunta",
+      "start": 36.64,
+      "end": 37.058
+    },
+    {
+      "word": "se",
+      "start": 37.093,
+      "end": 37.174
+    },
+    {
+      "word": "pode",
+      "start": 37.221,
+      "end": 37.395
+    },
+    {
+      "word": "chamar",
+      "start": 37.418,
+      "end": 37.662
+    },
+    {
+      "word": "atenção,",
+      "start": 37.72,
+      "end": 38.161
+    },
+    {
+      "word": "porque",
+      "start": 38.184,
+      "end": 38.428
+    },
+    {
+      "word": "já",
+      "start": 38.486,
+      "end": 38.579
+    },
+    {
+      "word": "chega",
+      "start": 38.637,
+      "end": 38.951
+    },
+    {
+      "word": "chamando,",
+      "start": 38.986,
+      "end": 39.578
+    },
+    {
+      "word": "então",
+      "start": 39.833,
+      "end": 40.228
+    },
+    {
+      "word": "o",
+      "start": 40.297,
+      "end": 40.367
+    },
+    {
+      "word": "dele",
+      "start": 40.437,
+      "end": 40.808
+    },
+    {
+      "word": "é",
+      "start": 40.866,
+      "end": 40.936
+    },
+    {
+      "word": "o",
+      "start": 41.006,
+      "end": 41.029
+    },
+    {
+      "word": "Mussámam",
+      "start": 41.064,
+      "end": 41.76
+    },
+    {
+      "word": "Bléc",
+      "start": 41.946,
+      "end": 42.434
+    },
+    {
+      "word": "Intênse,",
+      "start": 42.596,
+      "end": 43.56
+    },
+    {
+      "word": "da",
+      "start": 43.722,
+      "end": 43.862
+    },
+    {
+      "word": "Latáfa,",
+      "start": 43.92,
+      "end": 44.744
+    },
+    {
+      "word": "com",
+      "start": 44.999,
+      "end": 45.162
+    },
+    {
+      "word": "lavanda",
+      "start": 45.197,
+      "end": 45.835
+    },
+    {
+      "word": "e",
+      "start": 45.928,
+      "end": 46.056
+    },
+    {
+      "word": "noz-moscada,",
+      "start": 46.126,
+      "end": 47.054
+    },
+    {
+      "word": "forte,",
+      "start": 47.275,
+      "end": 47.972
+    },
+    {
+      "word": "direto",
+      "start": 48.041,
+      "end": 48.773
+    },
+    {
+      "word": "e",
+      "start": 48.854,
+      "end": 48.935
+    },
+    {
+      "word": "com",
+      "start": 49.005,
+      "end": 49.167
+    },
+    {
+      "word": "muita",
+      "start": 49.191,
+      "end": 49.481
+    },
+    {
+      "word": "presença.",
+      "start": 49.528,
+      "end": 50.132
+    },
+    {
+      "word": "Agora,",
+      "start": 50.863,
+      "end": 51.478
+    },
+    {
+      "word": "o",
+      "start": 51.536,
+      "end": 51.618
+    },
+    {
+      "word": "geminiano,",
+      "start": 51.664,
+      "end": 52.465
+    },
+    {
+      "word": "que",
+      "start": 52.628,
+      "end": 52.709
+    },
+    {
+      "word": "você",
+      "start": 52.755,
+      "end": 52.941
+    },
+    {
+      "word": "nunca",
+      "start": 52.999,
+      "end": 53.231
+    },
+    {
+      "word": "sabe",
+      "start": 53.278,
+      "end": 53.533
+    },
+    {
+      "word": "qual",
+      "start": 53.58,
+      "end": 53.719
+    },
+    {
+      "word": "versão",
+      "start": 53.777,
+      "end": 54.091
+    },
+    {
+      "word": "vai",
+      "start": 54.125,
+      "end": 54.23
+    },
+    {
+      "word": "aparecer,",
+      "start": 54.265,
+      "end": 55.112
+    },
+    {
+      "word": "vai",
+      "start": 55.577,
+      "end": 55.844
+    },
+    {
+      "word": "de",
+      "start": 55.902,
+      "end": 55.971
+    },
+    {
+      "word": "Bórn",
+      "start": 56.053,
+      "end": 56.378
+    },
+    {
+      "word": "in",
+      "start": 56.459,
+      "end": 56.61
+    },
+    {
+      "word": "Rôma",
+      "start": 56.668,
+      "end": 56.97
+    },
+    {
+      "word": "Corál",
+      "start": 57.028,
+      "end": 57.295
+    },
+    {
+      "word": "Fântasi,",
+      "start": 57.365,
+      "end": 58.119
+    },
+    {
+      "word": "da",
+      "start": 58.282,
+      "end": 58.468
+    },
+    {
+      "word": "Valentíno,",
+      "start": 58.537,
+      "end": 59.478
+    },
+    {
+      "word": "com",
+      "start": 59.814,
+      "end": 59.977
+    },
+    {
+      "word": "maçã,",
+      "start": 60.023,
+      "end": 60.546
+    },
+    {
+      "word": "sálvia",
+      "start": 60.615,
+      "end": 61.08
+    },
+    {
+      "word": "e",
+      "start": 61.149,
+      "end": 61.242
+    },
+    {
+      "word": "tabaco,",
+      "start": 61.312,
+      "end": 61.939
+    },
+    {
+      "word": "versátil",
+      "start": 61.985,
+      "end": 62.496
+    },
+    {
+      "word": "pra",
+      "start": 62.543,
+      "end": 62.659
+    },
+    {
+      "word": "qualquer",
+      "start": 62.705,
+      "end": 63.042
+    },
+    {
+      "word": "humor.",
+      "start": 63.077,
+      "end": 63.483
+    },
+    {
+      "word": "E",
+      "start": 63.506,
+      "end": 63.634
+    },
+    {
+      "word": "se",
+      "start": 63.762,
+      "end": 63.82
+    },
+    {
+      "word": "o",
+      "start": 63.855,
+      "end": 63.878
+    },
+    {
+      "word": "seu",
+      "start": 63.924,
+      "end": 64.052
+    },
+    {
+      "word": "signo",
+      "start": 64.11,
+      "end": 64.412
+    },
+    {
+      "word": "não",
+      "start": 64.458,
+      "end": 64.586
+    },
+    {
+      "word": "apareceu,",
+      "start": 64.621,
+      "end": 65.248
+    },
+    {
+      "word": "calma,",
+      "start": 65.376,
+      "end": 66.119
+    },
+    {
+      "word": "que",
+      "start": 66.455,
+      "end": 66.548
+    },
+    {
+      "word": "os",
+      "start": 66.595,
+      "end": 66.664
+    },
+    {
+      "word": "outros",
+      "start": 66.734,
+      "end": 67.001
+    },
+    {
+      "word": "oito",
+      "start": 67.071,
+      "end": 67.314
+    },
+    {
+      "word": "saem",
+      "start": 67.372,
+      "end": 67.651
+    },
+    {
+      "word": "na",
+      "start": 67.674,
+      "end": 67.756
+    },
+    {
+      "word": "parte",
+      "start": 67.814,
+      "end": 68.057
+    },
+    {
+      "word": "dois,",
+      "start": 68.127,
+      "end": 68.603
+    },
+    {
+      "word": "no",
+      "start": 68.661,
+      "end": 68.754
+    },
+    {
+      "word": "próximo",
+      "start": 68.812,
+      "end": 69.149
+    },
+    {
+      "word": "vídeo,",
+      "start": 69.195,
+      "end": 69.59
+    },
+    {
+      "word": "inclusive",
+      "start": 69.927,
+      "end": 70.519
+    },
+    {
+      "word": "o",
+      "start": 70.542,
+      "end": 70.565
+    },
+    {
+      "word": "que",
+      "start": 70.612,
+      "end": 70.681
+    },
+    {
+      "word": "tem",
+      "start": 70.728,
+      "end": 70.867
+    },
+    {
+      "word": "cheiro",
+      "start": 70.913,
+      "end": 71.146
+    },
+    {
+      "word": "de",
+      "start": 71.204,
+      "end": 71.273
+    },
+    {
+      "word": "dinheiro.",
+      "start": 71.331,
+      "end": 71.819
+    },
+    {
+      "word": "Segue",
+      "start": 72.225,
+      "end": 72.597
+    },
+    {
+      "word": "a",
+      "start": 72.62,
+      "end": 72.643
+    },
+    {
+      "word": "Valota",
+      "start": 72.678,
+      "end": 73.003
+    },
+    {
+      "word": "Parfã",
+      "start": 73.05,
+      "end": 73.433
+    },
+    {
+      "word": "pra",
+      "start": 73.479,
+      "end": 73.607
+    },
+    {
+      "word": "mais",
+      "start": 73.665,
+      "end": 73.862
+    },
+    {
+      "word": "dicas",
+      "start": 73.944,
+      "end": 74.466
+    },
+    {
+      "word": "e",
+      "start": 74.652,
+      "end": 74.78
+    },
+    {
+      "word": "achados",
+      "start": 74.838,
+      "end": 75.279
+    },
+    {
+      "word": "de",
+      "start": 75.302,
+      "end": 75.36
+    },
+    {
+      "word": "perfumaria.",
+      "start": 75.43,
+      "end": 76.486
+    }
+  ]
+}

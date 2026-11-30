@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de Conteúdo · Valota Parfum</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pet:#0F2E33; --noite:#0A1F23; --luz:#1A4A52; --creme:#F2E8D8; --ambar:#D49A4E; --amarelo:#FFC93C;
+  --linha:rgba(242,232,216,.14); --suave:rgba(242,232,216,.72);
+  --s-ideia:#7E9396; --s-roteiro:#DCD6E2; --s-produzido:#7DBFB3; --s-agendado:#D49A4E; --s-postado:#B8BC5C;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pet);color:var(--creme);font:400 14px/1.45 Montserrat,"Gotham",system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--noite);border-bottom:1px solid var(--linha);padding:12px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.marca{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.marca small{display:block;font-weight:300;letter-spacing:.02em;text-transform:none;color:var(--suave);font-size:12px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:none;border:1px solid transparent;border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--suave);font-weight:600}
+nav button.on{background:var(--creme);color:var(--noite)}
+nav button:hover:not(.on){border-color:var(--linha);color:var(--creme)}
+.metas{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.meta{background:var(--luz);border-radius:10px;padding:6px 12px;min-width:92px}
+.meta b{display:block;font-size:18px;font-weight:800}
+.meta span{font-size:11px;color:var(--suave)}
+.meta.ok b{color:var(--amarelo)}
+main{padding:20px;max-width:1500px;margin:0 auto}
+h2{font-weight:800;font-size:22px;margin:0 0 4px}
+h3{font-weight:600;font-size:15px;margin:22px 0 10px;color:var(--ambar);text-transform:uppercase;letter-spacing:.08em}
+.sub{color:var(--suave);margin:0 0 16px}
+.barra{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.btn{background:var(--luz);border:1px solid var(--linha);border-radius:8px;padding:7px 12px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--ambar)}
+.btn.prim{background:var(--amarelo);color:var(--noite);border-color:var(--amarelo)}
+.btn.perigo{background:none;border-color:#c0604a;color:#f0a090}
+input,select,textarea{background:var(--noite);border:1px solid var(--linha);border-radius:8px;padding:7px 10px}
+textarea{width:100%;min-height:60px}
+.grade6{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--noite);border:1px solid var(--linha);border-left:5px solid var(--cor,#999);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card.postado{opacity:.78}
+.topo{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.hora{font-weight:800;font-size:16px;margin-right:4px}
+.chip{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:600;color:var(--noite);background:var(--cor,#ccc)}
+.tag{display:inline-block;border:1px solid var(--linha);border-radius:999px;padding:1px 8px;font-size:11px;color:var(--suave)}
+.tag.quente{border-color:var(--amarelo);color:var(--amarelo)}
+.fmt{display:inline-block;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:600;background:var(--creme);color:var(--noite)}
+.fmt.HUM{background:var(--amarelo)}
+.titulo{font-weight:600;font-size:15px}
+.ang{color:var(--suave);font-size:12.5px}
+.mini{font-size:12px;color:var(--suave)}
+.mini b{color:var(--creme);font-weight:600}
+.passos{display:flex;gap:3px}
+.passos button{flex:1;border:none;border-radius:6px;padding:6px 2px;font-size:11px;font-weight:600;cursor:pointer;background:rgba(242,232,216,.08);color:var(--suave)}
+.passos button.feito{background:var(--sc);color:var(--noite)}
+.acoes{display:flex;gap:6px;justify-content:flex-end}
+.link{color:var(--ambar);font-size:12px;text-decoration:none}
+.semana{display:grid;grid-template-columns:repeat(7,minmax(150px,1fr));gap:8px;overflow-x:auto}
+.dia{background:var(--noite);border:1px solid var(--linha);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px;min-height:200px}
+.dia.hoje{border-color:var(--amarelo)}
+.dia h4{margin:0 0 4px;font-size:13px;font-weight:800;cursor:pointer}
+.dia h4 small{font-weight:400;color:var(--suave)}
+.mcard{border-left:4px solid var(--cor);background:var(--pet);border-radius:6px;padding:5px 7px;font-size:11.5px;cursor:pointer;line-height:1.3}
+.mcard:hover{background:var(--luz)}
+.mcard .l1{display:flex;justify-content:space-between;color:var(--suave);font-size:10.5px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sc)}
+.mes{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.mes .cab{font-size:11px;color:var(--suave);text-align:center;text-transform:uppercase;letter-spacing:.08em}
+.cel{background:var(--noite);border:1px solid var(--linha);border-radius:10px;padding:8px;min-height:92px;cursor:pointer}
+.cel:hover{border-color:var(--ambar)}
+.cel.fora{opacity:.25;cursor:default}
+.cel.hoje{border-color:var(--amarelo)}
+.cel .n{font-weight:800}
+.cel .dots{display:flex;gap:3px;margin:6px 0}
+.cel .barras{display:flex;height:6px;border-radius:3px;overflow:hidden}
+.cel .esp{font-size:10.5px;color:var(--amarelo);margin-top:4px;line-height:1.2}
+.kanban{display:grid;grid-template-columns:repeat(5,minmax(200px,1fr));gap:10px;overflow-x:auto}
+.col{background:var(--noite);border-radius:12px;padding:10px;border-top:4px solid var(--sc)}
+.col h4{margin:0 0 8px;display:flex;justify-content:space-between;font-size:13px}
+.col .mcard{margin-bottom:6px;display:block}
+.kmov{display:flex;gap:4px;margin-top:4px}
+.kmov button{flex:1;border:none;border-radius:4px;background:rgba(242,232,216,.1);cursor:pointer;font-size:11px;padding:2px}
+.paineis{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.painel{background:var(--noite);border:1px solid var(--linha);border-radius:12px;padding:14px}
+.painel h4{margin:0 0 10px;font-size:13px;color:var(--ambar);text-transform:uppercase;letter-spacing:.08em}
+.linha{display:grid;grid-template-columns:130px 1fr 64px;gap:8px;align-items:center;margin:5px 0;font-size:12.5px}
+.trilho{height:10px;background:rgba(242,232,216,.08);border-radius:5px;overflow:hidden;position:relative}
+.trilho i{display:block;height:100%;border-radius:5px;background:var(--cor,var(--ambar))}
+.trilho em{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--creme)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--linha);text-align:left;vertical-align:top}
+th{color:var(--suave);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+td.num,th.num{text-align:right}
+tr:hover td{background:rgba(242,232,216,.03)}
+.alerta{background:rgba(255,201,60,.1);border:1px solid var(--amarelo);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.alerta b{color:var(--amarelo)}
+.check{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--linha);cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--amarelo)}
+dialog{background:var(--noite);color:var(--creme);border:1px solid var(--ambar);border-radius:14px;padding:0;width:min(760px,95vw)}
+dialog::backdrop{background:rgba(5,15,18,.7)}
+.form{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--suave)}
+.form .full{grid-column:1/-1}
+.form .met{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.form .met input{width:100%}
+.rod{display:flex;gap:8px;justify-content:space-between;padding:12px 18px;border-top:1px solid var(--linha);flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--amarelo);color:var(--noite);padding:10px 18px;border-radius:999px;font-weight:600;display:none;z-index:50}
+.prog{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:0 0 18px}
+.pbox{background:var(--noite);border:1px solid var(--linha);border-radius:14px;padding:14px 16px}
+.pbox.cheio{border-color:var(--amarelo);background:linear-gradient(135deg,var(--noite),#2a3a1e)}
+.pbox .rot{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--ambar);font-weight:600}
+.pbox .grande{font-size:30px;font-weight:800;line-height:1.1;margin:4px 0}
+.pbox .grande small{font-size:15px;font-weight:400;color:var(--suave)}
+.pbox .falta{font-size:12.5px;color:var(--suave);margin-top:6px}
+.pbox .falta b{color:var(--creme)}
+.pbox.cheio .falta b{color:var(--amarelo)}
+.pbar{height:12px;background:rgba(242,232,216,.08);border-radius:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:var(--amarelo);border-radius:6px;transition:width .3s}
+.feito{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;border:2px solid var(--linha);cursor:pointer;font-weight:800;user-select:none}
+.feito input{width:22px;height:22px;accent-color:var(--amarelo);cursor:pointer;margin:0}
+.feito.on{border-color:var(--amarelo);background:rgba(255,201,60,.12);color:var(--amarelo)}
+.card.postado{opacity:1;border-left-color:var(--amarelo)}
+.card.postado .titulo{text-decoration:line-through;text-decoration-color:rgba(255,201,60,.6);color:var(--suave)}
+.ck{flex:none;width:17px;height:17px;border-radius:5px;border:2px solid var(--suave);display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;cursor:pointer;color:var(--noite)}
+.ck.on{background:var(--amarelo);border-color:var(--amarelo)}
+.mcard.ok{opacity:.6}
+.mcard.ok .txt{text-decoration:line-through}
+.mcard .row{display:flex;gap:6px;align-items:flex-start}
+.cel .placar{font-size:12px;font-weight:800;margin-top:5px}
+.cel.cheio{border-color:var(--amarelo);background:linear-gradient(135deg,var(--noite),#2a3a1e)}
+.cel.cheio .placar{color:var(--amarelo)}
+.ctabox{background:var(--pet);border-radius:10px;padding:9px 11px;font-size:12.5px;display:flex;flex-direction:column;gap:5px}
+.ctabox .lin{display:flex;gap:8px;align-items:flex-start}
+.ctabox .lin span.t{flex:1}
+.ctabox .rotc{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--ambar);font-weight:600}
+.ib{background:none;border:1px solid var(--linha);border-radius:6px;cursor:pointer;padding:1px 6px;font-size:12px;color:var(--suave);flex:none}
+.ib:hover{border-color:var(--amarelo);color:var(--amarelo)}
+.tipo{font-size:10px;font-weight:600;border-radius:4px;padding:1px 6px;background:var(--luz);color:var(--creme);text-transform:uppercase;letter-spacing:.06em;flex:none}
+.tipo.serie{background:var(--amarelo);color:var(--noite)}
+.serieb{background:rgba(255,201,60,.1);border:1px dashed var(--amarelo);border-radius:10px;padding:8px 11px;font-size:12.5px}
+.serieb b{color:var(--amarelo)}
+.serieb a{color:var(--amarelo)}
+.lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.lib .it{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--linha);font-size:13px}
+.lib .it span.t{flex:1}
+.vazio{color:var(--suave);padding:30px;text-align:center;border:1px dashed var(--linha);border-radius:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="marca">Valota Parfum<small>Controle de conteúdo · meta 6 posts/dia</small></div>
+  <nav id="nav"></nav>
+  <div class="metas" id="metas"></div>
+</header>
+<main id="main"></main>
+<div id="offline" style="display:none;position:sticky;top:0;z-index:60;background:#c0604a;color:#fff;padding:12px 20px;font-weight:600;text-align:center">⚠️ O controle está fechado: nada do que você clicar agora está sendo salvo. Abra o app "Controle Valota Parfum" e aperte Cmd + R.</div>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+const S = {config:null, posts:[], view:'hoje', ref:null, prodDias:7, prodFmt:'', resFiltro:'todos'};
+const STATUS = ['ideia','roteiro','produzido','agendado','postado'];
+const ST_NOME = {ideia:'Ideia',roteiro:'Roteiro',produzido:'Produzido',agendado:'Agendado',postado:'Postado'};
+const VIEWS = [['hoje','Hoje'],['semana','Semana'],['mes','Mês'],['producao','Produção'],['banco','Banco de ideias'],['ctas','CTAs e séries'],['resultados','Resultados'],['rotina','Rotina']];
+const DS = ['dom','seg','ter','qua','qui','sex','sáb'];
+const MET = [['tt_views','Views TT'],['ig_views','Views IG'],['curtidas','Curtidas'],['comentarios','Coment.'],['salvos','Salvos'],['compart','Compart.'],['seguidores','Seguid.']];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const addD = (s, n) => { const d = parse(s); d.setDate(d.getDate()+n); return iso(d); };
+const hoje = () => iso(new Date());
+const fmtD = s => { const d = parse(s); return `${DS[d.getDay()]} ${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`; };
+const pil = k => S.config.pilares[k] || {nome:k, cor:'#999'};
+const fmtNome = k => S.config.formatos[k] || k;
+const stCor = s => `var(--s-${s})`;
+const plano = () => S.posts.filter(p => p.data && !(p.tags||[]).includes('historico'));
+const doDia = d => plano().filter(p => p.data === d).sort((a,b) => (a.hora||'').localeCompare(b.hora||'') || a.slot-b.slot);
+const views = p => (Number(p.metricas?.tt_views)||0) + (Number(p.metricas?.ig_views)||0);
+const segunda = s => { const d = parse(s); const w = (d.getDay()+6)%7; d.setDate(d.getDate()-w); return iso(d); };
+
+async function api(metodo, caminho, corpo){
+  let r;
+  try { r = await fetch(caminho, {method:metodo, headers:{'Content-Type':'application/json'}, body: corpo ? JSON.stringify(corpo) : undefined}); }
+  catch(e){ $('#offline').style.display = 'block'; throw new Error('o controle está fechado'); }
+  $('#offline').style.display = 'none';
+  const j = await r.json().catch(() => ({}));
+  if(!r.ok) throw new Error(j.erro || r.statusText);
+  return j;
+}
+window.addEventListener('unhandledrejection', e => { toast('⚠️ Não salvou: ' + (e.reason?.message || e.reason)); });
+setInterval(() => fetch('/api/estado', {method:'HEAD'}).then(() => $('#offline').style.display = 'none').catch(() => $('#offline').style.display = 'block'), 15000);
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = 'none', 2600); }
+
+async function carregar(){
+  const e = await api('GET', '/api/estado');
+  S.config = e.config; S.posts = e.posts;
+  if(!S.ref){
+    const datas = plano().map(p => p.data).sort();
+    const h = hoje();
+    S.ref = (h >= datas[0] && h <= datas[datas.length-1]) ? h : datas[0];
+  }
+  render();
+}
+async function atualizar(id, mud){
+  const p = await api('PUT', `/api/posts/${id}`, mud);
+  const i = S.posts.findIndex(x => x.id === id); S.posts[i] = p;
+  render();
+  return p;
+}
+
+function render(){
+  $('#nav').innerHTML = VIEWS.map(([k,n]) => `<button class="${S.view===k?'on':''}" onclick="ir('${k}')">${n}</button>`).join('');
+  renderMetas();
+  ({ctas:vCtas, hoje:vHoje, semana:vSemana, mes:vMes, producao:vProducao, banco:vBanco, resultados:vResultados, rotina:vRotina})[S.view]();
+}
+function ir(v, ref){ S.view = v; if(ref) S.ref = ref; render(); window.scrollTo(0,0); }
+
+function renderMetas(){
+  const h = hoje(), meta = S.config.meta_dia;
+  const pd = doDia(h).filter(p => p.status === 'postado').length;
+  const seg = segunda(h); const sem = plano().filter(p => p.data >= seg && p.data <= addD(seg,6));
+  const ps = sem.filter(p => p.status === 'postado').length;
+  const pl = plano(); const pm = pl.filter(p => p.status === 'postado').length;
+  let seq = 0, d = doDia(h).filter(p=>p.status==='postado').length >= meta ? h : addD(h,-1);
+  while(doDia(d).filter(p => p.status === 'postado').length >= meta){ seq++; d = addD(d,-1); }
+  const prontos = pl.filter(p => p.data > h && p.data <= addD(h,7) && ['produzido','agendado','postado'].includes(p.status)).length;
+  $('#metas').innerHTML = `
+    <div class="meta ${pd>=meta?'ok':''}"><b>${pd}/${meta}</b><span>feitos hoje</span></div>
+    <div class="meta"><b>${ps}/${sem.length}</b><span>feitos na semana</span></div>
+    <div class="meta"><b>${pm}/${pl.length}</b><span>feitos no mês</span></div>
+    <div class="meta ${prontos>=42?'ok':''}"><b>${prontos}/42</b><span>prontos p/ 7 dias</span></div>
+    <div class="meta ${seq>0?'ok':''}"><b>${seq}🔥</b><span>dias seguidos na meta</span></div>`;
+}
+
+/* ---------- check de feito + progresso dia/semana/mês ---------- */
+const feitos = l => l.filter(p => p.status === 'postado').length;
+async function toggleFeito(id, ok, ev){
+  if(ev) ev.stopPropagation();
+  try { await _toggleFeito(id, ok); } catch(e){ render(); throw e; }
+}
+async function _toggleFeito(id, ok){
+  const p = S.posts.find(x => x.id === id);
+  if(ok && p.status !== 'postado') await atualizar(id, {status:'postado', status_antes:p.status});
+  else if(!ok && p.status === 'postado') await atualizar(id, {status: (p.status_antes && p.status_antes !== 'postado') ? p.status_antes : 'agendado'});
+  const d = doDia(p.data);
+  if(ok && feitos(d) === d.length) toast(`🎉 Dia ${fmtD(p.data)} gabaritado: ${d.length} de ${d.length}!`);
+  else toast(ok ? `Feito! ${feitos(d)} de ${d.length} no dia` : 'Desmarcado');
+}
+function pbox(rotulo, f, t, extra){
+  const falta = t - f, pct = t ? Math.round(f/t*100) : 0;
+  return `<div class="pbox ${t && falta===0?'cheio':''}"><div class="rot">${rotulo}</div>
+    <div class="grande">${f} <small>de ${t} feitos</small></div>
+    <div class="pbar"><i style="width:${pct}%"></i></div>
+    <div class="falta">${t && falta===0 ? '<b>🏆 Gabaritou!</b>' : `Faltam <b>${falta}</b> · ${pct}%`}${extra?` · ${extra}`:''}</div></div>`;
+}
+function progresso(ref){
+  const dia = doDia(ref);
+  const seg = segunda(ref), dom = addD(seg,6);
+  const sem = plano().filter(p => p.data >= seg && p.data <= dom);
+  const pl = plano(); const datas = [...new Set(pl.map(p=>p.data))].sort();
+  const gab = datas.filter(d => { const l = doDia(d); return l.length && feitos(l) === l.length; }).length;
+  const diasSem = [...new Set(sem.map(p=>p.data))];
+  const gabSem = diasSem.filter(d => feitos(doDia(d)) === doDia(d).length).length;
+  return `<div class="prog">
+    ${pbox(`Dia · ${fmtD(ref)}`, feitos(dia), dia.length)}
+    ${pbox(`Semana · ${fmtD(seg)} a ${fmtD(dom)}`, feitos(sem), sem.length, `${gabSem} de ${diasSem.length} dias gabaritados`)}
+    ${pbox(`Mês · ${fmtD(datas[0])} a ${fmtD(datas[datas.length-1])}`, feitos(pl), pl.length, `${gab} de ${datas.length} dias gabaritados`)}
+  </div>`;
+}
+function ck(p){ return `<span class="ck ${p.status==='postado'?'on':''}" title="${p.status==='postado'?'Feito (clique pra desmarcar)':'Marcar como feito'}" onclick="toggleFeito(${p.id}, ${p.status!=='postado'}, event)">${p.status==='postado'?'✓':''}</span>`; }
+
+/* ---------- CTAs ---------- */
+function ocasiao(t){
+  const m = /\b(pra|pro|para|pros|pras)\s+([^():?!.]+)/i.exec(t||'');
+  if(!m) return 'em cada ocasião';
+  const prep = m[1].toLowerCase()==='para' ? 'pra' : m[1].toLowerCase();
+  const oc = m[2].trim().split(/\s+(?:até|que|sem|de manhã|doce|x)\b/)[0].trim();
+  return oc ? `${prep} ${oc}` : 'em cada ocasião';
+}
+function preencher(txt, p){
+  const pf = p.perfumes||[];
+  return txt.replaceAll('{nicho}', pf[0]||'perfume caro').replaceAll('{arabe}', pf[1]||'árabe certo').replaceAll('{ocasiao}', ocasiao(p.titulo)).replaceAll('{quando}', p.serie?.par_quando||'amanhã');
+}
+function opcoesCta(p){
+  const lib = S.config.cta_lib; if(!lib) return [];
+  let l = (lib.ctas[p.pilar]||lib.ctas.COM).map(x=>({tipo:x.tipo, texto:preencher(x.texto,p)}));
+  if(!(p.perfumes||[]).length) l = l.filter((x,i)=>!/perfume caro|árabe certo/.test(x.texto));
+  if(p.serie?.parte===1) l = lib.serie_p1.map(x=>({tipo:'serie', texto:preencher(x,p)})).concat(l);
+  return l;
+}
+async function trocarCta(id){
+  const p = S.posts.find(x=>x.id===id); const l = opcoesCta(p); if(!l.length) return;
+  const i = l.findIndex(x=>x.texto===p.cta); const n = l[(i+1)%l.length];
+  const mud = {cta:n.texto, cta_tipo:n.tipo};
+  if(p.formato==='CAR'){
+    const sl = p.serie?.parte===1 ? S.config.cta_lib.serie_p1_slide.map(x=>preencher(x,p)) : (S.config.cta_lib.slide_final[p.pilar]||[]);
+    if(sl.length){ const j = sl.indexOf(p.cta_slide); mud.cta_slide = sl[(j+1)%sl.length]; }
+  }
+  await atualizar(id, mud); toast('CTA trocado');
+}
+async function copiar(txt){ try{ await navigator.clipboard.writeText(txt); toast('Copiado!'); }catch(e){ toast('Não deu pra copiar'); } }
+function copiarId(id, campo){ const p = S.posts.find(x=>x.id===id); const v = campo.split('.').reduce((o,k)=>o?.[k], p); copiar(v||''); }
+function blocoCta(p){
+  if(!p.cta && !p.cta_slide) return '';
+  return `<div class="ctabox"><div class="rotc">CTA (fala / legenda)</div>
+    <div class="lin"><span class="tipo ${p.cta_tipo==='serie'?'serie':''}">${esc(p.cta_tipo||'cta')}</span><span class="t">${esc(p.cta)}</span><button class="ib" title="Copiar" onclick="copiarId(${p.id},'cta')">📋</button><button class="ib" title="Trocar por outro CTA" onclick="trocarCta(${p.id})">🔄</button></div>
+    ${p.formato==='CAR' && p.cta_slide?`<div class="rotc">Último slide</div><div class="lin"><span class="t">${esc(p.cta_slide)}</span><button class="ib" onclick="copiarId(${p.id},'cta_slide')">📋</button></div>`:''}</div>`;
+}
+function blocoSerie(p){
+  const se = p.serie; if(!se) return '';
+  const par = S.posts.find(x=>x.id===se.par);
+  const onde = par && par.data ? `<a href="#" onclick="ir('hoje','${par.data}');return false">${fmtD(par.data)} às ${esc(par.hora)}</a>` : '(sem data)';
+  return `<div class="serieb"><b>${esc(se.nome)} · Parte ${se.parte} de 2</b> · ${se.parte===1?'continua':'a Parte 1 saiu'} ${onde}
+    ${se.gancho?`<div style="margin-top:4px"><b>Abertura:</b> "${esc(se.gancho)}" <button class="ib" onclick="copiarId(${p.id},'serie.gancho')">📋</button></div>`:''}
+    <div style="margin-top:4px"><b>Legenda:</b> ${esc(se.legenda)} <button class="ib" onclick="copiarId(${p.id},'serie.legenda')">📋</button></div>
+    ${se.parte===1 && par && par.status==='ideia'?'<div style="margin-top:4px">⚠️ A Parte 2 ainda está em Ideia: produza junto com esta.</div>':''}</div>`;
+}
+
+function passos(p){
+  return `<div class="passos">${STATUS.map((s,i) => `<button class="${STATUS.indexOf(p.status)>=i?'feito':''}" style="--sc:${stCor(s)}" onclick="atualizar(${p.id},{status:'${s}'})" title="Marcar como ${ST_NOME[s]}">${ST_NOME[s]}</button>`).join('')}</div>`;
+}
+function tags(p){ return (p.tags||[]).map(t => `<span class="tag ${['black-friday','especial','roteiro-pronto','reaproveitar-tiktok'].includes(t)?'quente':''}">${esc(t)}</span>`).join(' '); }
+function card(p){
+  const pc = pil(p.pilar);
+  return `<div class="card ${p.status}" style="--cor:${pc.cor}">
+    <div class="topo"><span class="hora">${esc(p.hora)}</span><span class="fmt ${p.formato}">${fmtNome(p.formato)}</span><span class="chip" style="--cor:${pc.cor}">${esc(pc.nome)}</span><span class="tag">${esc(p.plataforma)}</span></div>
+    <div class="titulo">${esc(p.titulo)}</div>
+    ${p.angulo?`<div class="ang">${esc(p.angulo)}</div>`:''}
+    <div class="mini">Capa: <b>${esc(p.capa||'—')}</b></div>
+    ${blocoSerie(p)}
+    ${blocoCta(p)}
+    ${p.roteiro?`<div class="mini">Roteiro: <b>${esc(p.roteiro.split('/').pop())}</b></div>`:''}
+    ${(p.tags||[]).length?`<div>${tags(p)}</div>`:''}
+    <label class="feito ${p.status==='postado'?'on':''}"><input type="checkbox" ${p.status==='postado'?'checked':''} onchange="toggleFeito(${p.id}, this.checked)"> ${p.status==='postado'?'Feito ✓':'Marcar como feito'}</label>
+    ${passos(p)}
+    <div class="acoes">${p.status==='postado'?`<span class="mini">${views(p)?views(p)+' views':'lançar métricas →'}</span>`:''}<button class="btn" onclick="editar(${p.id})">Abrir</button></div>
+  </div>`;
+}
+
+/* ---------------- HOJE ---------------- */
+function vHoje(){
+  const d = S.ref, lista = doDia(d), h = hoje();
+  const atras = plano().filter(p => p.data < h && p.status !== 'postado');
+  const amanha = doDia(addD(h,1)).filter(p => !['produzido','agendado','postado'].includes(p.status));
+  const feita = (S.config.rotina_feita||{})[d] || [];
+  $('#main').innerHTML = `
+    <div class="barra">
+      <button class="btn" onclick="ir('hoje','${addD(d,-1)}')">◀</button>
+      <input type="date" value="${d}" onchange="ir('hoje',this.value)">
+      <button class="btn" onclick="ir('hoje','${addD(d,1)}')">▶</button>
+      <button class="btn" onclick="ir('hoje','${h}')">Hoje</button>
+    </div>
+    <h2>${fmtD(d)}${d===h?' · hoje':''}</h2>
+    <p class="sub">Marque "feito" quando o post estiver no ar. ${lista.filter(p=>p.status==='agendado').length} agendado(s) esperando.</p>
+    ${progresso(d)}
+    ${atras.length?`<div class="alerta"><b>${atras.length} post(s) de dias anteriores não marcados como postados.</b> Se já foram, marque. Se não, mova pro Banco ou reagende. <button class="btn" onclick="ir('producao')">Ver fila</button></div>`:''}
+    ${d===h && amanha.length?`<div class="alerta"><b>Amanhã tem ${amanha.length} post(s) ainda sem produzir.</b> ${amanha.map(p=>esc(p.hora+' '+fmtNome(p.formato))).join(' · ')}</div>`:''}
+    ${lista.length?`<div class="grade6">${lista.map(card).join('')}</div>`:'<div class="vazio">Nada planejado nesse dia.</div>'}
+    <h3>Rotina do dia</h3>
+    <div class="painel">${S.config.rotina_dia.map((t,i)=>`<label class="check"><input type="checkbox" ${feita.includes(i)?'checked':''} onchange="marcarRotina('${d}',${i},this.checked)"> ${esc(t)}</label>`).join('')}</div>`;
+}
+async function marcarRotina(d, i, ok){
+  const rf = S.config.rotina_feita || {}; const l = new Set(rf[d] || []);
+  ok ? l.add(i) : l.delete(i); rf[d] = [...l];
+  S.config = await api('POST', '/api/config', {rotina_feita: rf}); renderMetas();
+}
+
+/* ---------------- SEMANA ---------------- */
+function vSemana(){
+  const seg = segunda(S.ref), h = hoje();
+  const dias = [...Array(7)].map((_,i) => addD(seg,i));
+  const sem = plano().filter(p => p.data >= seg && p.data <= dias[6]);
+  const hp = S.config.horas_producao;
+  const porFmt = {}; sem.forEach(p => porFmt[p.formato] = (porFmt[p.formato]||0)+1);
+  const faltaFmt = {}; sem.filter(p=>['ideia','roteiro'].includes(p.status)).forEach(p => faltaFmt[p.formato] = (faltaFmt[p.formato]||0)+1);
+  const horas = Object.entries(faltaFmt).reduce((s,[f,n]) => s + n*(hp[f]||0.5), 0);
+  const porSt = {}; sem.forEach(p => porSt[p.status] = (porSt[p.status]||0)+1);
+  $('#main').innerHTML = `
+    <div class="barra">
+      <button class="btn" onclick="ir('semana','${addD(seg,-7)}')">◀ semana</button>
+      <button class="btn" onclick="ir('semana','${h}')">Esta semana</button>
+      <button class="btn" onclick="ir('semana','${addD(seg,7)}')">semana ▶</button>
+    </div>
+    <h2>Semana de ${fmtD(seg)} a ${fmtD(dias[6])}</h2>
+    <p class="sub">Clique no quadradinho pra marcar como feito. Clique no post pra abrir, ou no dia pra ver os 6 cards.</p>
+    ${progresso(S.ref < seg || S.ref > dias[6] ? seg : S.ref)}
+    <div class="semana">${dias.map(d => `<div class="dia ${d===h?'hoje':''}"><h4 onclick="ir('hoje','${d}')">${fmtD(d)} <small>${feitos(doDia(d))} de ${doDia(d).length} feitos${doDia(d).length && feitos(doDia(d))===doDia(d).length?' 🏆':''}</small></h4>
+      ${doDia(d).map(p => `<div class="mcard ${p.status==='postado'?'ok':''}" style="--cor:${pil(p.pilar).cor}" onclick="editar(${p.id})"><div class="l1"><span>${esc(p.hora)} · ${fmtNome(p.formato)}</span><span class="dot" style="--sc:${stCor(p.status)}" title="${p.status}"></span></div><div class="row">${ck(p)}<span class="txt">${p.serie?`<b style="color:var(--amarelo)">P${p.serie.parte}</b> `:''}${esc(p.titulo)}</span></div></div>`).join('')}</div>`).join('')}</div>
+    <h3>Produção da semana</h3>
+    <div class="paineis">
+      <div class="painel"><h4>O que produzir</h4>
+        ${Object.keys(S.config.formatos).map(f => `<div class="linha"><span>${fmtNome(f)}</span><div class="trilho"><i style="width:${(porFmt[f]||0)/Math.max(1,sem.length)*100}%"></i></div><span class="num">${faltaFmt[f]||0} de ${porFmt[f]||0}</span></div>`).join('')}
+        <p class="mini">Faltam produzir ≈ <b>${horas.toFixed(1)} h</b> de trabalho (estimativa por formato).</p></div>
+      <div class="painel"><h4>Status</h4>
+        ${STATUS.map(s => `<div class="linha"><span><span class="dot" style="--sc:${stCor(s)}"></span> ${ST_NOME[s]}</span><div class="trilho"><i style="--cor:${stCor(s)};width:${(porSt[s]||0)/Math.max(1,sem.length)*100}%"></i></div><span class="num">${porSt[s]||0}</span></div>`).join('')}</div>
+      <div class="painel"><h4>Gravações (você na câmera)</h4>
+        ${sem.filter(p=>p.formato==='HUM').map(p=>`<div class="mcard" style="--cor:${pil(p.pilar).cor};margin-bottom:6px" onclick="editar(${p.id})"><div class="l1"><span>posta ${fmtD(p.data)} · grave ${fmtD(addD(p.data,-1))}</span><span class="dot" style="--sc:${stCor(p.status)}"></span></div>${esc(p.titulo)}</div>`).join('') || '<p class="mini">Nenhum humanizado nesta semana.</p>'}</div>
+    </div>`;
+}
+
+/* ---------------- MÊS ---------------- */
+function vMes(){
+  const datas = plano().map(p=>p.data).sort(); const h = hoje();
+  const ini = segunda(datas[0]); const fim = datas[datas.length-1];
+  const cels = []; for(let d = ini; d <= fim || parse(d).getDay() !== 1; d = addD(d,1)) cels.push(d);
+  const pl = plano(); const tot = pl.length;
+  const porP = {}; pl.forEach(p => porP[p.pilar] = (porP[p.pilar]||0)+1);
+  const porF = {}; pl.forEach(p => porF[p.formato] = (porF[p.formato]||0)+1);
+  $('#main').innerHTML = `<h2>Plano de ${fmtD(datas[0])} a ${fmtD(fim)}</h2><p class="sub">${tot} posts · cada bolinha é um post (cor = status) · a barra mostra os pilares do dia · dia com borda amarela = gabaritado.</p>
+    ${progresso(h >= datas[0] && h <= fim ? h : datas[0])}
+    <div class="mes">${['seg','ter','qua','qui','sex','sáb','dom'].map(x=>`<div class="cab">${x}</div>`).join('')}
+    ${cels.map(d => { const l = doDia(d); if(!l.length) return `<div class="cel fora"><span class="n">${parse(d).getDate()}</span></div>`;
+      const esp = l.flatMap(p=>p.tags||[]).find(t=>['black-friday','melhores-do-mes','melhores-do-ano','refazer-paleta','reaproveitar-tiktok','roteiro-pronto'].includes(t));
+      const fz = feitos(l), cheio = fz === l.length;
+      return `<div class="cel ${d===h?'hoje':''} ${cheio?'cheio':''}" onclick="ir('hoje','${d}')"><span class="n">${fmtD(d)}</span>
+        <div class="placar">${cheio?'🏆 ':''}${fz} de ${l.length} feitos</div>
+        <div class="dots">${l.map(p=>`<span class="dot" style="--sc:${stCor(p.status)}"></span>`).join('')}</div>
+        <div class="barras">${l.map(p=>`<span style="flex:1;background:${pil(p.pilar).cor}"></span>`).join('')}</div>
+        ${l.some(p=>p.formato==='HUM')?'<div class="esp" style="color:var(--creme)">🎥 humanizado</div>':''}
+        ${esp?`<div class="esp">★ ${esc(esp)}</div>`:''}</div>`; }).join('')}</div>
+    <h3>Mix do plano</h3>
+    <div class="paineis">
+      <div class="painel"><h4>Pilares · real x meta (traço)</h4>${Object.entries(S.config.pilares).filter(([k,v])=>v.meta||porP[k]).map(([k,v]) => { const pc=(porP[k]||0)/tot*100; return `<div class="linha"><span>${esc(v.nome)}</span><div class="trilho"><i style="--cor:${v.cor};width:${pc}%"></i>${v.meta?`<em style="left:${v.meta}%"></em>`:''}</div><span class="num">${pc.toFixed(0)}% · ${porP[k]||0}</span></div>`; }).join('')}</div>
+      <div class="painel"><h4>Formatos</h4>${Object.keys(S.config.formatos).map(f => `<div class="linha"><span>${fmtNome(f)}</span><div class="trilho"><i style="width:${(porF[f]||0)/tot*100}%"></i></div><span class="num">${porF[f]||0}</span></div>`).join('')}</div>
+    </div>`;
+}
+
+/* ---------------- PRODUÇÃO (kanban) ---------------- */
+function vProducao(){
+  const h = hoje(); const lim = S.prodDias ? addD(h, S.prodDias) : '9999';
+  const l = plano().filter(p => (p.data <= lim) && (p.status !== 'postado' || p.data >= h)).filter(p => !S.prodFmt || p.formato === S.prodFmt).sort((a,b)=> (a.data+a.hora).localeCompare(b.data+b.hora));
+  $('#main').innerHTML = `<h2>Fila de produção</h2><p class="sub">Leve cada post da esquerda pra direita. O ideal é estar sempre 7 dias à frente (42 prontos).</p>
+    <div class="barra">Mostrar até <select onchange="S.prodDias=Number(this.value);render()">${[[3,'3 dias'],[7,'7 dias'],[14,'14 dias'],[0,'tudo']].map(([v,n])=>`<option value="${v}" ${S.prodDias===v?'selected':''}>${n}</option>`).join('')}</select>
+      Formato <select onchange="S.prodFmt=this.value;render()"><option value="">todos</option>${Object.entries(S.config.formatos).map(([k,n])=>`<option value="${k}" ${S.prodFmt===k?'selected':''}>${n}</option>`).join('')}</select></div>
+    <div class="kanban">${STATUS.map((s,i) => { const c = l.filter(p=>p.status===s); return `<div class="col" style="--sc:${stCor(s)}"><h4>${ST_NOME[s]} <span>${c.length}</span></h4>
+      ${c.map(p=>`<div class="mcard" style="--cor:${pil(p.pilar).cor}"><div class="l1"><span>${fmtD(p.data)} ${esc(p.hora)}</span><span>${fmtNome(p.formato)}</span></div><div class="row">${ck(p)}<span class="txt" onclick="editar(${p.id})">${p.data<h&&s!=='postado'?'⚠️ ':''}${esc(p.titulo)}</span></div>
+        <div class="kmov">${i>0?`<button onclick="atualizar(${p.id},{status:'${STATUS[i-1]}'})">◀</button>`:''}${i<4?`<button onclick="atualizar(${p.id},{status:'${STATUS[i+1]}'})">${ST_NOME[STATUS[i+1]]} ▶</button>`:''}</div></div>`).join('')}</div>`; }).join('')}</div>`;
+}
+
+/* ---------------- BANCO ---------------- */
+function vBanco(){
+  const b = S.posts.filter(p => !p.data).sort((a,c)=>a.pilar.localeCompare(c.pilar));
+  $('#main').innerHTML = `<h2>Banco de ideias</h2><p class="sub">Ideias sem data. Use pra tapar buraco ou trocar uma pauta do dia.</p>
+    <div class="painel" style="margin-bottom:16px"><h4>Nova ideia</h4>
+      <div class="barra"><input id="nt" placeholder="Título da ideia" style="flex:2;min-width:240px">
+      <select id="np">${Object.entries(S.config.pilares).map(([k,v])=>`<option value="${k}">${esc(v.nome)}</option>`).join('')}</select>
+      <select id="nf">${Object.entries(S.config.formatos).map(([k,n])=>`<option value="${k}">${n}</option>`).join('')}</select>
+      <input id="na" placeholder="Ângulo / observação" style="flex:1;min-width:180px">
+      <button class="btn prim" onclick="novaIdeia()">Adicionar</button></div></div>
+    ${b.length?`<table><tr><th>Pilar</th><th>Formato</th><th>Ideia</th><th>Status</th><th></th></tr>${b.map(p=>`<tr><td><span class="chip" style="--cor:${pil(p.pilar).cor}">${esc(pil(p.pilar).nome)}</span></td><td>${fmtNome(p.formato)}</td><td><b>${esc(p.titulo)}</b><div class="ang">${esc(p.angulo)}</div></td><td>${ST_NOME[p.status]}</td><td style="white-space:nowrap"><button class="btn" onclick="agendar(${p.id})">Agendar</button> <button class="btn" onclick="editar(${p.id})">Abrir</button></td></tr>`).join('')}</table>`:'<div class="vazio">Banco vazio.</div>'}`;
+}
+async function novaIdeia(){
+  const t = $('#nt').value.trim(); if(!t) return toast('Escreva o título');
+  const pilar = $('#np').value;
+  const ctas = {COMP:'Compartilhar',INDIC:'Salvar',CURIO:'Salvar',RANK:'Comentar',COM:'Compartilhar/marcar',NEWS:'Seguir',TREND:'Compartilhar'};
+  const p = await api('POST','/api/posts',{titulo:t, pilar, formato:$('#nf').value, angulo:$('#na').value, data:null, cta:ctas[pilar]||''});
+  S.posts.push(p); toast('Ideia salva'); render();
+}
+function agendar(id){
+  const p = S.posts.find(x=>x.id===id);
+  const dlg = $('#dlg');
+  dlg.innerHTML = `<div class="form"><div class="full"><h2>Agendar</h2><p class="sub">${esc(p.titulo)}</p></div>
+    <label>Dia<input type="date" id="ad" value="${S.ref}"></label>
+    <label>Horário<select id="ah">${S.config.horarios.map((h,i)=>`<option value="${i+1}">${h}</option>`).join('')}</select></label>
+    <p class="mini full">Se o horário já tiver um post, ele volta pro Banco de ideias (nada se perde).</p></div>
+    <div class="rod"><button class="btn" onclick="$('#dlg').close()">Cancelar</button><button class="btn prim" onclick="confirmarAgendar(${id})">Agendar</button></div>`;
+  dlg.showModal();
+}
+async function confirmarAgendar(id){
+  const d = $('#ad').value, slot = Number($('#ah').value), hora = S.config.horarios[slot-1];
+  const ocup = plano().find(p => p.data === d && p.slot === slot);
+  if(ocup) await atualizar(ocup.id, {data:null});
+  await atualizar(id, {data:d, slot, hora});
+  $('#dlg').close(); toast(ocup ? 'Agendado (o anterior foi pro Banco)' : 'Agendado');
+}
+
+/* ---------------- CTAs ---------------- */
+function vCtas(){
+  const lib = S.config.cta_lib;
+  if(!lib){ $('#main').innerHTML = '<div class="vazio">Biblioteca não carregada. Rode atualizar_ctas.py.</div>'; return; }
+  const series = plano().filter(p=>p.serie?.parte===1).sort((a,b)=>a.data.localeCompare(b.data));
+  const it = t => `<div class="it"><span class="t">${esc(t)}</span><button class="ib" onclick='copiar(${JSON.stringify(t).replace(/'/g,"&#39;")})'>📋</button></div>`;
+  $('#main').innerHTML = `<h2>CTAs e séries</h2>
+    <p class="sub">Cada post já vem com um CTA ligado ao conteúdo dele. No card, 🔄 troca por outro e 📋 copia. Aqui está a biblioteca inteira: ✏️ edita, 🗑 apaga, + acrescenta. Marcadores: {nicho} {arabe} {ocasiao} {quando} são preenchidos sozinhos.</p>
+    <h3>Séries do mês (Parte 1 → Parte 2)</h3>
+    <div class="alerta"><b>Regra:</b> a Parte 2 sai no máximo 24h depois e já está agendada. Produza as duas juntas. No TikTok, crie a playlist "Testes Valota Parfum"; no Instagram, fixe a Parte 1 da série mais forte.</div>
+    <table><tr><th>Parte 1</th><th>Parte 2</th><th>Gancho no final da Parte 1</th></tr>
+    ${series.map(p=>{ const q = S.posts.find(x=>x.id===p.serie.par); return `<tr><td><a class="link" href="#" onclick="ir('hoje','${p.data}');return false">${fmtD(p.data)} ${esc(p.hora)}</a><br><b>${esc(p.titulo)}</b></td><td>${q&&q.data?`<a class="link" href="#" onclick="ir('hoje','${q.data}');return false">${fmtD(q.data)} ${esc(q.hora)}</a><br>`:''}${esc(q?.titulo||'')}</td><td>${esc(p.cta)}</td></tr>`; }).join('')}</table>
+    <h3>Gatilhos de série</h3>
+    <div class="lib">${[['serie_p1','Final da Parte 1 (fala)'],['serie_p1_slide','Último slide da Parte 1 (carrossel)'],['serie_p2_abertura','Abertura da Parte 2']].map(([c,n])=>`<div class="painel"><h4>${n} <button class="ib" onclick="editarCta('${c}','',-1)">+</button></h4>${lib[c].map((t,i)=>`<div class="it"><span class="t">${esc(t)}</span><button class="ib" onclick='copiar(${JSON.stringify(t).replace(/'/g,"&#39;")})'>📋</button><button class="ib" onclick="editarCta('${c}','',${i})">✏️</button><button class="ib" onclick="apagarCta('${c}','',${i})">🗑</button></div>`).join('')}</div>`).join('')}
+      <div class="painel"><h4>Legendas de série</h4>${it(lib.legenda_p1)}${it(lib.legenda_p2)}</div></div>
+    <h3>CTAs por pilar <button class="btn" onclick="novoCta()">+ Novo CTA</button></h3>
+    <div class="lib">${Object.entries(lib.ctas).map(([k,l])=>`<div class="painel" style="border-top:4px solid ${pil(k).cor}"><h4>${esc(pil(k).nome)}</h4>
+      ${l.map((x,i)=>`<div class="it"><span class="tipo">${esc(x.tipo)}</span><span class="t">${esc(x.texto)}</span><button class="ib" onclick='copiar(${JSON.stringify(x.texto).replace(/'/g,"&#39;")})'>📋</button><button class="ib" title="Editar" onclick="editarCta('ctas','${k}',${i})">✏️</button><button class="ib" title="Apagar" onclick="apagarCta('ctas','${k}',${i})">🗑</button></div>`).join('')}
+      <h4 style="margin-top:12px">Último slide <button class="ib" onclick="editarCta('slide_final','${k}',-1)">+</button></h4>${(lib.slide_final[k]||[]).map((t,i)=>`<div class="it"><span class="t">${esc(t)}</span><button class="ib" onclick='copiar(${JSON.stringify(t).replace(/'/g,"&#39;")})'>📋</button><button class="ib" onclick="editarCta('slide_final','${k}',${i})">✏️</button><button class="ib" onclick="apagarCta('slide_final','${k}',${i})">🗑</button></div>`).join('')}</div>`).join('')}</div>`;
+}
+
+function listaCta(campo, pilar){ const lib = S.config.cta_lib; return pilar ? (lib[campo][pilar] = lib[campo][pilar] || []) : lib[campo]; }
+function novoCta(){ editarCta('ctas', Object.keys(S.config.cta_lib.ctas)[0], -1, true); }
+function editarCta(campo, pilar, i, escolherPilar){
+  const l = listaCta(campo, pilar); const atual = i >= 0 ? l[i] : (campo==='ctas'?{tipo:'seguir',texto:''}:'');
+  const texto = typeof atual === 'string' ? atual : atual.texto;
+  const dlg = $('#dlg');
+  dlg.innerHTML = `<div class="form"><div class="full"><h2>${i>=0?'Editar':'Novo'} texto</h2><p class="sub">Pode usar {nicho} {arabe} {ocasiao} {quando}. Nome sempre "Valota Parfum".</p></div>
+    ${campo==='ctas'?`<label>Pilar<select id="c_pil" ${escolherPilar?'':'disabled'}>${Object.keys(S.config.cta_lib.ctas).map(k=>`<option value="${k}" ${k===pilar?'selected':''}>${esc(pil(k).nome)}</option>`).join('')}</select></label>
+    <label>Tipo<select id="c_tipo">${['seguir','salvar','compartilhar','comentar'].map(t=>`<option ${t===atual.tipo?'selected':''}>${t}</option>`).join('')}</select></label>`:''}
+    <label class="full">Texto<textarea id="c_txt" style="min-height:90px">${esc(texto)}</textarea></label></div>
+    <div class="rod"><span></span><div style="display:flex;gap:6px"><button class="btn" onclick="$('#dlg').close()">Cancelar</button><button class="btn prim" onclick="salvarCta('${campo}','${pilar}',${i})">Salvar</button></div></div>`;
+  dlg.showModal();
+}
+async function salvarCta(campo, pilar, i){
+  const txt = $('#c_txt').value.trim(); if(!txt) return toast('Escreva o texto');
+  if(/\bValota\b(?! Parfum)/.test(txt)) return toast('Use "Valota Parfum", nunca só "Valota"');
+  if(campo === 'ctas'){
+    const novoPil = $('#c_pil').value; const item = {tipo:$('#c_tipo').value, texto:txt};
+    if(i >= 0) listaCta('ctas', pilar)[i] = item; else listaCta('ctas', novoPil).push(item);
+  } else { const l = listaCta(campo, pilar); if(i >= 0) l[i] = txt; else l.push(txt); }
+  S.config = await api('POST','/api/config',{cta_lib:S.config.cta_lib});
+  $('#dlg').close(); render(); toast('Salvo na biblioteca');
+}
+async function apagarCta(campo, pilar, i){
+  const l = listaCta(campo, pilar);
+  if(l.length <= 1) return toast('Deixe pelo menos 1 texto nessa lista');
+  if(!confirm('Apagar este texto da biblioteca? (os posts que já usam ele continuam iguais)')) return;
+  l.splice(i,1);
+  S.config = await api('POST','/api/config',{cta_lib:S.config.cta_lib}); render(); toast('Apagado');
+}
+
+/* ---------------- RESULTADOS ---------------- */
+function media(lista){ return lista.length ? lista.reduce((s,p)=>s+views(p),0)/lista.length : 0; }
+function blocoMedia(titulo, grupos, nomeFn, corFn){
+  const linhas = Object.entries(grupos).map(([k,l])=>[k,l,media(l)]).sort((a,b)=>b[2]-a[2]);
+  const max = Math.max(1, ...linhas.map(x=>x[2]));
+  return `<div class="painel"><h4>${titulo}</h4>${linhas.map(([k,l,m])=>`<div class="linha"><span>${esc(nomeFn(k))} <span class="mini">(${l.length})</span></span><div class="trilho"><i style="--cor:${corFn(k)};width:${m/max*100}%"></i></div><span class="num">${Math.round(m)}</span></div>`).join('')||'<p class="mini">Sem dados ainda.</p>'}</div>`;
+}
+function vResultados(){
+  let l = S.posts.filter(p => p.status === 'postado');
+  if(S.resFiltro === 'plano') l = l.filter(p => !(p.tags||[]).includes('historico'));
+  const comV = l.filter(p => views(p) > 0);
+  const g = (fn) => comV.reduce((o,p)=>{ (o[fn(p)] = o[fn(p)] || []).push(p); return o; }, {});
+  const faixa = p => { const h = Number((p.hora||'00').slice(0,2)); return h<10?'manhã (até 10h)':h<14?'meio-dia (10–14h)':h<18?'tarde (14–18h)':'noite (18h+)'; };
+  const pend = plano().filter(p => p.status==='postado' && !views(p) && p.data <= addD(hoje(),-2));
+  $('#main').innerHTML = `<h2>Resultados</h2><p class="sub">Média de views (TikTok + Instagram) por post. Lance as métricas 48h depois de postar (botão Abrir em cada post).</p>
+    <div class="barra"><select onchange="S.resFiltro=this.value;render()"><option value="todos" ${S.resFiltro==='todos'?'selected':''}>Tudo (inclui histórico do TikTok)</option><option value="plano" ${S.resFiltro==='plano'?'selected':''}>Só posts do plano</option></select></div>
+    ${pend.length?`<div class="alerta"><b>${pend.length} post(s) com mais de 48h sem métricas.</b> ${pend.slice(0,6).map(p=>`<a class="link" href="#" onclick="editar(${p.id});return false">${esc(p.titulo.slice(0,40))}</a>`).join(' · ')}</div>`:''}
+    <div class="paineis">
+      ${blocoMedia('Por pilar', g(p=>p.pilar), k=>pil(k).nome, k=>pil(k).cor)}
+      ${blocoMedia('Por formato', g(p=>p.formato), fmtNome, ()=> 'var(--ambar)')}
+      ${blocoMedia('Por horário', g(faixa), k=>k, ()=> 'var(--creme)')}
+    </div>
+    <h3>Ranking dos posts</h3>
+    <table><tr><th>Data</th><th>Post</th><th>Pilar</th><th>Formato</th>${MET.map(([k,n])=>`<th class="num">${n}</th>`).join('')}<th class="num">Total views</th></tr>
+    ${l.sort((a,b)=>views(b)-views(a)).map(p=>`<tr onclick="editar(${p.id})" style="cursor:pointer"><td>${p.data?fmtD(p.data):''}</td><td><b>${esc(p.titulo)}</b></td><td><span class="chip" style="--cor:${pil(p.pilar).cor}">${esc(pil(p.pilar).nome)}</span></td><td>${fmtNome(p.formato)}</td>${MET.map(([k])=>`<td class="num">${p.metricas?.[k]??''}</td>`).join('')}<td class="num"><b>${views(p)||''}</b></td></tr>`).join('')}</table>`;
+}
+
+/* ---------------- ROTINA ---------------- */
+function editarRotina(){
+  const dlg = $('#dlg');
+  dlg.innerHTML = `<div class="form"><div class="full"><h2>Editar rotina</h2><p class="sub">Uma tarefa por linha.</p></div>
+    <label class="full">Rotina do dia<textarea id="r_dia" style="min-height:150px">${esc(S.config.rotina_dia.join('\n'))}</textarea></label>
+    <label class="full">Rotina da semana (formato "Dia: tarefa")<textarea id="r_sem" style="min-height:170px">${esc(S.config.rotina_semana.map(r=>r.dia+': '+r.tarefa).join('\n'))}</textarea></label></div>
+    <div class="rod"><span></span><div style="display:flex;gap:6px"><button class="btn" onclick="$('#dlg').close()">Cancelar</button><button class="btn prim" onclick="salvarRotina()">Salvar</button></div></div>`;
+  dlg.showModal();
+}
+async function salvarRotina(){
+  const dia = $('#r_dia').value.split('\n').map(x=>x.trim()).filter(Boolean);
+  const sem = $('#r_sem').value.split('\n').map(x=>x.trim()).filter(Boolean).map(l => { const i = l.indexOf(':'); return i>0 ? {dia:l.slice(0,i).trim(), tarefa:l.slice(i+1).trim()} : {dia:'', tarefa:l}; });
+  const mudouDia = dia.join('|') !== S.config.rotina_dia.join('|');
+  S.config = await api('POST','/api/config',{rotina_dia:dia, rotina_semana:sem, ...(mudouDia?{rotina_feita:{}}:{})});
+  $('#dlg').close(); render(); toast('Rotina salva');
+}
+function vRotina(){
+  $('#main').innerHTML = `<h2>Rotina pra bater 6 por dia</h2><p class="sub">Produção em lote, sempre 1 semana à frente. Na sexta você agenda a semana seguinte inteira. <button class="btn" onclick="editarRotina()">✏️ Editar rotina</button></p>
+    <div class="paineis"><div class="painel"><h4>Semana</h4>${S.config.rotina_semana.map(r=>`<div class="check" style="cursor:default"><b style="min-width:80px">${esc(r.dia)}</b> ${esc(r.tarefa)}</div>`).join('')}</div>
+    <div class="painel"><h4>Todo dia (≈ 40 min fora a produção)</h4>${S.config.rotina_dia.map(t=>`<div class="check" style="cursor:default">• ${esc(t)}</div>`).join('')}
+      <h4 style="margin-top:18px">Grade fixa de horários</h4>${S.config.horarios.map((h,i)=>`<div class="check" style="cursor:default"><b style="min-width:50px">${h}</b> ${['Carrossel · curiosidade/indicação','Narração · nicho x árabe','Avatar · comédia/notícia','Carrossel · nicho x árabe/ranking','Narração · indicação/ranking (pico)','Avatar ou humanizado'][i]}</div>`).join('')}</div>
+    <div class="painel"><h4>Regras de ouro</h4>
+      <div class="check" style="cursor:default">Nome sempre "Valota Parfum".</div>
+      <div class="check" style="cursor:default">Preço, fixação, borrifadas: só número real. [PREENCHER] = medir ou conferir antes.</div>
+      <div class="check" style="cursor:default">Árabe nunca é "igual": é "lembra", "mesmo DNA".</div>
+      <div class="check" style="cursor:default">Capa: confira com o proxima-capa.py antes de postar e registre no feed-log (botão no post).</div>
+      <div class="check" style="cursor:default">Legenda sempre termina com "Siga @valotaparfum para mais dicas e achados de perfumaria".</div>
+      <div class="check" style="cursor:default">Um vídeo serve TikTok + Instagram: produza uma vez, poste nos dois.</div></div></div>`;
+}
+
+/* ---------------- EDITOR ---------------- */
+function editar(id){
+  const p = S.posts.find(x=>x.id===id); const dlg = $('#dlg');
+  const sel = (nome, obj, val) => `<select id="e_${nome}">${Object.entries(obj).map(([k,v])=>`<option value="${k}" ${k===val?'selected':''}>${esc(typeof v==='string'?v:v.nome)}</option>`).join('')}</select>`;
+  dlg.innerHTML = `<div class="form">
+    <div class="full"><h2>${p.data?fmtD(p.data)+' · '+esc(p.hora):'Banco de ideias'}</h2></div>
+    <label class="full">Título<input id="e_titulo" value="${esc(p.titulo)}"></label>
+    <label class="full">Ângulo / como fazer<textarea id="e_angulo">${esc(p.angulo)}</textarea></label>
+    <label>Pilar${sel('pilar', S.config.pilares, p.pilar)}</label>
+    <label>Formato${sel('formato', S.config.formatos, p.formato)}</label>
+    <label>Status${sel('status', ST_NOME, p.status)}</label>
+    <label>Plataforma<select id="e_plataforma">${['IG+TT','IG','TT'].map(x=>`<option ${x===p.plataforma?'selected':''}>${x}</option>`).join('')}</select></label>
+    <label>Data<input type="date" id="e_data" value="${p.data||''}"></label>
+    <label>Hora<input id="e_hora" value="${esc(p.hora)}" placeholder="19:00"></label>
+    <label>Capa sugerida (template)<input id="e_capa" value="${esc(p.capa)}"></label>
+    <label class="full">CTA (fala / legenda)<textarea id="e_cta">${esc(p.cta)}</textarea></label>
+    <label class="full">Último slide (carrossel)<input id="e_cta_slide" value="${esc(p.cta_slide||'')}"></label>
+    <label class="full">Perfumes (separe por vírgula)<input id="e_perfumes" value="${esc((p.perfumes||[]).join(', '))}"></label>
+    <label class="full">Arquivo do roteiro<input id="e_roteiro" value="${esc(p.roteiro)}" placeholder="caminho do arquivo do roteiro"></label>
+    <label>Link TikTok<input id="e_link_tiktok" value="${esc(p.link_tiktok)}"></label>
+    <label>Link Instagram<input id="e_link_ig" value="${esc(p.link_ig)}"></label>
+    <label class="full">Tags (vírgula)<input id="e_tags" value="${esc((p.tags||[]).join(', '))}"></label>
+    <div class="met">${MET.map(([k,n])=>`<label>${n}<input type="number" min="0" id="m_${k}" value="${p.metricas?.[k]??''}"></label>`).join('')}</div>
+    <label class="full">Notas<textarea id="e_notas">${esc(p.notas)}</textarea></label>
+    ${p.status==='postado' && (p.plataforma||'').includes('IG') ? `<div class="full mini">${p.feedlog?'✅ Já registrado no feed-log da direção de arte.':`<button class="btn" onclick="feedlog(${p.id})">Registrar no feed-log (capa ${esc(p.capa||'?')})</button> · atualiza a cadência de capas do Instagram`}</div>`:''}
+  </div>
+  <div class="rod"><div style="display:flex;gap:6px"><button class="btn perigo" onclick="excluir(${p.id})">Excluir</button>${p.data?`<button class="btn" onclick="paraBanco(${p.id})">Mover pro Banco</button>`:''}</div>
+    <div style="display:flex;gap:6px"><button class="btn" onclick="$('#dlg').close()">Fechar</button><button class="btn prim" onclick="salvarEdicao(${p.id})">Salvar</button></div></div>`;
+  dlg.showModal();
+}
+async function salvarEdicao(id){
+  const v = k => $('#e_'+k).value;
+  const lista = s => s.split(',').map(x=>x.trim()).filter(Boolean);
+  const metricas = {}; MET.forEach(([k]) => { const x = $('#m_'+k).value; if(x !== '') metricas[k] = Number(x); });
+  const hora = v('hora'); const slot = S.config.horarios.indexOf(hora) + 1; const data = v('data') || null;
+  const atual = S.posts.find(x=>x.id===id);
+  const ocup = data && slot ? plano().find(x => x.id !== id && x.data === data && x.slot === slot) : null;
+  if(ocup && (atual.data !== data || atual.slot !== slot)){
+    if(!confirm(`Esse horário já tem "${ocup.titulo}". Trocar os dois de lugar?`)) return;
+    await atualizar(ocup.id, atual.data ? {data:atual.data, hora:atual.hora, slot:atual.slot} : {data:null});
+  }
+  await atualizar(id, {titulo:v('titulo'), angulo:v('angulo'), pilar:v('pilar'), formato:v('formato'), status:v('status'), plataforma:v('plataforma'),
+    data:v('data')||null, hora, slot: slot || 0, capa:v('capa'), cta:v('cta'), cta_slide:v('cta_slide'), perfumes:lista(v('perfumes')), roteiro:v('roteiro'),
+    link_tiktok:v('link_tiktok'), link_ig:v('link_ig'), tags:lista(v('tags')), metricas, notas:v('notas')});
+  $('#dlg').close(); toast('Salvo');
+}
+async function paraBanco(id){ await atualizar(id, {data:null}); $('#dlg').close(); toast('Movido pro Banco de ideias'); }
+async function excluir(id){
+  if(!confirm('Excluir este post? (tem backup automático na pasta dados/backups)')) return;
+  await api('DELETE', `/api/posts/${id}`); S.posts = S.posts.filter(p=>p.id!==id); $('#dlg').close(); render(); toast('Excluído');
+}
+async function feedlog(id){
+  try { await api('POST', `/api/feedlog/${id}`); const p = S.posts.find(x=>x.id===id); p.feedlog = true; $('#dlg').close(); render(); toast('Registrado no feed-log'); }
+  catch(e){ toast('Erro: ' + e.message); }
+}
+
+carregar().catch(e => { $('#main').innerHTML = `<div class="alerta"><b>Não consegui falar com o servidor.</b> Abra pelo arquivo "Abrir Controle.command". (${esc(e.message)})</div>`; });
+</script>
+</body>
+</html>

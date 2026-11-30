@@ -1,0 +1,142 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v103 FAMILIA 9 PM CADA UM NA SUA HORA",
+  "referencia": "Reel @pulso.perfumeria Df7qQwMCAMo (família 9 PM por horário, espanhol): mesma estrutura (letreiro de aeroporto, linha do tempo, cenários), em português, paleta Valota Parfum, frascos oficiais da Afnan e fotos reais das notas",
+  "legenda": {
+    "usar": true,
+    "destaque": "nomes de perfume e marca em âmbar",
+    "palavras_chave": [
+      "9 PM",
+      "9 AM Dive",
+      "Afnan",
+      "Rebel",
+      "Elixir",
+      "Night Out",
+      "Ultra Male",
+      "WhatsApp",
+      "Valota Parfum"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 8.12,
+      "fala": "O 9 PM da Afnan tem quatro irmãos famosos…",
+      "ideia": "chamada",
+      "layout": "cheia",
+      "visual": "5 FRASCOS, 5 HORÁRIOS + pílula \"e quase todo mundo erra\" + 5 frascos, lua na \"noite\", anel e sol no último",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 7.9
+      }
+    },
+    {
+      "id": "amigos",
+      "inicio": 8.12,
+      "fim": 14.11,
+      "fala": "E começa às seis da tarde, com os amigos…",
+      "ideia": "9 PM Rebel",
+      "layout": "cheia",
+      "visual": "18:00 AMIGOS · pôr do sol com varal de luzes · abacaxi, maçã verde, caramelo",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 12.6
+      }
+    },
+    {
+      "id": "jantar",
+      "inicio": 14.11,
+      "fim": 19.59,
+      "fala": "Já às oito, no jantar elegante…",
+      "ideia": "9 PM Elixir",
+      "layout": "cheia",
+      "visual": "20:00 JANTAR · velas, taças, arandelas · cardamomo, noz-moscada, couro",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 18.6
+      }
+    },
+    {
+      "id": "encontro",
+      "inicio": 19.59,
+      "fim": 27.06,
+      "fala": "E às nove em ponto, no encontro…",
+      "ideia": "9 PM",
+      "layout": "cheia",
+      "visual": "21:00 ENCONTRO · cidade à noite, lua, cortinas · maçã, canela, baunilha + LEMBRA O ULTRA MALE",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 25.6
+      }
+    },
+    {
+      "id": "balada",
+      "inicio": 27.06,
+      "fim": 31.2,
+      "fala": "à meia-noite a balada é do 9 PM Night Out…",
+      "ideia": "9 PM Night Out",
+      "layout": "cheia",
+      "visual": "00:00 BALADA · feixes, globo, público, foco no frasco · pitaya, conhaque, toffee",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 30.5
+      }
+    },
+    {
+      "id": "piscina",
+      "inicio": 31.2,
+      "fim": 40.5,
+      "fala": "Mas o último é de manhã, o 9 AM Dive…",
+      "ideia": "9 AM Dive",
+      "layout": "cheia",
+      "visual": "09:00 PISCINA · sol, palmeira, água animada · limão, menta, pimenta-rosa · frasco pula na água → placa PROIBIDO NADAR COM PERFUME (antes ✓ depois ✓ durante ✗)",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 38.4
+      }
+    },
+    {
+      "id": "padaria",
+      "inicio": 40.5,
+      "fim": 44.59,
+      "fala": "E se você usa o 9 PM até pra ir na padaria…",
+      "ideia": "ponte",
+      "layout": "cheia",
+      "visual": "07:00 PADARIA · fachada com toldo e pães · o 9 PM sai e o 9 AM Dive entra (\"esse é o da manhã\")",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 44.4
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 44.59,
+      "fim": 52.95,
+      "fala": "Quer esses perfumes originais com preço bom? Entra no meu grupo…",
+      "ideia": "CTA grupo + seguir",
+      "layout": "cheia",
+      "visual": "ENTRA NO MEU GRUPO / DE PERFUMES NO WHATSAPP / O LINK TÁ NA BIO + 5 frascos com horário + SEGUE A VALOTA PARFUM + assinatura",
+      "movimento": "entra na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 49.9
+      }
+    }
+  ],
+  "audio": "narração: narracao_175.wav · efeitos: letreiro de aeroporto em cada horário, whoosh nas trocas, pop nos frascos e notas, taças no jantar, impacto na balada, mergulho + carimbo na piscina, ding no segue",
+  "encerramento": "SEGUE A VALOTA PARFUM + assinatura VALOTA PARFUM @valotaparfum",
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-11-29T23:16:28.353Z",
+    "nota": "Osiany 29/11: escolheu versão A + ponte padaria + CTA grupo + 9 PM em inglês; voz aprovada com 'manda bala' (montar o vídeo)",
+    "impressao": "b2e2e6f0010a956c"
+  }
+}

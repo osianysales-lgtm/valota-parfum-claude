@@ -1,0 +1,3 @@
+prompt: small object plunging into a swimming pool, short clean splash and bubbles
+duracao: 1.0
+fonte: ElevenLabs Sound Effects (eleven_text_to_sound_v2)

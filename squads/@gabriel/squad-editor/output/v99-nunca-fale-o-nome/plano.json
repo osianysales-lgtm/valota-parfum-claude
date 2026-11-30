@@ -1,0 +1,101 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v99 NUNCA FALE O NOME DESSES PERFUMES",
+  "referencia": "Reel DfInJb3gYZ_ (talking head, 3 perfumes: 'não fala que é X, fala que é Y'); Pacific Aura trocado por Art of Arabia I",
+  "legenda": {
+    "usar": true,
+    "destaque": "nomes de perfume e marca em âmbar",
+    "palavras_chave": [
+      "Shiyaaka Snow",
+      "Météore",
+      "Art of Arabia I",
+      "Imagination",
+      "Grow",
+      "French Avenue",
+      "Valota Parfum"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 5.04,
+      "fala": "Tem perfume que é melhor nunca falar o nome pra ninguém…",
+      "ideia": "chamada",
+      "layout": "cheia",
+      "visual": "NUNCA FALE / O NOME DESSES / PERFUMES + pílula 'e o último nem a minha mãe sabe' + 3 frascos borrados com ?",
+      "movimento": "frascos sobem, ? pulam",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 2.5
+      }
+    },
+    {
+      "id": "par1",
+      "inicio": 5.04,
+      "fim": 13.21,
+      "fala": "Então, se perguntarem que cheiro de banho tomado é esse…",
+      "ideia": "Shiyaaka Snow → Météore",
+      "layout": "cheia",
+      "visual": "1 DE 3 + pergunta; foto do chuveiro; NÃO FALA QUE É (Shiyaaka) → FALA QUE É (Météore LV); QUEM VÊ O PREÇO DESISTE",
+      "movimento": "frascos entram na palavra falada",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 10.2
+      }
+    },
+    {
+      "id": "par2",
+      "inicio": 13.21,
+      "fim": 22.53,
+      "fala": "Agora, se elogiarem um cheiro diferente…",
+      "ideia": "Art of Arabia I → Imagination",
+      "layout": "cheia",
+      "visual": "2 DE 3; notas chá preto gelado, limão, gengibre; NÃO CONTA QUE É → DIZ QUE É; MAIS UM DESISTE ANTES DO CAIXA",
+      "movimento": "notas pulam na palavra",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 21.8
+      }
+    },
+    {
+      "id": "segredo",
+      "inicio": 22.53,
+      "fim": 31.02,
+      "fala": "Só que o último é o mais perigoso…",
+      "ideia": "Grow escondido até o nome",
+      "layout": "cheia",
+      "visual": "3 DE 3 O MAIS PERIGOSO; Grow borrado com ?; notas; foto do pudim; revelação GROW / FRENCH AVENUE",
+      "movimento": "desfoque some na palavra Grow",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 30.5
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 31.02,
+      "fim": 36.72,
+      "fala": "Fala que esse segredo só sabe quem segue a Valota Parfum…",
+      "ideia": "CTA seguir",
+      "layout": "cheia",
+      "visual": "ESSE SEGREDO / SÓ SABE QUEM / SEGUE A VALOTA PARFUM + 3 frascos; assinatura",
+      "movimento": "entra na palavra",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 33.4
+      }
+    }
+  ],
+  "encerramento": "ESSE SEGREDO SÓ SABE QUEM SEGUE A VALOTA PARFUM + assinatura VALOTA PARFUM @valotaparfum",
+  "audio": {
+    "narracao": "narracao_175.wav",
+    "efeitos": "spray no 1º quadro, whoosh nas trocas, pop nos frascos, brilho na LV, plim na revelação do Grow, ding no segue"
+  },
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-11-28T21:12:43.289Z",
+    "nota": "Osiany 28/11: voz aprovada com 'manda bala' (montar o vídeo)",
+    "impressao": "1787f65047fbf07e"
+  }
+}

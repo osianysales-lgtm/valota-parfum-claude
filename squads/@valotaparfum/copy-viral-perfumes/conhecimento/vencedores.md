@@ -50,5 +50,19 @@
 
 ---
 
+## 🏆 MELHOR · ACESSÍVEL · ORIGINAL (v48)
+- **Postado:** novembro de 2026 · Reels · narração em off a 1,5x, 32,6 s, fundo petróleo · molde `squad-editor/moldes/melhor-acessivel-original/`
+- **Resultado (29/11/2026):** 425 curtidas e **156 envios**, com só 1 comentário. A Osiany disse: "esse vídeo meu deu muito certo". Link: instagram.com/reel/Df2GK4LGWSq
+- **Trios:** Vibrato → Attar Al Wesal Gold → Murade · Erba Pura → Amber Oud Gold → Voux Turquoise · Absolu Aventus → CDN Précieux I → Supremacy Collector's · Naxos → Voux Elegante → Italia (Rayhaan)
+
+### Por que funcionou (o que copiar)
+1. O frasco original já está na tela no quadro 0, sem introdução.
+2. Quase não tem fala. Ela só repete "original / versão acessível / a melhor versão acessível", e o nome dos perfumes aparece só na tela. Dá pra entender no mudo.
+3. É fácil de salvar e mandar pra alguém: envios altos, porque vira uma "lista de consulta".
+4. O CTA vem no meio ("calma, calma…"), quando o vídeo ainda segura a pessoa. Não tem CTA no final.
+5. A palavra MELHOR acende em amarelo e a mãozinha aponta: uma recompensa visual a cada trio.
+
+---
+
 ## Como adicionar um novo vencedor
 Quando a Osiany disser que um vídeo foi bem (ou os números mostrarem isso), adicionar um bloco aqui com: data, formato, visualizações (se houver), arquivos, pedido original, **por que funcionou** (em itens) e o esqueleto, se for diferente dos anteriores. Também registrar uma linha em `_memory/memories.md`.

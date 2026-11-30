@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MB;src:url(fontes/Montserrat-Black.ttf)}
+@font-face{font-family:MX;src:url(fontes/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:MBo;src:url(fontes/Montserrat-Bold.ttf)}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--luz:#1A4A52;--amb:#D49A4E;--cre:#F2E8D8;--ama:#FFC93C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--pet)}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1100px at 50% 40%,var(--luz) 0%,var(--pet) 55%,var(--noite) 100%)}
+#moldura{position:absolute;inset:34px;border:3px solid var(--amb);border-radius:26px;opacity:.5}
+.cena{position:absolute;inset:0;opacity:0}
+.c{position:absolute;left:0;right:0;text-align:center}
+.t1{font-family:MBo;font-size:36px;color:var(--amb);letter-spacing:12px}
+.t2{font-family:GB;color:var(--cre);letter-spacing:2px;line-height:1;text-shadow:0 6px 0 rgba(212,154,78,.55);white-space:nowrap}
+.t2 .y{color:var(--ama)}
+.pill{display:inline-block;font-family:MX;font-size:42px;color:var(--pet);background:var(--cre);padding:15px 36px 13px;border-radius:999px;letter-spacing:1px;line-height:1.2;white-space:nowrap}
+.pill.ama{background:var(--ama);color:var(--pet);box-shadow:0 0 34px rgba(255,201,60,.45)}
+.pill.cont{background:rgba(10,31,35,.55);color:var(--cre);border:3px solid var(--cre)}
+.pill .hl{background:var(--ama);color:var(--pet);padding:0 12px;border-radius:10px}
+.pill.cont .hl{background:var(--ama);color:var(--pet)}
+/* frascos */
+.fr{position:absolute;display:flex;align-items:flex-end;justify-content:center}
+.fr img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 26px 34px rgba(0,0,0,.55))}
+.fr .glow{position:absolute;left:50%;bottom:8%;width:120%;height:70%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(242,232,216,.30),rgba(242,232,216,0));z-index:-1}
+.fr.lv .glow{background:radial-gradient(closest-side,rgba(255,201,60,.38),rgba(255,201,60,0))}
+.nome{position:absolute;text-align:center;opacity:0}
+.nome b{display:block;font-family:GB;font-size:52px;color:var(--cre);letter-spacing:2px;line-height:1.05;white-space:nowrap}
+.nome i{display:block;font-style:normal;font-family:MBo;font-size:28px;color:var(--amb);letter-spacing:7px;margin-top:12px;white-space:nowrap}
+.lado{position:absolute;text-align:center;opacity:0}
+.seta{position:absolute;left:500px;top:735px;width:80px;height:80px;border-radius:50%;background:var(--ama);color:var(--pet);font-family:GB;font-size:50px;display:flex;align-items:center;justify-content:center;opacity:0;box-shadow:0 0 30px rgba(255,201,60,.5)}
+.q{position:absolute;font-family:GB;color:var(--cre);line-height:1;text-shadow:0 0 40px rgba(242,232,216,.35)}
+.q.y{color:var(--ama);text-shadow:0 0 50px rgba(255,201,60,.6)}
+.foto{position:absolute;padding:12px;background:var(--cre);border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.5);opacity:0}
+.foto .in{position:relative;width:100%;height:100%;border-radius:12px;overflow:hidden}
+.foto .in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto .cr{position:absolute;right:16px;bottom:14px;font-family:MBo;font-size:14px;color:#fff;opacity:.85;text-shadow:0 1px 3px #000;letter-spacing:1px}
+.nota{position:absolute;left:590px;width:400px;text-align:center;opacity:0}
+#leg{position:absolute;left:50px;right:50px;top:1450px;height:130px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+#leg .cx{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:10px 14px}
+#leg.nacapa .cx{background:rgba(4,12,14,.93);border-radius:16px;border-bottom:4px solid var(--amb)}
+#leg span{font-family:MX;font-size:58px;color:var(--cre);margin:0 9px;display:inline-block;text-transform:uppercase;letter-spacing:.5px;padding:0 8px;border-radius:10px;text-shadow:0 3px 0 rgba(10,31,35,.6)}
+#leg span.h{background:var(--amb);color:var(--noite);text-shadow:none}
+#ass{position:absolute;left:0;right:0;top:820px;text-align:center;opacity:0}
+#ass b{display:block;font-family:GB;font-size:92px;color:var(--cre);letter-spacing:12px}
+#ass i{display:block;font-style:normal;font-family:MBo;font-size:40px;color:var(--amb);margin-top:16px;letter-spacing:4px}
+</style></head><body>
+<div id="bg"></div><div id="moldura"></div>
+<div id="stage"></div>
+<div id="leg"><div class="cx"></div></div>
+<div id="ass"><b>VALOTA PARFUM</b><i>@valotaparfum</i></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s),stage=$('#stage');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eb=p=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+function cena(id){const d=document.createElement('div');d.className='cena';d.id=id;stage.appendChild(d);return d}
+function add(par,html){const w=document.createElement('div');w.innerHTML=html.trim();const e=w.firstChild;par.appendChild(e);return e}
+function frasco(par,img,x,y,w,h,lv){return add(par,`<div class="fr${lv?' lv':''}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><div class="glow"></div><img src="${img}"></div>`)}
+function foto(par,f,x,y,w,h){return add(par,`<div class="foto" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><div class="in"><img src="${f.img}" style="object-position:${f.pos||'50% 50%'}">${f.cr?`<div class="cr">${f.cr}</div>`:''}</div></div>`)}
+// entrada com pulo: opacidade + escala; saída opcional
+function pop(e,t0,t,{d=0.32,s0=0.8,y=0,fim=null,rot=0}={}){const g=cl((t-t0)/d);const o=fim==null?1:1-cl((t-fim)/0.25);e.style.opacity=(eo(g)*o).toFixed(3);e.style.transform=`translateY(${(y*(1-eo(g))).toFixed(1)}px) rotate(${(rot*(1-eb(g))).toFixed(2)}deg) scale(${(s0+(1-s0)*eb(g)).toFixed(3)})`;return g}
+function janela(el,t0,t1,t){el.style.opacity=t>=t0&&t<t1?(cl((t-t0)/0.25)*(1-cl((t-(t1-0.22))/0.22))).toFixed(3):0;return t>=t0-0.05&&t<t1}
+
+// ── CAPA
+const C0=D.CAPA,capa=cena('capa');
+const hk=add(capa,`<div class="c" style="top:262px"><div class="t2" style="font-size:118px"><span class="y">${C0.l1a}</span>${C0.l1b}</div><div class="t2" style="font-size:84px;margin-top:20px">${C0.l2}</div><div class="t2" style="font-size:118px;margin-top:20px">${C0.l3}</div></div>`);
+const hp=add(capa,`<div class="c" style="top:640px"><span class="pill" style="font-size:42px">${C0.pill}</span></div>`);
+const CF=C0.frascos.map((img,i)=>{const x=[70,390,710][i];const f=frasco(capa,img,x,820,300,470);f.querySelector('img').style.filter='blur(18px) brightness(.55) saturate(.6)';
+  const q=add(capa,`<div class="q${i===2?' y':''}" style="left:${x}px;top:${i===2?905:935}px;width:300px;text-align:center;font-size:${i===2?250:190}px">?</div>`);return {f,q}});
+
+// ── PARES
+const PR=D.PARES.map((p,k)=>{const e=cena('par'+k);
+ const o={p,e};
+ o.n=add(e,`<div class="c" style="top:118px"><div class="t1">${p.n}</div></div>`);
+ o.sp=add(e,`<div class="c" style="top:178px"><div style="font-family:MX;font-size:38px;color:var(--cre);letter-spacing:6px">SE PERGUNTAREM</div></div>`);
+ o.pg=add(e,`<div class="c" style="top:240px"><span class="pill cont" style="font-size:50px">${p.perg}</span></div>`);
+ o.nao=add(e,`<div class="lado" style="left:60px;width:480px;top:395px"><span class="pill cont" style="font-size:32px;padding:11px 26px 9px">${p.nao}</span></div>`);
+ o.sim=add(e,`<div class="lado" style="left:540px;width:480px;top:395px"><span class="pill ama" style="font-size:32px;padding:11px 26px 9px">${p.sim}</span></div>`);
+ o.ar=frasco(e,p.ar.img,110,480,380,580);
+ o.arn=add(e,`<div class="nome" style="left:60px;width:480px;top:1100px"><b style="font-size:${p.ar.nome.length>13?44:52}px">${p.ar.nome}</b><i>${p.ar.marca}</i></div>`);
+ o.lv=frasco(e,p.lv.img,590,480,380,580,true);
+ o.lvn=add(e,`<div class="nome" style="left:540px;width:480px;top:1100px"><b>${p.lv.nome}</b><i>${p.lv.marca}</i></div>`);
+ o.seta=add(e,`<div class="seta">→</div>`);
+ if(p.extra.tipo==='foto'){o.ft=foto(e,p.extra,600,560,400,470)}
+ else{o.nt=p.extra.itens.map((x,i)=>add(e,`<div class="nota" style="top:${600+i*130}px"><span class="pill ${i===0?'ama':'cont'}" style="font-size:${i===0?36:40}px">${x.txt}</span></div>`))}
+ o.rod=add(e,`<div class="c" style="top:1265px"><span class="pill cont" style="font-size:40px">${p.rod.txt}</span></div>`);
+ return o});
+
+// ── SEGREDO (3º)
+const S=D.SEGREDO,sg=cena('segredo');
+const sN=add(sg,`<div class="c" style="top:118px"><div class="t1">${S.n}</div></div>`);
+const sPer=add(sg,`<div class="c" style="top:190px"><div class="t2" style="font-size:92px;color:var(--ama);text-shadow:0 6px 0 rgba(10,31,35,.6),0 0 40px rgba(255,201,60,.4)">${S.per}</div></div>`);
+const sSp=add(sg,`<div class="c" style="top:178px"><div style="font-family:MX;font-size:38px;color:var(--cre);letter-spacing:6px">SE PERGUNTAREM</div></div>`);
+const sPg=add(sg,`<div class="c" style="top:240px"><span class="pill cont" style="font-size:50px">${S.perg}</span></div>`);
+const sNao=add(sg,`<div class="c" style="top:395px"><span class="pill cont" style="font-size:32px;padding:11px 26px 9px">${S.nao}</span></div>`);
+const sF=frasco(sg,S.img,290,470,500,620,true);const sImg=sF.querySelector('img');
+const sQ=add(sg,`<div class="q y" style="left:290px;top:600px;width:500px;text-align:center;font-size:300px">?</div>`);
+const sNt=S.notas.map((x,i)=>add(sg,`<div style="position:absolute;top:1140px;left:${[95,405,700][i]}px;width:${[300,280,300][i]}px;text-align:center;opacity:0"><span class="pill ${i===2?'ama':'cont'}" style="font-size:36px">${x.txt}</span></div>`));
+const sFt=foto(sg,S.foto,560,560,440,360);
+const sNm=add(sg,`<div class="nome" style="left:0;width:1080px;top:1120px"><b style="font-size:84px;color:var(--ama)">${S.nome}</b><i style="font-size:32px">${S.marca}</i></div>`);
+
+// ── CTA
+const CT=D.CTA,cta=cena('cta');
+const c1=add(cta,`<div class="c" style="top:300px"><div class="t2" style="font-size:112px">${CT.l1}</div></div>`);
+const c2=add(cta,`<div class="c" style="top:450px"><div style="font-family:MX;font-size:50px;color:var(--cre);letter-spacing:6px">${CT.l2}</div></div>`);
+const c3=add(cta,`<div class="c" style="top:540px"><span class="pill ama" style="font-size:54px">${CT.segue}</span></div>`);
+const c4=add(cta,`<div class="c" style="top:660px"><span class="pill cont" style="font-size:32px">${CT.mais}</span></div>`);
+const CTF=CT.frascos.map((f,i)=>{const x=[90,400,700][i];return {f:frasco(cta,f.img,x,820,290,430,i===2),nm:add(cta,`<div class="nome" style="left:${x-40}px;width:370px;top:1290px"><b style="font-size:30px">${f.nome}</b></div>`)}});
+
+const leg=$('#leg'),cx=leg.querySelector('.cx');let legAtual=-1;
+window.render=function(t){
+ // capa
+ const capaOn=janela(capa,-1,C0.fim,t);capa.style.opacity=t<C0.fim-0.22?1:capa.style.opacity;
+ if(capaOn){hk.style.transform=`scale(${(1.08-0.08*eo(cl(t/0.5))).toFixed(3)})`;pop(hp,0.35,t);
+   CF.forEach(({f,q},i)=>{pop(f,0.15+0.12*i,t,{y:40});const g=cl((t-0.45-0.12*i)/0.3);q.style.opacity=g.toFixed(3);q.style.transform=`scale(${(0.7+0.3*eb(g)+(i===2?0.05*Math.sin(t*4):0)).toFixed(3)})`})}
+ // pares
+ PR.forEach(o=>{const p=o.p;if(!janela(o.e,p.t0,p.t1,t))return;
+   pop(o.n,p.t0,t);pop(o.sp,p.t0+0.1,t);pop(o.pg,p.t_perg,t,{s0:.7});
+   pop(o.nao,p.t_nao,t,{s0:.7});pop(o.ar,p.ar.t-0.08,t,{y:60,s0:.85});pop(o.arn,p.ar.t,t,{y:20});
+   const lvOn=t>=p.lv.t-0.1;
+   if(o.ft){pop(o.ft,p.extra.t,t,{rot:8,fim:p.lv.t-0.25,s0:.85});o.ft.style.transform+=' rotate(3deg)'}
+   if(o.nt)o.nt.forEach((e,i)=>pop(e,p.extra.itens[i].t,t,{fim:p.lv.t-0.25,s0:.7}));
+   pop(o.sim,p.t_sim,t,{s0:.7});pop(o.seta,p.t_sim,t,{s0:.4});pop(o.lv,p.lv.t-0.08,t,{y:60,s0:.85});pop(o.lvn,p.lv.t,t,{y:20});
+   // árabe apaga um pouco quando a grife entra; grife pulsa
+   const d=cl((t-p.lv.t)/0.4);o.ar.style.opacity=(parseFloat(o.ar.style.opacity)*(1-0.15*d)).toFixed(3);
+   if(lvOn){const gl=o.lv.querySelector('.glow');gl.style.opacity=(0.75+0.25*Math.sin((t-p.lv.t)*4)).toFixed(3)}
+   pop(o.rod,p.rod.t,t,{s0:.75})});
+ // segredo
+ if(janela(sg,S.t0,S.t1,t)){pop(sN,S.t0,t);
+   const perOut=cl((t-(S.t_perg-0.2))/0.2);pop(sPer,S.t_per,t,{s0:.6});sPer.style.opacity=(parseFloat(sPer.style.opacity)*(1-perOut)).toFixed(3);
+   pop(sSp,S.t_perg,t);pop(sPg,S.t_perg+0.15,t,{s0:.7});pop(sNao,S.t_nao,t,{s0:.7});
+   pop(sF,S.t0,t,{y:50,s0:.9});const r=cl((t-S.t_rev)/0.45);
+   sImg.style.filter=`blur(${(20*(1-eo(r))).toFixed(1)}px) brightness(${(0.5+0.5*eo(r)).toFixed(2)}) saturate(${(0.6+0.4*eo(r)).toFixed(2)}) drop-shadow(0 26px 34px rgba(0,0,0,.55))`;
+   sF.querySelector('.glow').style.opacity=(eo(r)*(0.75+0.25*Math.sin((t-S.t_rev)*4))).toFixed(3);
+   sF.style.transform+=` scale(${(1+0.06*Math.sin(Math.PI*cl((t-S.t_rev)/0.6))).toFixed(3)})`;
+   sQ.style.opacity=(cl((t-S.t0-0.2)/0.3)*(1-r)).toFixed(3);sQ.style.transform=`scale(${(1+0.05*Math.sin(t*4)).toFixed(3)})`;
+   sNt.forEach((e,i)=>pop(e,S.notas[i].t,t,{s0:.7,fim:S.t_rev-0.2}));
+   pop(sFt,S.foto.t,t,{rot:-9,fim:S.foto.fim,s0:.85});sFt.style.transform+=' rotate(4deg)';
+   pop(sNm,S.t_rev,t,{s0:.7})}
+ // cta
+ if(t>=CT.t0){const g=cl((t-CT.t0)/0.3),o=cl((t-D.FALA_FIM-0.15)/0.45);cta.style.opacity=(g*(1-o)).toFixed(3);
+   pop(c1,CT.t0,t,{s0:1.1});pop(c2,CT.t_so,t);pop(c3,CT.t_segue,t,{s0:.75});pop(c4,CT.t_mais,t);
+   CTF.forEach(({f,nm},i)=>{pop(f,CT.t0+0.1+0.12*i,t,{y:50});pop(nm,CT.t0+0.25+0.12*i,t)})}else cta.style.opacity=0;
+ $('#ass').style.opacity=cl((t-D.FALA_FIM-0.5)/0.4);
+ // legenda desde o quadro 0 (caixa escura na capa)
+ let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+ if(gi!==legAtual){legAtual=gi;cx.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+ leg.className=t<C0.fim?'nacapa':'';leg.style.opacity=gi>=0&&t<D.FALA_FIM+0.1?1:0;
+};
+</script></body></html>

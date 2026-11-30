@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MB;src:url(fontes/Montserrat-Black.ttf)}
+@font-face{font-family:MX;src:url(fontes/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:MBo;src:url(fontes/Montserrat-Bold.ttf)}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--luz:#1A4A52;--amb:#D49A4E;--cre:#F2E8D8;--ama:#FFC93C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--pet)}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1100px at 50% 34%,var(--luz) 0%,var(--pet) 55%,var(--noite) 100%)}
+#moldura{position:absolute;inset:34px;border:3px solid var(--amb);border-radius:26px;opacity:.5}
+.c{position:absolute;left:0;right:0;text-align:center}
+.t1{font-family:MBo;font-size:38px;color:var(--amb);letter-spacing:9px}
+.t2{font-family:GB;color:var(--cre);letter-spacing:3px;line-height:1;text-shadow:0 6px 0 rgba(212,154,78,.55)}
+.pill{display:inline-block;font-family:MX;font-size:42px;color:var(--pet);background:var(--cre);padding:15px 36px 13px;border-radius:999px;letter-spacing:1px;line-height:1.2;white-space:nowrap}
+.pill.ama{background:var(--ama);color:var(--pet);box-shadow:0 0 34px rgba(255,201,60,.45)}
+.pill.cont{background:rgba(10,31,35,.55);color:var(--cre);border:3px solid var(--cre)}
+.marca{display:inline-block;font-family:GB;font-size:44px;letter-spacing:3px;color:var(--cre);background:var(--noite);border:3px solid var(--amb);padding:16px 34px 12px;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.35);white-space:nowrap}
+.pill .hl{background:var(--ama);color:var(--pet);padding:0 12px;border-radius:10px}
+/* janela do iceberg */
+#janela{position:absolute;left:0;right:0;top:330px;height:1100px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 70px,#000 1030px,transparent 1100px)}
+#mundo{position:absolute;left:0;top:0;width:1080px;transform-origin:0 0}
+#mundo svg{position:absolute;left:0;top:0;overflow:visible}
+.row{position:absolute;left:0;width:1080px;display:flex;justify-content:center;gap:22px;transform:translateY(-50%)}
+.it{opacity:0;display:inline-block}
+.num{position:absolute;left:44px;width:70px;height:70px;margin-top:-35px;border-radius:50%;border:3px solid var(--amb);color:var(--amb);font-family:MX;font-size:36px;display:flex;align-items:center;justify-content:center;background:rgba(10,31,35,.6)}
+.num.on{background:var(--ama);border-color:var(--ama);color:var(--pet);box-shadow:0 0 30px rgba(255,201,60,.55)}
+.foto{position:absolute;padding:12px;background:var(--cre);border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.5);opacity:0}
+.foto .in{position:relative;width:100%;height:100%;border-radius:12px;overflow:hidden}
+.foto .in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto .cr{position:absolute;right:20px;bottom:18px;font-family:MBo;font-size:15px;color:#fff;opacity:.8;text-shadow:0 1px 3px #000;letter-spacing:1px}
+/* camadas da tela */
+.cena{position:absolute;inset:0;opacity:0}
+#cab{position:absolute;left:0;right:0;top:120px;text-align:center;opacity:0}
+#cab .n{font-family:MBo;font-size:36px;color:var(--amb);letter-spacing:12px}
+#cab .tt{font-family:GB;font-size:104px;color:var(--cre);letter-spacing:3px;line-height:1;margin-top:18px;text-shadow:0 6px 0 rgba(212,154,78,.55);white-space:nowrap}
+.lab{position:absolute;left:560px;display:flex;align-items:center;gap:16px;transform:translateY(-50%);opacity:0}
+.lab b{width:54px;height:54px;border-radius:50%;border:3px solid var(--amb);color:var(--amb);font-family:MX;font-size:28px;display:flex;align-items:center;justify-content:center}
+.lab span{font-family:MX;font-size:36px;color:var(--cre);letter-spacing:1px}
+.lab.q b{border-color:var(--ama);color:var(--ama)}.lab.q span{color:var(--ama);font-family:GB;font-size:44px}
+.lab i{position:absolute;right:100%;top:50%;height:0;border-top:3px dashed rgba(212,154,78,.6);margin-right:12px}
+#leg{position:absolute;left:50px;right:50px;top:1450px;height:130px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+#leg span{font-family:MX;font-size:58px;color:var(--cre);margin:0 9px;display:inline-block;text-transform:uppercase;letter-spacing:.5px;padding:0 8px;border-radius:10px;text-shadow:0 3px 0 rgba(10,31,35,.6)}
+#leg span.h{background:var(--amb);color:var(--noite);text-shadow:none}
+#ass{position:absolute;left:0;right:0;top:820px;text-align:center;opacity:0}
+#ass b{display:block;font-family:GB;font-size:92px;color:var(--cre);letter-spacing:12px}
+#ass i{display:block;font-style:normal;font-family:MBo;font-size:40px;color:var(--amb);margin-top:16px;letter-spacing:4px}
+</style></head><body>
+<div id="bg"></div><div id="moldura"></div>
+<div id="janela"><div id="mundo"></div></div>
+<div id="labs"></div>
+<div id="cab"><div class="n"></div><div class="tt"></div></div>
+<div id="stage"></div>
+<div id="leg"></div>
+<div id="ass"><b>VALOTA PARFUM</b><i>@valotaparfum</i></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s),stage=$('#stage'),mundo=$('#mundo');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2,eb=p=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+const NV=D.NIVEIS,H=D.H,WL=D.AGUA;
+// ── ICEBERG (SVG no mundo)
+const poly=D.GELO.map(p=>p.join(',')).join(' ');
+let svg=`<svg width="1080" height="${H}" viewBox="0 0 1080 ${H}">
+<defs>
+ <linearGradient id="gAgua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A4A52" stop-opacity=".55"/><stop offset="1" stop-color="#0A1F23" stop-opacity=".9"/></linearGradient>
+ <linearGradient id="gGelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2E8D8"/><stop offset="${(WL/H).toFixed(3)}" stop-color="#E3D4BA"/><stop offset="${(WL/H+.002).toFixed(3)}" stop-color="#3C6E73"/><stop offset=".55" stop-color="#1A4A52"/><stop offset="1" stop-color="#0A1F23"/></linearGradient>
+ <clipPath id="cpG"><polygon points="${poly}"/></clipPath>
+</defs>
+<rect x="-6000" y="${WL}" width="13080" height="${H-WL+6000}" fill="url(#gAgua)"/>
+<polygon points="${poly}" fill="url(#gGelo)" stroke="#F2E8D8" stroke-opacity=".45" stroke-width="4"/>
+<g clip-path="url(#cpG)">
+ <polygon points="${D.FACETA.map(p=>p.join(',')).join(' ')}" fill="#0F2E33" opacity=".14"/>
+ ${NV.slice(1).map(n=>`<line x1="0" x2="1080" y1="${n.y0}" y2="${n.y0}" stroke="#D49A4E" stroke-opacity=".55" stroke-width="4" stroke-dasharray="22 16"/>`).join('')}
+</g>
+<path d="M-3000 ${WL} ${Array.from({length:110},(_,i)=>`Q ${-3000+i*64+32} ${WL+(i%2?14:-14)} ${-3000+(i+1)*64} ${WL}`).join(' ')}" fill="none" stroke="#F2E8D8" stroke-opacity=".7" stroke-width="5"/>
+</svg>`;
+mundo.style.height=H+'px';mundo.innerHTML=svg;
+// números e conteúdo de cada nível
+const ITENS=[];
+NV.forEach((n,i)=>{
+ const nb=document.createElement('div');nb.className='num';nb.textContent=i+1;nb.style.top=n.cy+'px';mundo.appendChild(nb);n.nb=nb;
+ n.rows.forEach((r,j)=>{const row=document.createElement('div');row.className='row';row.style.top=r.y+'px';
+  r.it.forEach(it=>{const e=document.createElement('div');e.className='it';
+   e.innerHTML=it.k==='marca'?`<span class="marca" style="${it.fs?'font-size:'+it.fs+'px':''}">${it.txt}</span>`:`<span class="pill ${it.k}" style="${it.fs?'font-size:'+it.fs+'px':''}">${it.txt}</span>`;
+   row.appendChild(e);ITENS.push({e,t:it.t,nivel:i})});mundo.appendChild(row)});
+});
+// interrogação do fundo
+const q=document.createElement('div');q.className='row';q.style.top=D.Q.y+'px';q.innerHTML=`<div style="font-family:GB;font-size:260px;color:#FFC93C;text-shadow:0 0 50px rgba(255,201,60,.55);line-height:1">?</div>`;mundo.appendChild(q);
+// fotos dentro do nível 7
+function foto(f){const d=document.createElement('div');d.className='foto';Object.assign(d.style,{left:f.x+'px',top:f.y+'px',width:f.w+'px',height:f.h+'px'});d.innerHTML=`<div class="in"><img src="${f.img}" style="object-position:${f.pos||'50% 50%'}">${f.cr?`<div class="cr">${f.cr}</div>`:''}</div>`;return d}
+const FM=D.FOTOS_MUNDO.map(f=>{const d=foto(f);mundo.appendChild(d);return {d,f}});
+// rótulos da capa
+const labs=$('#labs');const LB=NV.map((n,i)=>{const d=document.createElement('div');d.className='lab'+(i===6?' q':'');d.innerHTML=`<i></i><b>${i+1}</b><span>${i===6?'?':n.nome}</span>`;labs.appendChild(d);return d});
+// cenas da tela
+function el(html,id){const d=document.createElement('div');d.className='cena';d.id=id;d.innerHTML=html;stage.appendChild(d);return d}
+const hook=el(`<div class="c" style="top:${D.HOOK.y}px"><div class="t2" style="font-size:96px">${D.HOOK.l1}</div><div class="t2" style="font-size:132px;margin-top:14px">${D.HOOK.l2}</div></div><div class="c hk2" style="top:${D.HOOK.y2}px"><span class="pill" style="font-size:44px">${D.HOOK.pill}</span></div>`,'hook');
+const V=D.VOLTA;
+const volta=el(`<div class="c topo" style="top:${V.topo_y}px;opacity:0"><div class="t1">${V.topo_t1}</div><div class="t2" style="font-size:120px;margin-top:14px">${V.topo}</div></div>
+ <svg style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible"><path id="seta" d="M540 ${V.seta[0]} L540 ${V.seta[1]}" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 18" fill="none"/><path id="ponta" d="M500 ${V.seta[1]+44} L540 ${V.seta[1]} L580 ${V.seta[1]+44}" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0"/></svg>
+ <div class="c amb" style="top:${V.amb_y}px;opacity:0"><span class="pill ama" style="font-size:54px">${V.amb}</span></div>
+ <div class="c imi" style="top:${V.imi_y}px;opacity:0"><span class="pill cont">${V.imi}</span></div>
+ <div class="c imi2" style="top:${V.imi_y}px;opacity:0"><span class="pill ama">${V.imi2}</span></div>`,'volta');
+const fV=foto(V.foto);volta.appendChild(fV);
+const P=D.PONTE;
+const ponte=el(`<div class="c a" style="top:${P.a_y}px;opacity:0"><div style="font-family:MX;font-size:46px;color:var(--cre);letter-spacing:2px">${P.a}</div></div><div class="c b" style="top:${P.b_y}px;opacity:0"><span class="pill ama" style="font-size:66px;padding:20px 46px 16px">${P.b}</span></div>`,'ponte');
+const fP=foto(P.foto);ponte.appendChild(fP);
+const C=D.CTA;
+const cta=el(`<div class="c" style="top:${C.y}px"><div class="t2" style="font-size:112px">${C.t}</div></div><div class="c segue" style="top:${C.y2}px;opacity:0"><span class="pill ama" style="font-size:52px">${C.segue}</span></div><div class="c mais" style="top:${C.y3}px;opacity:0"><span class="pill cont" style="font-size:34px">${C.mais}</span></div>`,'cta');
+// ── câmera
+function cam(t){let k=D.CAM[0],prev=D.CAM[0];for(const c of D.CAM){if(t>=c.t){prev=k;k=c}}
+ // estado anterior → atual com transição
+ const idx=D.CAM.indexOf(k);const a=idx>0?D.CAM[idx-1]:k;const p=eio(cl((t-k.t)/(k.d||0.9)));
+ const L=(x,y)=>x+(y-x)*p;return {s:L(a.s,k.s),cy:L(a.cy,k.cy),cx:L(a.cx,k.cx),wc:L(a.wc,k.wc),op:L(a.op??1,k.op??1)}}
+const cab=$('#cab'),leg=$('#leg');let legAtual=-1,cabAtual=-1;
+function pop(e,t0,dur=0.3){const g=cl((t-t0)/dur);return g}
+let t=0;
+window.render=function(tt){t=tt;
+ // câmera
+ const c=cam(t);mundo.style.transform=`translate(${(c.cx-540*c.s).toFixed(2)}px,${(c.wc-c.cy*c.s).toFixed(2)}px) scale(${c.s.toFixed(4)})`;
+ $('#janela').style.opacity=c.op.toFixed(3);
+ // nível ativo
+ let at=-1;D.NIVEIS.forEach((n,i)=>{if(t>=n.t0&&t<n.t1)at=i});
+ D.NIVEIS.forEach((n,i)=>{n.nb.className='num'+(i===at?' on':'');n.nb.style.opacity=cl((c.s-0.45)/0.3).toFixed(3)});
+ ITENS.forEach(o=>{const g=cl((t-o.t)/0.3);const dim=(at>=0&&o.nivel!==at)?0.35:1;o.e.style.opacity=(g*dim).toFixed(3);o.e.style.transform=`scale(${(0.8+0.2*eb(g)).toFixed(3)})`});
+ // interrogação: some quando o âmbar gris aparece
+ const qr=cl((t-D.Q.fim)/0.25);q.style.opacity=(1-qr).toFixed(3);q.firstChild.style.transform=`scale(${(1+0.06*Math.sin(t*3)).toFixed(3)})`;
+ FM.forEach(({d,f})=>{const g=cl((t-f.t)/0.45),o=cl((t-f.fim)/0.3);d.style.opacity=(eo(g)*(1-o)).toFixed(3);d.style.transform=`rotate(${(f.rot+(f.rot>0?6:-6)*(1-eb(g))).toFixed(2)}deg) scale(${(0.88+0.12*eb(g)).toFixed(3)})`;d.querySelector('img').style.transform=`scale(${(1.04+0.05*cl((t-f.t)/5)).toFixed(4)})`});
+ // rótulos da capa (só na abertura)
+ const lo=1-cl((t-(D.LAB_FIM-0.35))/0.35);LB.forEach((d,i)=>{const n=D.NIVEIS[i];const y=330+c.wc+(n.cy-c.cy)*c.s;const g=cl((t-0.25-0.12*i)/0.35);d.style.top=y+'px';d.style.opacity=(g*lo).toFixed(3);
+   const xr=c.cx+(i===6?120:Math.min(300,(n.half||250)))*c.s;d.querySelector('i').style.width=Math.max(0,560-16-xr)+'px'});
+ // gancho fixo (0 → LAB_FIM)
+ const ho=t<D.LAB_FIM-0.2?1:cl((D.LAB_FIM-t)/0.2);hook.style.opacity=ho;hook.querySelector('.t2').parentNode.style.transform=`scale(${(1.08-0.08*eo(cl(t/0.5))).toFixed(3)})`;
+ const hk=cl((t-0.3)/0.35);const h2=hook.querySelector('.hk2');h2.style.opacity=hk;h2.style.transform=`scale(${(0.85+0.15*eb(hk)).toFixed(3)})`;
+ // cabeçalho por nível
+ let ci=-1;D.CAB.forEach((h,i)=>{if(t>=h.t0&&t<h.t1)ci=i});
+ if(ci!==cabAtual){cabAtual=ci;if(ci>=0){cab.querySelector('.n').textContent=D.CAB[ci].n;const tt=cab.querySelector('.tt');tt.textContent=D.CAB[ci].tt;tt.style.fontSize=(D.CAB[ci].fs||104)+'px'}}
+ if(ci>=0){const h=D.CAB[ci];const g=cl((t-h.t0)/0.3),o=cl((t-(h.t1-0.15))/0.15);cab.style.opacity=(g*(h.fora?1-o:1)).toFixed(3);cab.querySelector('.tt').style.transform=`scale(${(0.86+0.14*eb(g)).toFixed(3)})`}else cab.style.opacity=0;
+ // volta
+ const VT=D.VOLTA;if(t>=VT.t0&&t<VT.t1){volta.style.opacity=(cl((t-VT.t0)/0.3)*(1-cl((t-(VT.t1-0.2))/0.2))).toFixed(3);
+   const sd=cl((t-VT.t_seta)/1.1),len=VT.seta[0]-VT.seta[1];const sp=$('#seta');sp.setAttribute('d',`M540 ${VT.seta[0]} L540 ${(VT.seta[0]-len*eo(sd)).toFixed(1)}`);$('#ponta').setAttribute('opacity',sd>=1?1:0);
+   const pf=cl((t-VT.t0)/0.45);fV.style.opacity=eo(pf).toFixed(3);fV.style.transform=`rotate(${(VT.foto.rot*(1)).toFixed(2)}deg) scale(${(0.9+0.1*eb(pf)+(t>VT.t_glow?0.03*Math.sin((t-VT.t_glow)*6)**2:0)).toFixed(3)})`;
+   const am=cl((t-VT.t_amb)/0.3);const ae=volta.querySelector('.amb');ae.style.opacity=am;ae.style.transform=`scale(${(0.8+0.2*eb(am)).toFixed(3)})`;
+   const tp=cl((t-VT.t_topo)/0.35);const te=volta.querySelector('.topo');te.style.opacity=tp;te.style.transform=`scale(${(0.75+0.25*eb(tp)).toFixed(3)})`;
+   if(t>VT.t_glow){te.querySelector('.t2').style.textShadow=`0 6px 0 rgba(212,154,78,.55),0 0 ${(30+40*Math.sin((t-VT.t_glow)*4)**2).toFixed(0)}px rgba(255,201,60,.6)`}
+   const im=cl((t-VT.t_imi)/0.3),im2=cl((t-VT.t_imi2)/0.3);const ie=volta.querySelector('.imi'),ie2=volta.querySelector('.imi2');ie.style.opacity=(im*(1-im2)).toFixed(3);ie2.style.opacity=im2.toFixed(3);ie2.style.transform=`scale(${(0.85+0.15*eb(im2)).toFixed(3)})`;
+ }else volta.style.opacity=0;
+ // ponte
+ const PT=D.PONTE;if(t>=PT.t0&&t<PT.t1){ponte.style.opacity=(cl((t-PT.t0)/0.3)*(1-cl((t-(PT.t1-0.2))/0.2))).toFixed(3);
+   const pf=cl((t-PT.t0)/0.45);fP.style.opacity=eo(pf).toFixed(3);fP.style.transform=`rotate(${(PT.foto.rot+6*(1-eb(pf))).toFixed(2)}deg) scale(${(0.9+0.1*eb(pf)).toFixed(3)})`;fP.querySelector('img').style.transform=`scale(${(1.04+0.06*cl((t-PT.t0)/3)).toFixed(4)})`;
+   const a=cl((t-PT.t_a)/0.3),b=cl((t-PT.t_b)/0.3);ponte.querySelector('.a').style.opacity=a;const be=ponte.querySelector('.b');be.style.opacity=b;be.style.transform=`scale(${(0.7+0.3*eb(b)).toFixed(3)})`;
+ }else ponte.style.opacity=0;
+ // cta
+ const CT=D.CTA;if(t>=CT.t0){const g=cl((t-CT.t0)/0.35),o=cl((t-D.FALA_FIM-0.15)/0.45);cta.style.opacity=(g*(1-o)).toFixed(3);cta.querySelector('.t2').style.transform=`scale(${(1.1-0.1*eo(g)).toFixed(3)})`;
+   const s=cl((t-CT.t_segue)/0.35),m=cl((t-CT.t_mais)/0.35);const se=cta.querySelector('.segue'),me=cta.querySelector('.mais');se.style.opacity=s;se.style.transform=`scale(${(0.8+0.2*eb(s)).toFixed(3)})`;me.style.opacity=m}else cta.style.opacity=0;
+ $('#ass').style.opacity=cl((t-D.FALA_FIM-0.5)/0.4);
+ // legenda (desde o quadro 0)
+ let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+ if(gi!==legAtual){legAtual=gi;leg.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+ leg.style.opacity=gi>=0&&t<D.FALA_FIM+0.1?1:0;
+};
+</script></body></html>

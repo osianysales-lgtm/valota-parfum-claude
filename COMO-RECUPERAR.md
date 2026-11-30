@@ -2,6 +2,13 @@
 
 Aqui está tudo que o Claude aprendeu e usa no projeto Valota Parfum: regras (`CLAUDE.md`, `REGRA-CONECTIVOS.md`), squads, templates, copy, direção de arte e, na pasta `claude-config/`, as **memórias** e as **skills** (Animador Zero/bonecos, efeito, HyperFrames, media-use).
 
+**Pastas do backup:**
+- `claude-config/memoria/`: memórias do projeto ClaudCode;
+- `claude-config/memoria-home/`: memórias da pasta pessoal (onde estão os moldes mais novos: iceberg, laudo, notas, signos, horários, ranking creme etc.);
+- `claude-config/memoria-arquivos/`: memórias antigas (paleta oficial, avatar, HeyGen);
+- `controle-conteudo/`: o sistema de controle dos 6 posts/dia (cópia de Documentos/Controle de Conteúdo Valota Parfum);
+- `squads/.../output/` e `referencias/`: roteiros, scripts e planos de cada vídeo. O que for apagado do Mac pra liberar espaço **continua no GitHub**.
+
 **Não está aqui:**
 - chaves de API (arquivos `.env`), que precisam ser recriadas no computador novo;
 - vídeos `.mp4`/`.mov`, imagens e áudios de posts já publicados;

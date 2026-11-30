@@ -19,6 +19,8 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+if not Path(CHROME).exists():
+    CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 LARGURA, ALTURA = 1080, 1350
 
 # Paleta oficial Petróleo & Âmbar (nenhum HEX novo)

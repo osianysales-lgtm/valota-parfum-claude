@@ -25,7 +25,7 @@ Em 11/11/2026 a Osiany recusou estratégias de cor por tema, por pilar e por hor
 
 **How to apply:**
 - Dentro de cada formato, **intercalar os templates** (último avatar AV1 → próximo AV2; última narração creme → próxima âmbar). Antes de cada peça, olhar o último do mesmo formato em `squad-editor/output/` e no `direcao-de-arte/feed-log.csv`, dizer a ela qual é a vez e registrar o template usado.
-- Isso **substitui** a regra 50/30/15/5 do feed e o "âmbar 1 a cada 20". A grade se equilibra pelo mix de formatos do plano (2 carrosséis, 2 narrações e 2 avatares por dia).
+- ~~Isso substitui a regra 50/30/15/5 do feed e o "âmbar 1 a cada 20".~~ **CORRIGIDO em 26/11/2026:** a proporção do feed VOLTOU a valer e vem antes da alternância: 50% petróleo (dominante), 30% creme, âmbar 1 a cada 20. Ver [[proporcao-feed-petroleo-dominante]].
 - Continuam valendo as regras da cartela ([[paleta-50-50-cores-familia]]): 50% base + 50% famílias dentro de cada peça, sem texto âmbar/amarelo sobre o creme, sem HEX novo, fontes grossas em fundo claro.
 - **AV2 aprovado (formato e cor) em 11/11/2026.** Em 11/11/2026 ainda faltava criar: o modelo do AV2, CA2 e CA3.
 

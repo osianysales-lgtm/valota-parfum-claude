@@ -1,0 +1,19 @@
+- [Check expxagents memory first](check-expxagents-memory-first.md) — profile info lives in _expxagents/_memory/company.md; don't re-ask
+- [Video squad voice + SFX](video-squad-voice-sfx.md) — always the ElevenLabs voice ID from root .env (Elevenlabs_voz_id), speed 0.95 + biblioteca_audio SFX
+- [Perfume images from Google](perfume-images-from-google.md) — real perfume photos via Google/MCP; fallback Época Cosméticos VTEX API (curl --compressed); notes from Commons
+- [Valota bio site](valota-bio-site.md) — site-valota/ on Vercel (valotaparfum.vercel.app), redeploy command inside
+- [Videos use real photos](video-style-real-photos.md) — real bottle photos (official frontal shots), upright, no box-opening animation, never cartoons
+- [Efeito skill for videos](efeito-skill-video-effects.md) — use /efeito creatively on edits; ranking only when user asks
+- [Edição padrão: notas em PNG](edicao-notas-png-padrao.md) — estilo @matheusueta: notas faladas viram PNG recortado, cartela de título, texto amarelo, SFX; notas via Fragrantica (Playwright)
+- [Squad de copy viral](copy-viral-squad.md) — squads/@valotaparfum/copy-viral-perfumes, baseada nos PDFs de "projeto copy"; sempre perguntar duração
+- [Top 5 video template](top5-video-template.md) — approved structure for Top 5 or ranking videos; template in squad-editor/animacoes/modelos/top5_ranking
+- [Note images feedback](video-note-images-feedback.md) — abacaxi and baunilha PNGs from v3 rejected; source new ones
+- [HyperFrames motion videos](hyperframes-videos.md) — SVG/GSAP comedy edits; v12-checkup-olfato gen.js = base na paleta oficial (atores + adereços, @font-face obrigatório)
+- [Baunilha: imagem fixa](baunilha-imagem-fixa.md) — sempre usar extrato-de-baunilha-1.png do 1320hub, bem recortada
+- [Edição de gravação própria](edicao-gravacao-propria-prefs.md) — grade frio, esmaecido nas bordas, zoom animado nos cortes, legenda baixa
+- [Formato de vídeo + avatar HeyGen](video-formato-avatar-heygen.md) — sempre perguntar formato; avatar = Caminho 4 via tools/avatar.js (aceita --avatar <look> do grupo do .env); trilha árabe na biblioteca
+- [Anúncio cliente + voz masculina](anuncio-cliente-voz-masculina.md) — MV Náutica (v10 barco, v11 conjunto+vídeo do cliente): voz masculina via voz_masculina.js; modelos de anúncio em HyperFrames
+- [Brand squad Valota](brand-squad-valota.md) — @community/brand-squad defines brand + science-based palette for new Instagram; visual-identity-squad rejected
+- [Legibilidade visual Valota](valota-legibilidade-visual.md) — no thin fonts, crisp stamps, harmonized colors, WCAG-checked text in every visual
+- [PALETA OFICIAL VALOTA](valota-paleta-oficial.md) — SEMPRE em todo vídeo/conteúdo de perfume: Petróleo #0F2E33, creme, âmbar, amarelo Selo #FFC93C, Bodoni/Anton/Figtree
+- [Avatar osianyreal](avatar-osianyreal.md) — 2º avatar HeyGen (heygen_avatar_osianyreal, avatar.js --perfil osianyreal); só a imagem, voz sempre ElevenLabs; sempre perguntar qual avatar usar

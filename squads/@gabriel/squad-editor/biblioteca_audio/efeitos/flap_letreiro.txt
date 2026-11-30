@@ -1,0 +1,3 @@
+prompt: split-flap airport departure board flipping letters, quick mechanical flutter of small cards, clean, close
+duracao: 0.9
+fonte: ElevenLabs Sound Effects (eleven_text_to_sound_v2)

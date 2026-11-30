@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Montserrat'; src: url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf'); font-weight: 100 900; }
+@font-face { font-family: 'Gotham'; src: url('file:///Users/osianysales/Library/Fonts/Gotham%20Black.otf'); font-weight: 900; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Montserrat'; }
+.s { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #F2E8D8; color: #0F2E33; }
+.topo { position: absolute; left: 64px; right: 64px; top: 52px; display: flex; justify-content: space-between;
+        font-size: 22px; font-weight: 600; letter-spacing: 6px; text-transform: uppercase; z-index: 3; }
+.topo b { font-weight: 800; }
+.topo.claro { color: #FBF6EE; text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+.fio { position: absolute; left: 64px; right: 64px; top: 98px; height: 2px; background: currentColor; opacity: .25; z-index: 3; }
+.topo.claro + .fio { background: #FBF6EE; opacity: .45; }
+
+/* ---------- slide de nota ---------- */
+.foto { position: absolute; left: 0; top: 0; width: 1080px; height: 560px; background-size: cover; z-index: 1; filter: saturate(1.18) contrast(1.04);
+        -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 68%, transparent 100%); }
+.fundo { position: absolute; left: 0; right: 0; top: 330px; bottom: 0; background-size: cover; filter: saturate(1.25); }
+.veu { position: absolute; left: 0; right: 0; top: 330px; bottom: 0;
+       background: linear-gradient(180deg, rgba(242,232,216,.35) 0%, rgba(242,232,216,.74) 26%, rgba(242,232,216,.78) 100%); }
+.capa .fundo { top: 0; } .capa .veu { top: 0; background: linear-gradient(180deg, rgba(242,232,216,.90) 0%, rgba(242,232,216,.86) 55%, rgba(242,232,216,.70) 100%); }
+.foto::after { content: ''; position: absolute; inset: 0;
+               background: linear-gradient(180deg, rgba(10,31,35,.55) 0%, rgba(10,31,35,0) 30%); }
+.selo { position: absolute; left: 64px; top: 384px; background: #0F2E33; color: #FBF6EE; padding: 24px 44px 28px; border-radius: 6px;
+        box-shadow: 0 18px 40px rgba(10,31,35,.28); z-index: 2; }
+.selo small { display: block; color: #D49A4E; font-size: 22px; font-weight: 700; letter-spacing: 9px; margin-bottom: 8px; }
+.selo b { font-family: 'Gotham'; font-weight: 900; font-size: 84px; line-height: .95; letter-spacing: 1px; text-transform: uppercase; }
+.desc { z-index: 2; position: absolute; left: 64px; right: 64px; top: 572px; font-size: 31px; line-height: 1.32; text-wrap: balance; font-weight: 400; }
+.desc em { font-style: normal; font-weight: 800; }
+.grade { z-index: 2; position: absolute; left: 40px; right: 40px; top: 666px; display: grid; grid-template-columns: repeat(3, 1fr); row-gap: 34px; }
+.item { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.frasco { position: relative; height: 232px; width: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.frasco::after { content: ''; position: absolute; bottom: -8px; left: 50%; width: 170px; height: 20px; transform: translateX(-50%);
+                 background: radial-gradient(ellipse at center, rgba(15,46,51,.28) 0%, rgba(15,46,51,0) 70%); }
+.frasco img { max-height: 232px; max-width: 230px; object-fit: contain; position: relative; z-index: 1; }
+.nome { margin-top: 22px; font-size: 22px; font-weight: 800; line-height: 1.18; padding: 0 8px; }
+.marca { font-size: 14px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; opacity: .62; margin-top: 7px; }
+
+/* ---------- capa ---------- */
+.capa .pre { position: absolute; left: 64px; top: 196px; font-size: 34px; font-weight: 600; letter-spacing: 11px; text-transform: uppercase; }
+.capa .grande { position: absolute; left: 56px; top: 250px; font-family: 'Gotham'; font-size: 212px; line-height: .9; letter-spacing: -4px; }
+.capa .grande em { font-style: normal; display: inline-block; background: #0F2E33; color: #FFC93C; padding: 14px 30px 0; border-radius: 10px; margin-top: 12px; }
+.capa .apoio { position: absolute; left: 64px; right: 64px; top: 742px; font-size: 38px; line-height: 1.3; font-weight: 400; }
+.capa .apoio em { font-style: normal; font-weight: 800; }
+.bolas { position: absolute; left: 52px; right: 52px; top: 850px; display: flex; justify-content: space-between; }
+.bola { display: flex; flex-direction: column; align-items: center; width: 180px; }
+.bola i { width: 160px; height: 160px; border-radius: 50%; background-size: cover; box-shadow: 0 0 0 5px #F2E8D8, 0 0 0 8px #0F2E33; }
+.bola span { margin-top: 20px; font-size: 20px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase; }
+.fila { position: absolute; left: 40px; right: 40px; bottom: 56px; height: 230px; display: flex; justify-content: space-between; align-items: flex-end; }
+.fila img { max-height: 230px; max-width: 150px; object-fit: contain; filter: drop-shadow(0 12px 14px rgba(15,46,51,.22)); }
+
+/* ---------- final ---------- */
+.fim { background: radial-gradient(120% 90% at 20% 0%, #164048 0%, #0F2E33 45%, #0A1F23 100%); color: #FBF6EE; padding: 0 84px; display: flex; flex-direction: column; }
+.fim .rot { margin-top: 250px; font-size: 26px; font-weight: 700; letter-spacing: 8px; text-transform: uppercase; color: #D49A4E; }
+.fim .titulo { font-family: 'Gotham'; font-size: 92px; line-height: 1.02; margin-top: 26px; letter-spacing: -1px; }
+.fim .titulo em { font-style: normal; color: #D49A4E; }
+.fim .apoio { font-size: 40px; line-height: 1.32; margin-top: 36px; opacity: .88; }
+.cartao { margin: auto 0 70px; background: rgba(251,246,238,.07); border: 1px solid rgba(251,246,238,.14); border-radius: 28px; padding: 30px; }
+.perfil { display: flex; align-items: center; gap: 24px; }
+.perfil img { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 5px #0A1F23, 0 0 0 9px #D49A4E; }
+.perfil div { flex: 1; }
+.perfil b { display: block; font-size: 36px; font-weight: 800; }
+.perfil span { font-size: 28px; opacity: .7; }
+.seguir { background: #D49A4E; color: #0A1F23; font-weight: 800; font-size: 30px; padding: 18px 40px; border-radius: 14px; }
+.minis { display: flex; gap: 12px; margin-top: 26px; }
+.minis img { flex: 1; width: 0; height: 300px; object-fit: cover; object-position: top; border-radius: 12px; }
+</style></head><body><div class="s"><div class="fundo" style="background-image:url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/fundos/maca-fundo.jpg');background-position:center;background-size:cover"></div><div class="veu"></div><div class="topo claro"><span><b>Valota Parfum</b> · guia de notas</span><span>04/05</span></div><div class="fio"></div><div class="foto" style="background-image:url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/fundos/maca.jpg');background-position:center 45%;background-size:cover"></div><div class="selo"><small>NOTA 04</small><b>Maçã</b></div><div class="desc">Verde e crocante: a doçura fresca que <em>agrada todo mundo.</em></div><div class="grade"><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/fakhar-black.png"></div><div class="nome">Fakhar Black</div><div class="marca">Lattafa</div></div><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/9pm.png"></div><div class="nome">9pm</div><div class="marca">Afnan</div></div><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/hawas-ice.png"></div><div class="nome">Hawas Ice</div><div class="marca">Rasasi</div></div><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/aether.png"></div><div class="nome">Aether</div><div class="marca">French Avenue</div></div><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/shaghaf-ahmar.png"></div><div class="nome">Shaghaf Oud Ahmar</div><div class="marca">Swiss Arabian</div></div><div class="item"><div class="frasco"><img src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-28-notas-perfumes-arabes/frascos/ramz-gold.png"></div><div class="nome">Ramz Lattafa Gold</div><div class="marca">Lattafa</div></div></div></div></body></html>

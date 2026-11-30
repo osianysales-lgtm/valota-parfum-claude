@@ -69,6 +69,15 @@ squad:
       description: "Direção de motion — cenas de lettering e de ilustração, símbolo animado e assinatura final, sempre a partir da ficha e das referências (sem identidade fixa)"
       prompt: agents/velma.agent.md
 
+    - id: lupa
+      name: "Lupa"
+      icon: search
+      avatar: "https://api.dicebear.com/9.x/adventurer/svg?seed=Lupa"
+      description: "Revisora de recortes e fotos — fonte oficial em alta, recorte fino (sem halo/serrilhado/mordida), checklist em zoom no fundo petróleo, foto sem crédito escrito; nada entra na Velma sem o ok dela"
+      prompt: agents/lupa.agent.md
+      script: tools/recorte_fino.py
+      usage: ".venv-whisper/bin/python tools/recorte_fino.py foto.png mascara_vision.png saida.png [6 6 42 2 simetrico]  (máscara = recortar-objeto.swift sem aparar)"
+
     - id: dafne
       name: "Dafne"
       icon: video

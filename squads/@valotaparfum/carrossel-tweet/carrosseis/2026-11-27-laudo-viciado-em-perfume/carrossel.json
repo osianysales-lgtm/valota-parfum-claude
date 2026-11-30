@@ -1,0 +1,60 @@
+{
+  "fundo": "creme",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "O laudo saiu: você é viciado em perfume.",
+      "subtitulo": "São 7 sintomas, e se você se reconhecer em 4 ou mais, o caso já não tem cura.",
+      "imagens": [
+        {"marcador": "Diagnóstico:\nviciado em perfume"},
+        {"marcador": "Previsão de cura:\n???"}
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "1. Você cheira o próprio pulso escondido.",
+      "texto": "No ônibus, na reunião, na fila do banco. Você finge que tá coçando o nariz, mas na verdade tá conferindo se o perfume ainda tá ali.\n\nE quando sente, ainda dá aquele sorrisinho sozinho.",
+      "passo": "Gravidade: **leve** → todo mundo começa assim."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "2. Prateleira cheia e \"nenhum perfume pra hoje\".",
+      "texto": "O armário parece vitrine de loja, só que na hora de sair nada combina com o dia, com a roupa nem com o humor.\n\nAí você borrifa três diferentes pra decidir e sai atrasado do mesmo jeito.",
+      "passo": "Gravidade: **moderada** → piora a cada frasco novo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "3. Você segue um estranho no mercado.",
+      "texto": "Alguém passou do seu lado e deixou um rastro bom, então você dá a volta no corredor do arroz só pra sentir de novo e tentar adivinhar qual é.\n\nPerguntar o nome? Jamais. Você prefere passar a semana pesquisando.",
+      "passo": "Gravidade: **moderada** → o corredor do arroz que o diga."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "4. Escolhe o perfume antes da roupa.",
+      "texto": "Pra todo mundo a roupa vem primeiro, mas pra você é o contrário: o perfume decide o dia e a roupa só acompanha.\n\nTem até perfume de reunião, de date, de academia e de \"hoje não quero falar com ninguém\".",
+      "passo": "Gravidade: **alta** → já virou estilo de vida."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "5. Na Black Friday, era \"só um\".",
+      "texto": "Você entrou jurando que ia levar um perfume só, mas aí veio o desconto, depois o frete grátis, depois o \"leva dois\".\n\nO carrinho fechou com quatro e você ainda chama isso de economia.",
+      "passo": "Gravidade: **alta** → e o cartão sabe disso."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "6. Guarda todas as caixas (e o frasco vazio também).",
+      "texto": "Jogar caixa fora parece crime, e o frasco que acabou fica na prateleira porque \"é bonito\" e porque um dia você pode querer cheirar de novo.\n\nQuem mora com você já desistiu de perguntar.",
+      "passo": "Gravidade: **grave** → não tem mais volta."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "7. Quando te elogiam, você dá uma aula.",
+      "texto": "A pessoa só perguntou o nome do perfume, só que você explica a saída, o fundo, de qual grife ele lembra e quanto tempo dura na pele.\n\nEla nunca mais perguntou nada, mas você continua achando que ela adorou.",
+      "passo": "Gravidade: **sem previsão de cura** → igual à minha."
+    },
+    {
+      "tipo": "final",
+      "texto": "Se você se reconheceu, compartilha com aquele amigo que tem todos os sintomas e segue a **Valota Parfum** pra mais dicas e achados de perfumaria :)"
+    }
+  ]
+}
