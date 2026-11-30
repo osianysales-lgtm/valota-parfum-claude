@@ -1,0 +1,72 @@
+[
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/bleu.png",
+  "largura": 686,
+  "altura": 940,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/dive.png",
+  "largura": 386,
+  "altura": 940,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/fakhar.png",
+  "largura": 575,
+  "altura": 940,
+  "halo_pct": 3,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/hawas.png",
+  "largura": 522,
+  "altura": 940,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/immensite.png",
+  "largura": 387,
+  "altura": 939,
+  "halo_pct": 2,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/immortal.png",
+  "largura": 366,
+  "altura": 939,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/invictus.png",
+  "largura": 618,
+  "altura": 939,
+  "halo_pct": 1,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/sauvage.png",
+  "largura": 402,
+  "altura": 933,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/urban.png",
+  "largura": 599,
+  "altura": 939,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v109-arabes-frescos-assinatura/frascos/png/ysly.png",
+  "largura": 404,
+  "altura": 940,
+  "halo_pct": 8,
+  "problemas": []
+ }
+]

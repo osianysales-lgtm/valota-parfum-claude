@@ -90,3 +90,5 @@ Instagram: ⭐#nomedoperfume ⭐#marcanome ... #perfumesarabes #perfume #cheiros
 - Emojis em excesso: no máximo 2–3 por legenda.
 - Legenda que só resume ou repete o que foi falado no vídeo.
 - CTA de "comenta aqui" como padrão.
+- Legenda longa (Osiany, 29/11/2026: "deixa menor"): no Instagram, só a 1ª linha de gancho, 1 linha de dica e o CTA.
+- Incentivar frasco menor, decant, amostra ou "testar antes do frasco grande" (Osiany, 29/11/2026): ela vende o frasco.

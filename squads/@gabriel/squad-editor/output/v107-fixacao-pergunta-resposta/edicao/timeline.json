@@ -1,0 +1,450 @@
+{
+ "fim": 71.152,
+ "total": 13,
+ "cap": [
+  {
+   "s": 0.0,
+   "e": 0.731,
+   "html": "Bora testar?",
+   "ele": 1
+  },
+  {
+   "s": 0.731,
+   "e": 2.768,
+   "html": "Quanto tempo fixa cada árabe?",
+   "ele": 1
+  },
+  {
+   "s": 2.768,
+   "e": 4.868,
+   "html": "Eu falo o nome, você me diz as horas.",
+   "ele": 1
+  },
+  {
+   "s": 4.868,
+   "e": 6.843,
+   "html": "Primeiro, <i>Club de Nuit Elite</i>!",
+   "ele": 1
+  },
+  {
+   "s": 7.412,
+   "e": 8.376,
+   "html": "Perfumaço. Esse perfume"
+  },
+  {
+   "s": 8.376,
+   "e": 9.539,
+   "html": "vai umas <b class=h>8</b> <b class=h>horas,</b>"
+  },
+  {
+   "s": 9.539,
+   "e": 10.367,
+   "html": "tranquilo."
+  },
+  {
+   "s": 10.515,
+   "e": 11.879,
+   "html": "E o <i>Pacific Aura</i>?",
+   "ele": 1
+  },
+  {
+   "s": 11.879,
+   "e": 13.2,
+   "html": "Perfume mais fresquinho,"
+  },
+  {
+   "s": 13.2,
+   "e": 14.627,
+   "html": "<b class=h>6</b> <b class=h>horinhas,</b> <b class=h>6</b> <b class=h>horinhas.</b>"
+  },
+  {
+   "s": 14.719,
+   "e": 15.865,
+   "html": "Agora um docinho,",
+   "ele": 1
+  },
+  {
+   "s": 15.865,
+   "e": 16.805,
+   "html": "<i>Bidaya Vanilla</i>!",
+   "ele": 1
+  },
+  {
+   "s": 16.836,
+   "e": 17.382,
+   "html": "Pô, esse daí é"
+  },
+  {
+   "s": 17.382,
+   "e": 18.764,
+   "html": "perfumaço, uma pancada,"
+  },
+  {
+   "s": 18.764,
+   "e": 20.118,
+   "html": "<b class=h>12</b> <b class=h>horas</b> pra mais."
+  },
+  {
+   "s": 20.193,
+   "e": 21.33,
+   "html": "<i>Club de Nuit Parfum</i>,",
+   "ele": 1
+  },
+  {
+   "s": 21.33,
+   "e": 22.065,
+   "html": "esse eu quero ver!",
+   "ele": 1
+  },
+  {
+   "s": 22.424,
+   "e": 23.515,
+   "html": "Pegada do <b class=n>Creed,</b>"
+  },
+  {
+   "s": 23.515,
+   "e": 24.243,
+   "html": "umas <b class=h>10</b> <b class=h>horinhas,</b>"
+  },
+  {
+   "s": 24.243,
+   "e": 25.124,
+   "html": "<b class=h>10</b> <b class=h>horinhas.</b>"
+  },
+  {
+   "s": 25.244,
+   "e": 26.38,
+   "html": "E o <i>Asad Elixir</i>?",
+   "ele": 1
+  },
+  {
+   "s": 26.546,
+   "e": 27.752,
+   "html": "Umas <b class=h>10</b> <b class=h>horas</b> também,"
+  },
+  {
+   "s": 27.752,
+   "e": 28.461,
+   "html": "uma pancada esse"
+  },
+  {
+   "s": 28.461,
+   "e": 29.106,
+   "html": "perfume."
+  },
+  {
+   "s": 29.286,
+   "e": 31.894,
+   "html": "Hmm, e o <i>Supremacy Collector's Edition</i>?",
+   "ele": 1
+  },
+  {
+   "s": 32.285,
+   "e": 33.867,
+   "html": "Perfumaço, esse vai <b class=h>8</b>"
+  },
+  {
+   "s": 33.867,
+   "e": 34.612,
+   "html": "<b class=h>horas,</b> tranquilo,"
+  },
+  {
+   "s": 34.612,
+   "e": 35.767,
+   "html": "<b class=h>8</b> <b class=h>horas</b> e <b class=h>meia.</b>"
+  },
+  {
+   "s": 35.973,
+   "e": 37.18,
+   "html": "<i>Club de Nuit Sillage</i>!",
+   "ele": 1
+  },
+  {
+   "s": 37.552,
+   "e": 38.424,
+   "html": "<b class=h>horinhas,</b> é um perfume"
+  },
+  {
+   "s": 38.424,
+   "e": 39.348,
+   "html": "mais fresco."
+  },
+  {
+   "s": 39.348,
+   "e": 40.722,
+   "html": "<i>Maahir Honor</i>?",
+   "ele": 1
+  },
+  {
+   "s": 40.848,
+   "e": 42.224,
+   "html": "Pegada do <b class=n>Torino</b> <b class=n>21,</b>"
+  },
+  {
+   "s": 42.224,
+   "e": 43.324,
+   "html": "<b class=h>6</b> <b class=h>horas</b> também."
+  },
+  {
+   "s": 43.534,
+   "e": 45.192,
+   "html": "E o <i>Club de Nuit Iconic</i>?",
+   "ele": 1
+  },
+  {
+   "s": 45.291,
+   "e": 47.018,
+   "html": "Pegadinha do <b class=n>Bleu,</b>"
+  },
+  {
+   "s": 47.018,
+   "e": 48.0,
+   "html": "<b class=h>8</b> <b class=h>horas,</b> vai numa"
+  },
+  {
+   "s": 48.0,
+   "e": 48.882,
+   "html": "<b class=h>8</b> <b class=h>horas.</b>"
+  },
+  {
+   "s": 48.991,
+   "e": 50.212,
+   "html": "<i>Khamrah Qahwa</i>!",
+   "ele": 1
+  },
+  {
+   "s": 50.212,
+   "e": 51.248,
+   "html": "Que nome difícil,"
+  },
+  {
+   "s": 51.248,
+   "e": 52.248,
+   "html": "né? Umas <b class=h>10</b> <b class=h>horas,</b>"
+  },
+  {
+   "s": 52.248,
+   "e": 53.048,
+   "html": "tem uma bomba,"
+  },
+  {
+   "s": 53.048,
+   "e": 53.439,
+   "html": "pô."
+  },
+  {
+   "s": 53.549,
+   "e": 55.35,
+   "html": "<i>The Kingdom</i>?",
+   "ele": 1
+  },
+  {
+   "s": 55.485,
+   "e": 56.376,
+   "html": "<b class=h>8</b> <b class=h>horas</b> também,"
+  },
+  {
+   "s": 56.376,
+   "e": 57.612,
+   "html": "um perfuminho mais doce,"
+  },
+  {
+   "s": 57.612,
+   "e": 58.494,
+   "html": "ele é bom."
+  },
+  {
+   "s": 58.636,
+   "e": 59.63,
+   "html": "<i>Fakhar Black</i>?",
+   "ele": 1
+  },
+  {
+   "s": 59.879,
+   "e": 61.206,
+   "html": "Dupe do <b class=n>Y</b> da"
+  },
+  {
+   "s": 61.206,
+   "e": 61.661,
+   "html": "<b class=n>Yves</b> <b class=n>Saint</b> <b class=n>Laurent.</b>"
+  },
+  {
+   "s": 61.661,
+   "e": 62.624,
+   "html": "Esse vai <b class=h>6</b> <b class=h>horas,</b>"
+  },
+  {
+   "s": 62.624,
+   "e": 63.37,
+   "html": "<b class=h>6</b> <b class=h>horas</b> fácil."
+  },
+  {
+   "s": 63.37,
+   "e": 64.524,
+   "html": "E agora o último!",
+   "ele": 1
+  },
+  {
+   "s": 64.524,
+   "e": 65.907,
+   "html": "<i>Club de Nuit Oud</i>?",
+   "ele": 1
+  },
+  {
+   "s": 65.915,
+   "e": 67.497,
+   "html": "Pô, esse daí é pancada,"
+  },
+  {
+   "s": 67.497,
+   "e": 69.133,
+   "html": "<b class=h>12</b> <b class=h>horas</b> pra mais,"
+  },
+  {
+   "s": 69.133,
+   "e": 70.379,
+   "html": "perfumaço."
+  }
+ ],
+ "fr": [
+  {
+   "k": "elite",
+   "img": "../frascos/raw/elite.webp",
+   "marca": "ARMAF",
+   "nome": "Club de Nuit Elite",
+   "h": 8,
+   "n": 1,
+   "ap": 5.313,
+   "pousa": 8.812
+  },
+  {
+   "k": "pacific",
+   "img": "../frascos/raw/pacific.webp",
+   "marca": "RAYHAAN",
+   "nome": "Pacific Aura",
+   "h": 6,
+   "n": 2,
+   "ap": 10.806,
+   "pousa": 13.2
+  },
+  {
+   "k": "bidaya",
+   "img": "../frascos/raw/bidaya.webp",
+   "marca": "BIDAYA",
+   "nome": "Vanilla",
+   "h": 12,
+   "n": 3,
+   "ap": 15.865,
+   "pousa": 18.764
+  },
+  {
+   "k": "parfum",
+   "img": "../frascos/raw/parfum.webp",
+   "marca": "ARMAF",
+   "nome": "Club de Nuit Parfum",
+   "h": 10,
+   "n": 4,
+   "ap": 20.239,
+   "pousa": 23.661
+  },
+  {
+   "k": "asad",
+   "img": "../frascos/raw/asad.webp",
+   "marca": "LATTAFA",
+   "nome": "Asad Elixir",
+   "h": 10,
+   "n": 5,
+   "ap": 25.426,
+   "pousa": 26.879
+  },
+  {
+   "k": "supremacy",
+   "img": "../frascos/raw/supremacy.webp",
+   "marca": "AFNAN",
+   "nome": "Supremacy Collector's Edition",
+   "h": 8,
+   "n": 6,
+   "ap": 29.795,
+   "pousa": 33.539
+  },
+  {
+   "k": "sillage",
+   "img": "../frascos/raw/sillage.png",
+   "marca": "ARMAF",
+   "nome": "Club de Nuit Sillage",
+   "h": 6,
+   "n": 7,
+   "ap": 35.973,
+   "pousa": 37.452
+  },
+  {
+   "k": "maahir",
+   "img": "../frascos/raw/maahir.webp",
+   "marca": "LATTAFA",
+   "nome": "Maahir Honor",
+   "h": 6,
+   "n": 8,
+   "ap": 39.621,
+   "pousa": 42.224
+  },
+  {
+   "k": "iconic",
+   "img": "../frascos/raw/iconic_dark.webp",
+   "marca": "ARMAF",
+   "nome": "Club de Nuit Iconic",
+   "h": 8,
+   "n": 9,
+   "ap": 43.67,
+   "pousa": 47.018
+  },
+  {
+   "k": "qahwa",
+   "img": "../frascos/raw/qahwa.webp",
+   "marca": "LATTAFA",
+   "nome": "Khamrah Qahwa",
+   "h": 10,
+   "n": 10,
+   "ap": 49.082,
+   "pousa": 51.776
+  },
+  {
+   "k": "kingdom",
+   "img": "../frascos/raw/kingdom.webp",
+   "marca": "LATTAFA",
+   "nome": "The Kingdom",
+   "h": 8,
+   "n": 11,
+   "ap": 53.64,
+   "pousa": 55.594
+  },
+  {
+   "k": "fakhar",
+   "img": "../frascos/raw/fakhar.webp",
+   "marca": "LATTAFA",
+   "nome": "Fakhar Black",
+   "h": 6,
+   "n": 12,
+   "ap": 58.636,
+   "pousa": 62.133
+  },
+  {
+   "k": "oud",
+   "img": "../frascos/raw/cdn_oud.png",
+   "marca": "ARMAF",
+   "nome": "Club de Nuit Oud",
+   "h": 12,
+   "n": 13,
+   "ap": 64.461,
+   "pousa": 67.497
+  }
+ ],
+ "capa": {
+  "s": 0.0,
+  "e": 5.263
+ },
+ "cta": {
+  "s": 68.879,
+  "e": 71.152
+ }
+}

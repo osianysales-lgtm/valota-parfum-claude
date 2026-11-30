@@ -1,0 +1,113 @@
+{
+ "narracao": {
+  "file": "narracao_175.wav",
+  "volume": 1
+ },
+ "sfx": [
+  {
+   "file": "../../biblioteca_audio/efeitos/agua_ondas.mp3",
+   "t": 0.0,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/spray_perfume.mp3",
+   "t": 0.1,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 7.353,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 8.291,
+   "volume": 0.12
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 8.412,
+   "volume": 0.09
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 11.599,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 12.292,
+   "volume": 0.12
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 12.91,
+   "volume": 0.09
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 13.485,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 14.283,
+   "volume": 0.12
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 14.405,
+   "volume": 0.09
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 17.392,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 18.887,
+   "volume": 0.12
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 21.489,
+   "volume": 0.09
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 21.976,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/riser_curto.mp3",
+   "t": 23.933,
+   "volume": 0.12
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 24.883,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 23.281,
+   "volume": 0.09
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 25.486,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 27.907,
+   "volume": 0.18
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_notificacao.mp3",
+   "t": 32.244,
+   "volume": 0.16
+  }
+ ]
+}

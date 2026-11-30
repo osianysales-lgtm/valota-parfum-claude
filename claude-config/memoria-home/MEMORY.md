@@ -1,3 +1,4 @@
+- [JOSÉ confere TODO recorte antes de mostrar](jose-verifica-todo-recorte.md) — OBRIGATÓRIO; NÃO recortar: usar PNG pronto (Fragrantica dark-375x500.ID.2x.webp) + medir borda branca + conferir cor real
 - [Direção de arte do Instagram Valota](valota-instagram-direcao-de-arte.md) — sempre checar últimas 9 publicações + cadência Petróleo & Âmbar antes de criar capa
 - [Tipografia de posts e vídeos](tipografia-posts-videos.md) — usar Montserrat (ExtraBold, Regular, Light/Thin) + Gotham em todo post/vídeo novo
 - [Nome sempre "Valota Parfum"](nome-valota-parfum.md) — ESCRITO sempre "Valota Parfum" (tela, legenda, tudo); FALADO "Valota Parfã" (só na voz)
@@ -40,3 +41,17 @@
 - [Molde CADA UM NA SUA HORA (v103)](molde-cada-um-na-sua-hora.md) — família por horário: letreiro de aeroporto + cenários SVG na paleta; frascos da loja oficial (Shopify), notas da Fragrantica via Playwright
 - [v104 árabes que não saem no banho](v104-arabes-nao-saem-no-banho.md) — molde narracao-ranking-creme (ranking 4→1 creme); Hawas Black, Vulcan Feu, Asad Elixir, Liquid Brun; IG logado via cópia do perfil
 - [Backup no GitHub](backup-github.md) — ~/Downloads/ClaudCode/salvar-no-github.sh salva as 3 memórias + controle; o que ela apaga do Mac continua lá
+- [Letras na zona segura do Reels](letras-zona-segura-reels.md) — largura útil 860 px, nada sob os botões da direita/base, letra mínima ~30–34 px
+- [Legenda curta e sem frasco menor](legenda-curta-sem-frasco-menor.md) — gancho + 1 linha de dica (fato conferido, nada inventado) + CTA; nunca "testa antes do frasco grande"/decant/amostra
+- [Molde ESTRANHOS (ficha de acordes)](carrossel-estranhos.md) — gerar_estranhos.py: frasco + barras de acordes Fragrantica (estranho em caixa petróleo/amarelo) + fotos das notas; bege
+- [Vídeos diferentes entre si](videos-diferentes-entre-si.md) — "todos os vídeos estão tão iguais": mudar fundo/transição/composição a cada vídeo; guia CDN 30/11 = fundo de notas
+- [Molde NOTAS GUIA fundo de notas (v106)](molde-notas-guia-fundo.md) — guia Club de Nuit: fotos de notas voando em 3 profundidades; frascos dark-mode Fragrantica quando o recorte fura
+- [Legenda POV + fala sutil](legenda-pov-contorno-fino.md) — "legenda esse": frase do topo Arial Bold 66 contorno 4 px + legendar a FALA dela em Arial regular 54 sutil
+- [v107 fixação pergunta×resposta](v107-fixacao-pergunta-resposta.md) — voz masculina IA pergunta (Davi, eleven_v3 com tags; v2 'robô'), ela responde gravada; ordem da ref; molde gravado-pergunta-resposta-quadro (zoom alternado esconde corte)
+- [Layout de vidro (glassmorphism)](layout-vidro-glassmorphism.md) — sólido foi 'amador'; overlays em vidro fosco com o quadro no Chrome (backdrop-filter)
+- [Molde FAMOSO × MELHOR (v108)](molde-famoso-x-melhor.md) — gravado apontando, cartões de vidro giram (? → frasco); corte pelo volume; molde gravado-famoso-x-melhor
+- [Famoso × melhor = mesma casa](famoso-melhor-mesma-casa.md) — os dois do par sempre da mesma marca (v108: Khamrah × Liquid Brun reprovado → Khamrah × Qahwa)
+- [Gravado começa falando, sem estalo](gravado-comeca-falando-sem-estalo.md) — cada trecho começa na 1ª sílaba (tirar barulho de boca); fim antes da mão ir parar a câmera
+- [Gancho com valor](gancho-com-valor.md) — público gosta de preço no gancho: "5 ÁRABES ASSINATURA DE ATÉ R$ 300"; fala abre pelo valor
+- [Molde EDITORIAL ÁGUA (v109)](molde-agua-fresca-creme.md) — creme com água DESENHADA reprovado ("amador, cara de IA"); caminho editorial APROVADO e renderizado ("vai"): foto real de água + tipografia fina
+- [Tirar eco do áudio gravado](audio-gravado-tirar-eco.md) — limpar_audio.sh (perfil de ruído + expansor de eco + EQ) em todo vídeo gravado; versão forte come sílaba

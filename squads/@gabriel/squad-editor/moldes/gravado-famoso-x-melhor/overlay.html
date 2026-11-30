@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Mont;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900}
+:root{--pet:#0A1F23;--pet2:#0F2E33;--pet3:#1A4A52;--bege:#F2E8D8;--ambar:#D49A4E;--amarelo:#FFC93C}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Mont;background:#000}
+#bg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.el{position:absolute;will-change:transform,opacity}
+
+/* vidro */
+.glass{background:linear-gradient(150deg,rgba(255,255,255,.20) 0%,rgba(255,255,255,.06) 45%,rgba(255,255,255,.02) 100%),rgba(10,31,35,.50);
+  -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+  border:1.5px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(0,0,0,.34),inset 0 1.5px 0 rgba(255,255,255,.50),inset 0 -1px 0 rgba(255,255,255,.08);overflow:hidden}
+.glass::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;
+  background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.11) 42%,rgba(255,255,255,0) 54%)}
+
+/* rótulos FAMOSO / MELHOR */
+.lab{top:978px;width:360px;text-align:center}
+.lab span{display:inline-block;font:800 50px/1 Mont;letter-spacing:.06em;padding:12px 26px 13px 29px;border-radius:40px}
+#lf{left:80px} #lm{left:570px}
+#lf span{color:var(--bege);background:rgba(10,31,35,.86);border:1.5px solid rgba(242,232,216,.35)}
+#lm span{color:var(--pet);background:var(--amarelo);box-shadow:0 0 0 0 rgba(255,201,60,0),0 10px 26px rgba(255,201,60,.40)}
+
+/* cartões */
+.wrap{top:1052px;width:360px;height:478px;perspective:1400px}
+#wf{left:80px} #wm{left:570px}
+.card{position:absolute;inset:0;border-radius:34px;transform-style:preserve-3d}
+.luz{position:absolute;left:-30px;right:-30px;top:6px;height:380px;z-index:0;
+  background:radial-gradient(closest-side,rgba(242,232,216,.55),rgba(212,154,78,.16) 60%,rgba(212,154,78,0))}
+#wm .luz{background:radial-gradient(closest-side,rgba(255,214,110,.58),rgba(212,154,78,.18) 60%,rgba(212,154,78,0))}
+.chao{position:absolute;left:60px;right:60px;top:322px;height:26px;border-radius:50%;z-index:1;background:radial-gradient(closest-side,rgba(0,0,0,.45),rgba(0,0,0,0))}
+.img{position:absolute;left:8px;right:8px;top:18px;height:318px;z-index:2;background-size:contain;background-position:50% 100%;background-repeat:no-repeat;
+  filter:drop-shadow(0 12px 16px rgba(0,0,0,.40))}
+.txt{position:absolute;left:14px;right:14px;top:350px;text-align:center;z-index:2}
+.m{font:700 26px Mont;letter-spacing:.16em;margin-left:.16em;color:var(--ambar)}
+#wm .m{color:var(--amarelo)}
+.n{font:800 35px/1.08 Mont;color:#fff;margin-top:8px}
+.q{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;flex-direction:column}
+.q b{font:800 230px/1 Mont;color:var(--amarelo);text-shadow:0 0 40px rgba(255,201,60,.45)}
+.aro{position:absolute;inset:-2px;border-radius:36px;z-index:4;pointer-events:none;box-shadow:inset 0 0 0 3px rgba(255,201,60,.95),0 0 46px rgba(255,201,60,.55);opacity:0}
+
+/* VS */
+#vs{left:463px;top:1238px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font:800 30px Mont;color:var(--pet);background:var(--bege);box-shadow:0 8px 22px rgba(0,0,0,.35);letter-spacing:.02em}
+
+/* legenda da fala (topo, caixinha escura opaca) */
+#leg{left:90px;right:90px;top:232px;text-align:center}
+#leg .pill{display:inline-block;padding:13px 30px 15px;border-radius:26px;font:700 50px/1.2 Mont;color:#fff;background:rgba(4,12,14,.90);
+  border-bottom:3px solid var(--ambar);white-space:nowrap}
+#leg b.h{color:var(--amarelo);font-weight:800}
+
+/* final: desfoque + CTA */
+#fosco{left:0;top:0;width:1080px;height:1920px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);background:rgba(10,31,35,.38)}
+#cta{left:110px;width:860px;top:420px;border-radius:38px;padding:40px 40px 44px;text-align:center}
+.chip{display:inline-block;font:700 26px Mont;letter-spacing:.30em;padding:10px 18px 10px 26px;border-radius:40px;color:var(--pet);background:var(--amarelo)}
+.c1{font:800 62px/1.08 Mont;color:#fff;margin-top:22px}
+.c2{font:400 36px/1.25 Mont;color:var(--bege);margin-top:12px}
+.c2 b{color:var(--amarelo);font-weight:800}
+.lin{width:80px;height:2px;margin:22px auto 18px;background:linear-gradient(90deg,transparent,var(--amarelo),transparent)}
+.c3{font:700 30px Mont;letter-spacing:.22em;margin-left:.22em;color:var(--bege)}
+</style></head><body>
+<img id="bg">
+<div id="fosco" class="el" style="opacity:0"></div>
+
+<div id="leg" class="el"><span class="pill" id="legt"></span></div>
+
+<div id="lf" class="el lab"><span>FAMOSO</span></div>
+<div id="lm" class="el lab"><span>MELHOR</span></div>
+<div id="wf" class="el wrap"><div class="card glass" id="cf"></div></div>
+<div id="wm" class="el wrap"><div class="card glass" id="cm"></div><div class="aro" id="aro"></div></div>
+<div id="vs" class="el">VS</div>
+
+<div id="cta" class="el glass" style="opacity:0">
+  <span class="chip">ORIGINAIS</span>
+  <div class="c1">ENTRA NO MEU GRUPO</div>
+  <div class="c2">de perfumes no WhatsApp</div><div class="c2"><b>o link tá na bio</b></div>
+  <div class="lin"></div>
+  <div class="c3">SEGUE A VALOTA PARFUM</div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let TL = null;
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const eio = x => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = clamp(x); const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const FLIP = 0.42;
+
+function face(p, lado) {
+  if (!p) return '<div class="luz"></div><div class="q"><b>?</b></div>';
+  return `<div class="luz"></div><div class="chao"></div><div class="img" style="background-image:url('${TL.frdir}${p.img}.webp')"></div>
+          <div class="txt"><div class="m">${p.marca}</div><div class="n">${p.nome}</div></div>`;
+}
+let cacheF = '', cacheM = '';
+function setFace(el, key, html, which) {
+  if (which === 'f' ? cacheF === key : cacheM === key) return;
+  el.innerHTML = html; if (which === 'f') cacheF = key; else cacheM = key;
+}
+// estado do cartão: lista de (tempo, conteúdo); o giro acontece em [t, t+FLIP], troca no meio
+function giro(eventos, t) {
+  let i = 0; while (i + 1 < eventos.length && t >= eventos[i + 1].t) i++;
+  const ev = eventos[i], prev = eventos[i - 1];
+  const k = (t - ev.t) / FLIP;
+  if (i > 0 && k < 1) {
+    const ang = 180 * eio(k);
+    if (ang < 90) return { c: prev.c, key: prev.key, ang };
+    return { c: ev.c, key: ev.key, ang: ang - 180 };
+  }
+  return { c: ev.c, key: ev.key, ang: 0 };
+}
+window.setBG = src => new Promise(r => { const i = $('bg'); if (!src) { i.removeAttribute('src'); return r(); } i.onload = () => r(); i.src = src; });
+window.setTL = tl => {
+  TL = tl;
+  TL.evF = TL.par.map(p => ({ t: p.tf, c: p.f, key: 'f' + p.n }));
+  TL.evM = [];
+  TL.par.forEach(p => { TL.evM.push({ t: p.tf, c: null, key: 'q' + p.n }); TL.evM.push({ t: p.tm, c: p.m, key: 'm' + p.n }); });
+  // pré-carrega os frascos
+  return Promise.all(TL.par.flatMap(p => [p.f, p.m]).map(p => new Promise(r => { const im = new Image(); im.onload = im.onerror = r; im.src = TL.frdir + p.img + '.webp'; })));
+};
+window.render = function (t) {
+  // legenda
+  const c = TL.cap.find(c => t >= c.s && t < c.e);
+  $('leg').style.opacity = c && t < TL.fala ? 1 : 0;
+  if (c) { if ($('legt').dataset.h !== c.html) { $('legt').innerHTML = c.html; $('legt').dataset.h = c.html; } }
+
+  // cartões
+  const F = giro(TL.evF, t), M = giro(TL.evM, t);
+  setFace($('cf'), F.key, face(F.c), 'f');
+  setFace($('cm'), M.key, face(M.c), 'm');
+  $('cf').style.transform = `rotateY(${F.ang}deg)`;
+  $('cm').style.transform = `rotateY(${M.ang}deg)`;
+
+  // revelação do MELHOR: aro amarelo + rótulo pulsa
+  const par = TL.par.filter(p => t >= p.tm).pop();
+  const dt = par ? t - (par.tm + FLIP / 2) : 99;
+  const aro = dt >= 0 && dt < 1.4 ? (dt < .15 ? dt / .15 : 1 - (dt - .15) / 1.25) : 0;
+  $('aro').style.opacity = clamp(aro);
+  const pul = dt >= 0 && dt < .5 ? Math.sin(Math.PI * dt / .5) : 0;
+  $('lm').style.transform = `scale(${1 + .10 * pul})`;
+  $('lm').querySelector('span').style.boxShadow = `0 0 ${40 * pul}px rgba(255,201,60,${.8 * pul}),0 10px 26px rgba(255,201,60,.40)`;
+
+  // final
+  const kf = ease((t - TL.cta.s) / .45);
+  $('fosco').style.opacity = t >= TL.cta.s ? kf : 0;
+  $('cta').style.opacity = t >= TL.cta.s ? kf : 0;
+  $('cta').style.transform = `translateY(${(1 - back((t - TL.cta.s) / .55)) * 60}px)`;
+};
+</script>
+</body></html>

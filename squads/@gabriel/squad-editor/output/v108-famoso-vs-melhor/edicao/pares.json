@@ -1,0 +1,141 @@
+{
+ "src": "~/Downloads/novo.MOV",
+ "foco": [
+  1120,
+  1860
+ ],
+ "manter": [
+  [
+   1.46,
+   3.12
+  ],
+  [
+   3.4,
+   5.3
+  ],
+  [
+   5.67,
+   7.86
+  ],
+  [
+   8.1,
+   9.92
+  ],
+  [
+   10.51,
+   12.3
+  ],
+  [
+   12.54,
+   14.42
+  ],
+  [
+   15.3,
+   15.86
+  ],
+  [
+   16.37,
+   21.56
+  ],
+  [
+   22.37,
+   23.66
+  ],
+  [
+   23.94,
+   26.36
+  ],
+  [
+   27.38,
+   33.7
+  ]
+ ],
+ "pares": [
+  {
+   "tf": 1.46,
+   "tm": 3.52,
+   "famoso": {
+    "img": "cdn_intense",
+    "marca": "ARMAF",
+    "nome": "Club de Nuit Intense Man"
+   },
+   "melhor": {
+    "img": "precieux",
+    "marca": "ARMAF",
+    "nome": "Club de Nuit Précieux I"
+   }
+  },
+  {
+   "tf": 5.67,
+   "tm": 8.22,
+   "famoso": {
+    "img": "hawas",
+    "marca": "RASASI",
+    "nome": "Hawas for Him"
+   },
+   "melhor": {
+    "img": "malibu",
+    "marca": "RASASI",
+    "nome": "Hawas Malibu"
+   }
+  },
+  {
+   "tf": 10.51,
+   "tm": 12.62,
+   "famoso": {
+    "img": "asad",
+    "marca": "LATTAFA",
+    "nome": "Asad"
+   },
+   "melhor": {
+    "img": "bourbon",
+    "marca": "LATTAFA",
+    "nome": "Asad Bourbon"
+   }
+  },
+  {
+   "tf": 15.3,
+   "tm": 19.28,
+   "famoso": {
+    "img": "rayhaan",
+    "marca": "RAYHAAN",
+    "nome": "Rayhaan Elixir"
+   },
+   "melhor": {
+    "img": "italia",
+    "marca": "RAYHAAN",
+    "nome": "Italia"
+   }
+  },
+  {
+   "tf": 22.37,
+   "tm": 24.04,
+   "famoso": {
+    "img": "khamrah",
+    "marca": "LATTAFA",
+    "nome": "Khamrah"
+   },
+   "melhor": {
+    "img": "qahwa",
+    "marca": "LATTAFA",
+    "nome": "Khamrah Qahwa"
+   }
+  },
+  {
+   "tf": 27.38,
+   "tm": 29.74,
+   "famoso": {
+    "img": "gold",
+    "marca": "AL HARAMAIN",
+    "nome": "Amber Oud Gold"
+   },
+   "melhor": {
+    "img": "bleu",
+    "marca": "AL HARAMAIN",
+    "nome": "Amber Oud Bleu"
+   }
+  }
+ ],
+ "fix": {},
+ "audio": "audio/limpo.wav"
+}

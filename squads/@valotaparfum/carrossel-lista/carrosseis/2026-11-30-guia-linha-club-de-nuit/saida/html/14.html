@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Montserrat'; src: url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf'); font-weight: 100 900; }
+@font-face { font-family: 'Gotham'; src: url('file:///Users/osianysales/Library/Fonts/Gotham%20Black.otf'); font-weight: 900; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Montserrat'; background: #0A1F23; }
+.s { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: #FBF6EE;
+     background: radial-gradient(80% 60% at 50% 42%, #1A4A52 0%, #0F2E33 52%, #0A1F23 100%); }
+.nt { position: absolute; transform: translate(-50%, -50%); object-fit: contain; pointer-events: none; }
+.veu { position: absolute; inset: 0; background: radial-gradient(62% 50% at 50% 50%, rgba(15,46,51,.78) 0%, rgba(15,46,51,.45) 60%, rgba(10,31,35,.15) 100%); }
+.z { position: absolute; inset: 0; z-index: 2; }
+.topo { position: absolute; left: 64px; right: 64px; top: 50px; display: flex; justify-content: space-between;
+        font-size: 21px; font-weight: 600; letter-spacing: 6px; text-transform: uppercase; opacity: .8; }
+.topo b { font-weight: 800; }
+.chip { display: inline-block; background: #D49A4E; color: #0A1F23; font-size: 22px; font-weight: 800; letter-spacing: 4px;
+        padding: 9px 22px 8px; border-radius: 40px; text-transform: uppercase; }
+.cab { position: absolute; left: 0; right: 0; top: 118px; text-align: center; }
+.linha { margin-top: 22px; font-size: 30px; font-weight: 700; letter-spacing: 14px; padding-left: 14px; color: #D49A4E; }
+.var { font-family: 'Gotham'; line-height: 1; margin-top: 10px; letter-spacing: -1px; white-space: nowrap; }
+.fr { position: absolute; filter: drop-shadow(0 26px 30px rgba(0,0,0,.45)); }
+.fr.card { border-radius: 16px; filter: drop-shadow(0 20px 26px rgba(0,0,0,.5)); }
+.sombra { position: absolute; height: 34px; transform: translateX(-50%);
+          background: radial-gradient(ellipse at center, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 70%); }
+.verbo { position: absolute; transform: translateX(-50%); white-space: nowrap; background: #FBF6EE; color: #0F2E33;
+         font-size: 22px; font-weight: 800; letter-spacing: 3px; padding: 9px 20px 8px; border-radius: 40px; }
+.verbo::after { content: ''; position: absolute; left: 50%; bottom: -9px; margin-left: -9px; border: 9px solid transparent; border-bottom: 0; border-top-color: #FBF6EE; }
+.grife { position: absolute; text-align: center; transform: translateX(-50%); width: 400px; }
+.grife b { display: block; font-family: 'Gotham'; font-weight: 900; font-size: 34px; line-height: 1.06; color: #FFC93C; text-wrap: balance; }
+.grife span { display: block; margin-top: 10px; font-size: 21px; font-weight: 700; letter-spacing: 4px; color: #FBF6EE; opacity: .85; }
+.notas { position: absolute; left: 60px; right: 60px; bottom: 54px; text-align: center; }
+.notas .rot { font-size: 21px; font-weight: 800; letter-spacing: 7px; color: #D49A4E; margin-bottom: 18px; padding-left: 7px; }
+.fila { display: flex; justify-content: center; gap: 18px; }
+.bola { width: 196px; text-align: center; }
+.bola i { display: block; width: 128px; height: 128px; margin: 0 auto; border-radius: 50%; background: rgba(251,246,238,.10) center / 84% no-repeat;
+          box-shadow: inset 0 0 0 2px rgba(212,154,78,.55); }
+.bola span { display: block; margin-top: 12px; font-size: 21px; font-weight: 800; letter-spacing: 1.5px; white-space: nowrap; }
+
+/* capa */
+.capa .t { position: absolute; left: 0; right: 0; top: 150px; text-align: center; font-family: 'Gotham'; font-size: 118px; line-height: 1; letter-spacing: -2px; }
+.capa .t em { font-style: normal; color: #FFC93C; }
+.capa .cx { position: absolute; left: 0; right: 0; top: 410px; text-align: center; }
+.capa .cx span { display: inline-block; font-family: 'Gotham'; font-size: 96px; line-height: 1; color: #FFC93C; background: #0A1F23;
+                 padding: 22px 40px 14px; border-radius: 14px; box-shadow: 0 0 0 3px rgba(212,154,78,.6), 0 24px 50px rgba(0,0,0,.45); }
+.capa .ap { position: absolute; left: 130px; right: 130px; top: 580px; text-align: center; font-size: 34px; line-height: 1.3; font-weight: 500; text-wrap: balance; }
+.capa .ap em { font-style: normal; font-weight: 800; color: #FFC93C; }
+
+/* aventus */
+.av .t { position: absolute; left: 0; right: 0; top: 118px; text-align: center; font-family: 'Gotham'; font-size: 84px; line-height: 1; }
+.av .sub { position: absolute; left: 0; right: 0; top: 214px; text-align: center; font-size: 30px; font-weight: 600; }
+.av .sub b { color: #FFC93C; font-weight: 800; }
+.selo { position: absolute; width: 132px; height: 132px; border-radius: 50%; background: #FFC93C; color: #0A1F23; font-family: 'Gotham';
+        font-size: 56px; display: flex; align-items: center; justify-content: center; transform: rotate(-12deg); box-shadow: 0 14px 30px rgba(0,0,0,.4); }
+.rot3 { position: absolute; transform: translateX(-50%); text-align: center; width: 300px; font-size: 24px; font-weight: 800; letter-spacing: 3px; line-height: 1.15; }
+.rot3 small { display: block; font-size: 19px; font-weight: 600; letter-spacing: 3px; opacity: .7; margin-bottom: 4px; }
+
+/* final */
+.fim .t { position: absolute; left: 90px; right: 90px; top: 150px; text-align: center; font-family: 'Gotham'; font-size: 78px; line-height: 1.06; text-wrap: balance; }
+.fim .t em { font-style: normal; color: #FFC93C; }
+.fim .ap { position: absolute; left: 120px; right: 120px; top: 420px; text-align: center; font-size: 34px; line-height: 1.32; font-weight: 500; text-wrap: balance; }
+.print { position: absolute; left: 50%; top: 545px; width: 460px; transform: translateX(-50%) rotate(-2deg); border-radius: 22px;
+         box-shadow: 0 0 0 6px #FBF6EE, 0 30px 60px rgba(0,0,0,.5); }
+.pil { position: absolute; left: 0; right: 0; top: 960px; text-align: center; }
+.pil span { display: inline-block; background: #FFC93C; color: #0A1F23; font-size: 30px; font-weight: 800; letter-spacing: 3px; padding: 14px 34px 12px; border-radius: 50px; }
+.cartao { position: absolute; left: 110px; right: 110px; bottom: 70px; background: rgba(251,246,238,.07); border: 1px solid rgba(251,246,238,.16);
+          border-radius: 26px; padding: 26px 30px; display: flex; align-items: center; gap: 24px; }
+.cartao img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px #0A1F23, 0 0 0 8px #D49A4E; }
+.cartao div { flex: 1; }
+.cartao b { display: block; font-size: 34px; font-weight: 800; }
+.cartao div span { font-size: 26px; opacity: .72; }
+.seguir { background: #D49A4E; color: #0A1F23; font-weight: 800; font-size: 28px; padding: 16px 36px; border-radius: 14px; }
+</style></head><body><div class="s"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png" style="left:104px;top:291px;width:181px;height:181px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(18deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png" style="left:941px;top:285px;width:165px;height:165px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(11deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/jasmim.png" style="left:66px;top:691px;width:208px;height:208px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(1deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png" style="left:976px;top:633px;width:190px;height:190px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(-5deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png" style="left:162px;top:1013px;width:159px;height:159px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(1deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/jasmim.png" style="left:930px;top:1015px;width:158px;height:158px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(18deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png" style="left:302px;top:500px;width:125px;height:125px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(15deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png" style="left:806px;top:470px;width:141px;height:141px;opacity:0.3;filter:blur(1.2px);transform:translate(-50%,-50%) rotate(-20deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/jasmim.png" style="left:50px;top:447px;width:242px;height:242px;opacity:0.42;filter:blur(4px);transform:translate(-50%,-50%) rotate(-13deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png" style="left:1017px;top:871px;width:226px;height:226px;opacity:0.42;filter:blur(4px);transform:translate(-50%,-50%) rotate(19deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png" style="left:64px;top:1269px;width:277px;height:277px;opacity:0.42;filter:blur(4px);transform:translate(-50%,-50%) rotate(-9deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/jasmim.png" style="left:992px;top:1236px;width:230px;height:230px;opacity:0.42;filter:blur(4px);transform:translate(-50%,-50%) rotate(-8deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png" style="left:-41px;top:131px;width:504px;height:504px;opacity:0.38;filter:blur(11px);transform:translate(-50%,-50%) rotate(-10deg)"><img class="nt" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png" style="left:1126px;top:1344px;width:447px;height:447px;opacity:0.38;filter:blur(11px);transform:translate(-50%,-50%) rotate(-6deg)"><div class="veu"></div><div class="z"><div class="topo"><span><b>Valota Parfum</b> · guia</span><span></span></div><div class="cab"><span class="chip">FEMININO · 13/17</span><div class="linha">CLUB DE NUIT</div><div class="var" style="font-size:118px">UNTOLD</div></div><div class="sombra" style="left:320px;top:982px;width:417px"></div><img class="fr" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/frascos/untold.png" style="left:130px;top:400px;width:379px;height:600px"><div class="sombra" style="left:790px;top:842px;width:255px"></div><img class="fr" src="file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/frascos/br540.png" style="left:674px;top:480px;width:232px;height:380px"><div class="verbo" style="left:790px;top:414px">LEMBRA O</div><div class="grife" style="left:790px;top:884px"><b>BACCARAT ROUGE 540</b><span>MAISON FRANCIS KURKDJIAN</span></div><div class="notas"><div class="rot">NOTAS EM COMUM</div><div class="fila"><div class="bola"><i style="background-image:url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/acafrao.png')"></i><span>AÇAFRÃO</span></div><div class="bola"><i style="background-image:url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/jasmim.png')"></i><span>JASMIM</span></div><div class="bola"><i style="background-image:url('file:///Users/osianysales/Downloads/ClaudCode/squads/%40valotaparfum/carrossel-lista/carrosseis/2026-11-30-guia-linha-club-de-nuit/notas/cedro.png')"></i><span>CEDRO</span></div></div></div></div></div></body></html>

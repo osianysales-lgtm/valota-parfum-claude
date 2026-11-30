@@ -1,0 +1,72 @@
+{
+ "modelo": "eleven_v3",
+ "personagens": {
+  "homem": {
+   "voz": "2CECaLAGTS5NRGxgbcxr",
+   "ajustes": {
+    "stability": 0.0,
+    "similarity_boost": 0.85
+   }
+  }
+ },
+ "pausa": 5.0,
+ "falas": [
+  {
+   "quem": "homem",
+   "texto": "[excited] Bora testar? Quanto tempo fixa cada árabe? Eu falo o nome, você me diz as horas. [curious] Primeiro, Clâb de Nuí Ilít!"
+  },
+  {
+   "quem": "homem",
+   "texto": "[curious] E o Pacífic Áura?"
+  },
+  {
+   "quem": "homem",
+   "texto": "[playful] Agora um docinho, Bidáia Vanila!"
+  },
+  {
+   "quem": "homem",
+   "texto": "Clâb de Nuí Parfã, esse eu quero ver!"
+  },
+  {
+   "quem": "homem",
+   "texto": "[excited] E o Ássad Elíksir?"
+  },
+  {
+   "quem": "homem",
+   "texto": "[curious] Ráuas Térra?"
+  },
+  {
+   "quem": "homem",
+   "texto": "[curious] Hmm, e o Supremaci, Colétors Edíxon?"
+  },
+  {
+   "quem": "homem",
+   "texto": "Clâb de Nuí Siláj!"
+  },
+  {
+   "quem": "homem",
+   "texto": "[curious] Marrír Ônor?"
+  },
+  {
+   "quem": "homem",
+   "texto": "E o Clâb de Nuí Icônic?"
+  },
+  {
+   "quem": "homem",
+   "texto": "[excited] Rámra Cáua!"
+  },
+  {
+   "quem": "homem",
+   "texto": "[curious] Dã Kíngdom?"
+  },
+  {
+   "quem": "homem",
+   "texto": "Fácar Bléqui?"
+  },
+  {
+   "quem": "homem",
+   "texto": "[excited] E agora o último! [curious] Clâb de Nuí, Úd?"
+  }
+ ],
+ "fim": 6.0
+}

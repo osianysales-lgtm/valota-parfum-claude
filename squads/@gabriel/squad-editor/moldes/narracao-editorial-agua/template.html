@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MV;src:url(fontes/Montserrat-VariableFont_wght.ttf);font-weight:100 900}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--luz:#1A4A52;--amb:#D49A4E;--cre:#F2E8D8;--ama:#FFC93C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--noite)}
+/* fundo: foto real de água (luz de piscina) escurecida, em deriva lenta */
+#foto{position:absolute;left:-210px;top:-140px;width:1500px;height:2200px;background:url(fotos/agua.jpg) center/cover;will-change:transform}
+#veu{position:absolute;inset:0;background:
+  radial-gradient(ellipse 620px 760px at 50% 44%,rgba(26,74,82,.0) 0%,rgba(10,31,35,.35) 60%,rgba(6,20,23,.86) 100%),
+  linear-gradient(180deg,rgba(6,20,23,.55) 0%,rgba(10,31,35,0) 22%,rgba(10,31,35,0) 52%,rgba(6,20,23,.92) 62%,#061416 100%)}
+#luz{position:absolute;left:50%;top:44%;width:900px;height:900px;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(242,232,216,.16),rgba(242,232,216,.05) 55%,rgba(242,232,216,0))}
+#chao{position:absolute;left:0;right:0;top:1090px;height:1px;background:linear-gradient(90deg,rgba(212,154,78,0),rgba(212,154,78,.7) 30%,rgba(242,232,216,.9) 50%,rgba(212,154,78,.7) 70%,rgba(212,154,78,0))}
+#moldura{position:absolute;inset:40px;border:1px solid rgba(212,154,78,.32)}
+.cena{position:absolute;inset:0;display:none}
+.c{position:absolute;left:0;right:0;text-align:center}
+.fino{font-family:MV;font-weight:200;color:var(--cre);letter-spacing:6px;line-height:1;white-space:nowrap;display:inline-block}
+.forte{font-family:GB;color:var(--cre);letter-spacing:3px;line-height:1.02;white-space:nowrap;display:inline-block}
+.ouro{color:var(--amb)}
+.rot{font-family:MV;font-weight:500;color:var(--amb);letter-spacing:9px;white-space:nowrap;display:inline-block;font-size:28px}
+.fio{display:inline-flex;align-items:center;gap:22px}
+.fio:before,.fio:after{content:'';width:70px;height:1px;background:var(--amb);opacity:.8}
+.fr{position:absolute;display:flex;align-items:flex-end;justify-content:center}
+.fr img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.ref{position:absolute;display:flex;align-items:flex-start;justify-content:center;opacity:.22;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,0) 20%);mask-image:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,0) 20%)}
+.ref img{max-width:100%;max-height:100%;object-fit:contain;transform:scaleY(-1)}
+/* brilho que passa só por dentro do vidro (máscara = o próprio frasco) */
+.brilho{position:absolute;pointer-events:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:center bottom;mask-position:center bottom;mix-blend-mode:screen}
+.num{font-family:MV;font-weight:100;color:var(--amb);font-size:132px;letter-spacing:4px;line-height:1}
+.nome{position:absolute;left:0;width:1080px;text-align:center}
+.nome b{display:inline-block;font-family:GB;color:var(--cre);letter-spacing:3px;line-height:1.04;white-space:nowrap}
+.nome i{display:block;font-style:normal;margin-top:16px}
+.notas{position:absolute;left:90px;right:150px;top:1205px;text-align:center;font-family:MV;font-weight:400;font-size:29px;letter-spacing:4px;color:var(--cre);white-space:nowrap}
+.notas span{display:inline-block}
+.notas .pt{color:var(--amb);margin:0 14px}
+.lem{position:absolute;left:590px;width:330px;top:600px;text-align:left}
+.lem .fr{position:relative;width:150px;height:210px;justify-content:flex-start}
+.lem .fr img{filter:drop-shadow(0 18px 24px rgba(0,0,0,.5))}
+.lem small{display:block;font-family:MV;font-weight:300;font-size:30px;color:var(--cre);letter-spacing:2px;margin-top:26px;opacity:.85}
+.lem b{display:block;font-family:GB;color:var(--cre);line-height:1.05;margin-top:10px;white-space:nowrap}
+.lem i{display:block;font-style:normal;font-family:MV;font-weight:500;font-size:22px;color:var(--amb);letter-spacing:4px;margin-top:12px;white-space:nowrap}
+.lem .hl{width:46px;height:1px;background:var(--amb);margin-top:28px}
+#leg{position:absolute;left:110px;right:140px;top:1380px;height:140px;display:flex;align-items:center;justify-content:center;text-align:center}
+#leg .cx{display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
+#leg span{font-family:MV;font-weight:700;font-size:54px;color:var(--cre);margin:0 9px;display:inline-block;text-transform:uppercase;letter-spacing:1px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+#leg span.h{color:var(--amb)}
+#ass{position:absolute;left:0;right:0;top:830px;text-align:center;opacity:0}
+#ass b{display:block;font-family:GB;font-size:78px;color:var(--cre);letter-spacing:8px}
+#ass i{display:block;font-style:normal;font-family:MV;font-weight:400;font-size:38px;color:var(--amb);margin-top:20px;letter-spacing:6px}
+#preto{position:absolute;inset:0;background:#061416;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="foto"></div><div id="veu"></div><div id="luz"></div><div id="chao"></div><div id="moldura"></div>
+<div id="stage"></div>
+<div id="preto"></div>
+<div id="ass"><b>VALOTA PARFUM</b><i>@valotaparfum</i></div>
+<div id="leg"><div class="cx"></div></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s),stage=$('#stage');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const CHAO=1090;
+function cena(id){const d=document.createElement('div');d.className='cena';d.id=id;stage.appendChild(d);return d}
+function add(par,html){const w=document.createElement('div');w.innerHTML=html.trim();const e=w.firstChild;par.appendChild(e);return e}
+function frasco(par,img,x,w,h,{brilho=true}={}){
+  const r=add(par,`<div class="ref" style="left:${x}px;top:${CHAO+2}px;width:${w}px;height:${h}px"><img src="${img}"></div>`);
+  const f=add(par,`<div class="fr" style="left:${x}px;top:${CHAO-h}px;width:${w}px;height:${h}px"><img src="${img}"></div>`);
+  const b=brilho?add(par,`<div class="brilho" style="left:${x}px;top:${CHAO-h}px;width:${w}px;height:${h}px;-webkit-mask-image:url(${img});mask-image:url(${img})"></div>`):null;
+  return {f,r,b,im:f.querySelector('img'),ri:r.querySelector('img')}}
+// entrada suave: sobe um pouco + desfoque que some
+function fade(e,t0,t,{d=0.6,y=24,blur=10,fim=null}={}){const g=eo(cl((t-t0)/d));const o=fim==null?1:1-cl((t-fim)/0.3);
+  e.style.opacity=(g*o).toFixed(3);e.style.transform=`translateY(${(y*(1-g)).toFixed(1)}px)`;e.style.filter=g<1?`blur(${(blur*(1-g)).toFixed(1)}px)`:'';return g}
+function brilho(o,t0,t){if(!o.b)return;const p=cl((t-t0)/1.1);const x=-40+180*eio(p);
+  o.b.style.background=`linear-gradient(105deg,rgba(255,255,255,0) ${x-22}%,rgba(255,255,255,.55) ${x}%,rgba(255,255,255,0) ${x+22}%)`;o.b.style.opacity=p>0&&p<1?1:0}
+function show(el,on){el.style.display=on?'block':'none';return on}
+function ajustar(){if(!document.fonts||document.fonts.status!=='loaded')return;
+ document.querySelectorAll('[data-fit]:not([data-ok])').forEach(e=>{if(!e.offsetWidth)return;const max=+e.dataset.fit;let fs=parseFloat(getComputedStyle(e).fontSize);
+  while(e.scrollWidth>max&&fs>14){fs-=2;e.style.fontSize=fs+'px'}e.dataset.ok=1})}
+
+// ── CAPA (completa já no quadro 0: é o quadro do feed)
+const C0=D.CAPA,capa=cena('capa');
+add(capa,`<div class="c" style="top:262px"><span class="fino" data-fit="860" style="font-size:128px;letter-spacing:10px">${C0.l1}</span></div>`);
+add(capa,`<div class="c" style="top:405px"><span class="forte" data-fit="880" style="font-size:132px">${C0.l2}</span></div>`);
+add(capa,`<div class="c" style="top:566px"><span class="fio"><span class="forte ouro" data-fit="700" style="font-size:92px">${C0.l3}</span></span></div>`);
+add(capa,`<div class="c" style="top:700px"><span class="fino" style="font-size:40px;font-weight:400;letter-spacing:3px">${C0.pill}</span></div>`);
+const cw=172,cg=10,cx0=(1080-(5*cw+4*cg))/2;
+const cFr=C0.frascos.map((img,i)=>frasco(capa,img,cx0+i*(cw+cg),cw,i===4?300:280,{brilho:false}));
+cFr[4].im.style.filter='brightness(0) drop-shadow(0 0 18px rgba(212,154,78,.55))';cFr[4].ri.style.filter='brightness(0)';
+
+// ── ITENS
+const IT=D.ITENS.map((s,k)=>{const e=cena('i'+k);const o={s,e};const duas=s.nome.includes('<br>');
+ o.n=add(e,`<div class="c" style="top:190px"><span class="num">${String(s.num).padStart(2,'0')}</span></div>`);
+ if(s.pre)o.pre=add(e,`<div class="c" style="top:360px"><span class="fio"><span class="forte" data-fit="760" style="font-size:66px">${s.pre}</span></span></div>`);
+ o.nm=add(e,`<div class="nome" style="top:350px"><b data-fit="880" style="font-size:${duas?70:92}px">${s.nome}</b><i><span class="rot">${s.marca}</span></i></div>`);
+ o.fr=frasco(e,s.img,110,450,duas?490:550);
+ o.lem=add(e,`<div class="lem"><div class="fr"><img src="${s.lembra.img}"></div><div class="hl"></div><small>${s.lembra.rotulo||'lembra o'}</small><b data-fit="330" style="font-size:${s.lembra.nome.length>11?36:46}px">${s.lembra.nome}</b><i data-fit="330">${s.lembra.marca}</i></div>`);
+ o.nt=add(e,`<div class="notas">${s.notas.map((x,i)=>(i?'<span class="pt">·</span>':'')+`<span>${x.txt}</span>`).join('')}</div>`);
+ o.nts=[...o.nt.querySelectorAll('span:not(.pt)')];o.pts=[...o.nt.querySelectorAll('.pt')];
+ return o});
+
+// ── FINAL
+const FI=D.FINAL,fin=cena('final');
+const f1=add(fin,`<div class="c" style="top:250px"><span class="fino" data-fit="860" style="font-size:96px;letter-spacing:12px">USA TODO DIA</span></div>`);
+const f2=add(fin,`<div class="c" style="top:392px"><span class="fino" data-fit="860" style="font-size:46px;font-weight:400;letter-spacing:6px">QUEM FICA NA CABEÇA DELA</span></div>`);
+const f3=add(fin,`<div class="c" style="top:478px"><span class="fio"><span class="forte ouro" style="font-size:110px">É VOCÊ</span></span></div>`);
+const fFr=FI.frascos.map((img,i)=>frasco(fin,img,cx0+i*(cw+cg),cw,380,{brilho:false}));
+
+// ── CTA
+const CT=D.CTA,cta=cena('cta');
+const k1=add(cta,`<div class="c" style="top:215px"><span class="fino" style="font-size:38px;font-weight:300;letter-spacing:4px;line-height:1.35">QUER ESSES PERFUMES ORIGINAIS<br>COM PREÇO BOM?</span></div>`);
+const k2=add(cta,`<div class="c" style="top:352px"><span class="forte" data-fit="860" style="font-size:86px">ENTRA NO MEU GRUPO</span></div>`);
+const k3=add(cta,`<div class="c" style="top:458px"><span class="rot" style="font-size:34px;letter-spacing:8px;color:var(--cre)">DE PERFUMES NO WHATSAPP</span></div>`);
+const k4=add(cta,`<div class="c" style="top:532px"><span class="fio"><span class="forte ouro" style="font-size:58px">O LINK TÁ NA BIO</span></span></div>`);
+const kFr=CT.frascos.map((img,i)=>frasco(cta,img,cx0+i*(cw+cg),cw,360,{brilho:false}));
+const k5=add(cta,`<div class="c" style="top:1150px"><span class="forte" data-fit="860" style="font-size:54px">SEGUE A VALOTA PARFUM</span><br><span class="rot" style="font-size:24px;letter-spacing:6px;margin-top:16px;color:var(--cre);opacity:.85">PRA MAIS DICAS E ACHADOS DE PERFUMARIA</span></div>`);
+
+// troca de cena: escurece rápido (corte de cinema) — o próximo entra com desfoque
+const TROCAS=[...D.ITENS.map(s=>s.t0),FI.t0,CT.t0];
+function escuro(t){let c=0;for(const tc of TROCAS){const d=t-tc;if(d>-0.18&&d<0)c=Math.max(c,cl((d+0.18)/0.18));else if(d>=0&&d<0.3)c=Math.max(c,1-eo(cl(d/0.3)))}
+ return Math.max(c*0.85,eio(cl((t-D.FALA_FIM-0.15)/0.5)))}
+
+const leg=$('#leg'),lcx=leg.querySelector('.cx');let legAtual=-1;
+window.render=function(t){
+ // fundo vivo: a luz da água deriva devagar
+ $('#foto').style.transform=`translate(${(60*Math.sin(t*.11)).toFixed(1)}px,${(-40*Math.cos(t*.09)).toFixed(1)}px) scale(${(1.04+0.03*Math.sin(t*.07)).toFixed(4)})`;
+ $('#luz').style.opacity=(0.85+0.15*Math.sin(t*.8)).toFixed(3);
+ if(show(capa,t<C0.fim)){cFr.forEach((o,i)=>{const b=(Math.sin(t*1.1+i)*3).toFixed(1);o.f.style.transform=`translateY(${-b}px)`;o.r.style.transform=`translateY(${b}px)`})}
+ IT.forEach(o=>{const s=o.s;if(!show(o.e,t>=s.t0&&t<s.t1))return;
+   fade(o.n,s.t0+0.05,t,{y:16});
+   if(o.pre)fade(o.pre,s.t_pre,t,{fim:s.t_nome-0.25});
+   fade(o.nm,s.t_nome-0.05,t,{y:20});
+   const tf=s.misterio?s.t0+0.1:s.t_nome-0.15;
+   [o.fr.f,o.fr.r].forEach(e=>{fade(e,tf,t,{d:.8,y:40,blur:14})});
+   const z=1+0.025*cl((t-tf)/4);o.fr.f.style.transform+=` scale(${z.toFixed(4)})`;o.fr.f.style.transformOrigin='50% 100%';
+   if(s.misterio){const r=eo(cl((t-s.t_nome)/0.7));
+     o.fr.im.style.filter=r<1?`brightness(${r.toFixed(3)}) drop-shadow(0 0 ${(26*(1-r)).toFixed(1)}px rgba(212,154,78,${(0.6*(1-r)).toFixed(2)})) drop-shadow(0 30px 40px rgba(0,0,0,.55))`:'';
+     o.fr.ri.style.filter=r<1?`brightness(${r.toFixed(3)})`:''}
+   brilho(o.fr,s.t_nome+0.35,t);
+   fade(o.lem,s.lembra.t,t,{y:20});
+   const t0n=s.notas[0].t;o.nt.style.opacity=t>=t0n-0.05?1:0;
+   o.nts.forEach((e,i)=>{const g=eo(cl((t-s.notas[i].t)/0.5));e.style.opacity=g.toFixed(3);e.style.filter=g<1?`blur(${(6*(1-g)).toFixed(1)}px)`:''});
+   o.pts.forEach((e,i)=>e.style.opacity=t>=s.notas[i+1].t?1:0)});
+ if(show(fin,t>=FI.t0&&t<CT.t0)){fade(f1,FI.t0+0.05,t,{y:20});fade(f2,FI.t_cabeca,t);fade(f3,FI.t_voce,t,{y:14,blur:12});
+   fFr.forEach((o,i)=>[o.f,o.r].forEach(e=>fade(e,FI.t0+0.1+0.08*i,t,{d:.7,y:30})))}
+ if(show(cta,t>=CT.t0)){fade(k1,CT.t0+0.05,t);fade(k2,CT.t_entra,t,{y:18});fade(k3,CT.t_whats,t);fade(k4,CT.t_link,t,{y:14});
+   kFr.forEach((o,i)=>[o.f,o.r].forEach(e=>fade(e,CT.t0+0.1+0.08*i,t,{d:.7,y:30})));fade(k5,CT.t_segue,t,{y:16})}
+ $('#preto').style.opacity=escuro(t).toFixed(3);
+ $('#ass').style.opacity=cl((t-D.FALA_FIM-0.75)/0.5).toFixed(3);
+ if(t>D.FALA_FIM+0.7)cta.style.display='none';
+ let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+ if(gi!==legAtual){legAtual=gi;lcx.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+ leg.style.opacity=gi>=0&&t<D.FALA_FIM+0.1?1:0;
+ ajustar();
+};
+</script></body></html>

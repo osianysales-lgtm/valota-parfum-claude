@@ -1,0 +1,501 @@
+{
+  "capa": {
+    "pre": "PERFUMES",
+    "grande": "ESTRANHOS",
+    "apoio": "Com cheiro de *gasolina, sangue, borracha e até cartão de crédito.*",
+    "bolas": [
+      [
+        845,
+        "Gasolina"
+      ],
+      [
+        1038,
+        "Sangue"
+      ],
+      [
+        942,
+        "Borracha"
+      ],
+      [
+        1395,
+        "Cartão de\ncrédito"
+      ],
+      [
+        557,
+        "Bola de\ntênis"
+      ]
+    ],
+    "frascos": [
+      [
+        "soft-lawn.png",
+        276
+      ],
+      [
+        "lucky-boy.png",
+        230
+      ],
+      [
+        "molotov.png",
+        285
+      ],
+      [
+        "spinal-fluid.png",
+        276
+      ],
+      [
+        "fantomas.png",
+        294
+      ],
+      [
+        "elysee.png",
+        276
+      ],
+      [
+        "anarchist.png",
+        216
+      ]
+    ]
+  },
+  "perfumes": [
+    {
+      "nome": "The Soft Lawn: Edition 2.0",
+      "marca": "Imaginary Authors",
+      "frasco": "soft-lawn.png",
+      "acordes": [
+        [
+          "bola de tênis",
+          100,
+          true
+        ],
+        [
+          "verde",
+          75
+        ],
+        [
+          "amadeirado",
+          64
+        ],
+        [
+          "aromático",
+          61
+        ],
+        [
+          "terroso",
+          60
+        ],
+        [
+          "floral amarelo",
+          60
+        ],
+        [
+          "fresco",
+          53
+        ]
+      ],
+      "notas": [
+        [
+          557,
+          "Bola de tênis"
+        ],
+        [
+          192,
+          "Hera"
+        ],
+        [
+          288,
+          "Flor de tília"
+        ],
+        [
+          76,
+          "Toranja"
+        ],
+        [
+          2,
+          "Vetiver"
+        ],
+        [
+          128,
+          "Louro"
+        ]
+      ],
+      "desc": "Cheiro de *quadra de tênis*: bola nova, grama cortada e hera, com toranja e vetiver deixando tudo fresco e terroso."
+    },
+    {
+      "nome": "Lucky Boy",
+      "marca": "Lorinna Paris",
+      "frasco": "lucky-boy.png",
+      "alt_frasco": 470,
+      "acordes": [
+        [
+          "papel",
+          100,
+          true
+        ],
+        [
+          "lavanda",
+          69
+        ],
+        [
+          "verde",
+          69
+        ],
+        [
+          "frutado",
+          69
+        ],
+        [
+          "doce",
+          51
+        ],
+        [
+          "aromático",
+          46
+        ]
+      ],
+      "notas": [
+        [
+          1569,
+          "Cigarro"
+        ],
+        [
+          756,
+          "Papel"
+        ],
+        [
+          1,
+          "Lavanda"
+        ],
+        [
+          320,
+          "Frutas"
+        ],
+        [
+          318,
+          "Acorde verde"
+        ]
+      ],
+      "desc": "*Cigarro e papel* no meio de lavanda e frutas: um aromático verde e seco, com fundo de tabaco."
+    },
+    {
+      "nome": "Molotov Cocktail",
+      "marca": "Sylhouette Parfums",
+      "frasco": "molotov.png",
+      "acordes": [
+        [
+          "metálico",
+          100,
+          true
+        ],
+        [
+          "mineral",
+          77
+        ],
+        [
+          "vodka",
+          59,
+          true
+        ],
+        [
+          "almiscarado",
+          54
+        ],
+        [
+          "couro",
+          53
+        ],
+        [
+          "borracha",
+          52,
+          true
+        ],
+        [
+          "gasolina",
+          49,
+          true
+        ]
+      ],
+      "notas": [
+        [
+          845,
+          "Gasolina"
+        ],
+        [
+          1038,
+          "Sangue"
+        ],
+        [
+          1409,
+          "Suor"
+        ],
+        [
+          942,
+          "Borracha"
+        ],
+        [
+          203,
+          "Vodka"
+        ],
+        [
+          458,
+          "Metal"
+        ]
+      ],
+      "desc": "*Gasolina, sangue e suor* por cima de couro, iodo e metal. Ganhou prêmio de perfumaria artesanal em 2024."
+    },
+    {
+      "nome": "Spinal Fluid",
+      "marca": "Ataraxia Perfumery",
+      "frasco": "spinal-fluid.png",
+      "acordes": [
+        [
+          "defumado",
+          100
+        ],
+        [
+          "ozônico",
+          90
+        ],
+        [
+          "mineral",
+          78
+        ],
+        [
+          "carne",
+          74,
+          true
+        ],
+        [
+          "metálico",
+          73,
+          true
+        ],
+        [
+          "salgado",
+          55
+        ],
+        [
+          "gasolina",
+          52,
+          true
+        ]
+      ],
+      "notas": [
+        [
+          513,
+          "Carne"
+        ],
+        [
+          1038,
+          "Sangue"
+        ],
+        [
+          845,
+          "Gasolina"
+        ],
+        [
+          1356,
+          "Vapor"
+        ],
+        [
+          960,
+          "Fogo"
+        ],
+        [
+          627,
+          "Cinzas"
+        ]
+      ],
+      "desc": "*Carne, sangue e vapor de gasolina.* Inspirado em Attack on Titan e lembrado entre os melhores de nicho de 2025."
+    },
+    {
+      "nome": "Fantomas",
+      "marca": "Nasomatto",
+      "frasco": "fantomas.png",
+      "acordes": [
+        [
+          "doce",
+          100
+        ],
+        [
+          "defumado",
+          92
+        ],
+        [
+          "plástico",
+          91,
+          true
+        ],
+        [
+          "ozônico",
+          83
+        ],
+        [
+          "aquático",
+          76
+        ],
+        [
+          "frutado",
+          73
+        ],
+        [
+          "borracha",
+          59,
+          true
+        ]
+      ],
+      "notas": [
+        [
+          954,
+          "Plástico"
+        ],
+        [
+          485,
+          "Pólvora"
+        ],
+        [
+          942,
+          "Borracha"
+        ],
+        [
+          735,
+          "Fumaça"
+        ],
+        [
+          172,
+          "Melão"
+        ],
+        [
+          183,
+          "Caramelo"
+        ]
+      ],
+      "desc": "Melão e caramelo com *plástico, borracha e pólvora.* Um dos perfumes mais polêmicos dos últimos anos."
+    },
+    {
+      "nome": "Élysée Liminaire",
+      "marca": "Pictura Fragrans",
+      "frasco": "elysee.png",
+      "acordes": [
+        [
+          "defumado",
+          100
+        ],
+        [
+          "aquático",
+          76
+        ],
+        [
+          "metálico",
+          75,
+          true
+        ],
+        [
+          "vodka",
+          60,
+          true
+        ],
+        [
+          "aromático",
+          58
+        ],
+        [
+          "almiscarado",
+          57
+        ],
+        [
+          "borracha",
+          52,
+          true
+        ]
+      ],
+      "notas": [
+        [
+          657,
+          "Fósforo queimado"
+        ],
+        [
+          485,
+          "Pólvora"
+        ],
+        [
+          458,
+          "Metal"
+        ],
+        [
+          942,
+          "Borracha"
+        ],
+        [
+          203,
+          "Vodka"
+        ],
+        [
+          27,
+          "Lótus branco"
+        ]
+      ],
+      "desc": "*Pólvora, fósforo queimado e metal* que terminam em flor e madeira. Inspirado no filme Stalker, do Tarkovsky."
+    },
+    {
+      "nome": "Anarchist A-",
+      "marca": "Toskovat'",
+      "frasco": "anarchist.png",
+      "alt_frasco": 430,
+      "acordes": [
+        [
+          "amadeirado",
+          100
+        ],
+        [
+          "aromático",
+          69
+        ],
+        [
+          "uísque",
+          66,
+          true
+        ],
+        [
+          "fresco",
+          60
+        ],
+        [
+          "especiado quente",
+          41
+        ]
+      ],
+      "notas": [
+        [
+          1395,
+          "Cartão de crédito"
+        ],
+        [
+          1396,
+          "Dinheiro"
+        ],
+        [
+          1400,
+          "Roupa de padre"
+        ],
+        [
+          1399,
+          "Água benta"
+        ],
+        [
+          1401,
+          "Sacola plástica"
+        ],
+        [
+          1397,
+          "Cera de vela"
+        ]
+      ],
+      "desc": "*Cartão de crédito, dinheiro e roupa de padre*, com uísque e incenso: o Natal do consumo em forma de perfume."
+    }
+  ],
+  "final": {
+    "rot": "Depois de gasolina e sangue",
+    "titulo": "Por aqui, só perfume *cheiroso.*",
+    "apoio": "Salva pra não esquecer e segue a Valota Parfum pra mais achados de perfumaria."
+  }
+}

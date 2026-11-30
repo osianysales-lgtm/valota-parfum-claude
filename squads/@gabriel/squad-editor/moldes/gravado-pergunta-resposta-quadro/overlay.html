@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Mont;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900}
+@font-face{font-family:Mont;font-style:italic;src:url('file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-Italic-VariableFont_wght.ttf');font-weight:100 900}
+:root{--pet:#0A1F23;--pet2:#0F2E33;--pet3:#1A4A52;--bege:#F2E8D8;--ambar:#D49A4E;--amarelo:#FFC93C}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Mont;background:#000}
+#bg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.el{position:absolute;will-change:transform,opacity}
+
+/* ---------- vidro ---------- */
+.glass{background:linear-gradient(150deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.07) 45%,rgba(255,255,255,.03) 100%),rgba(10,31,35,.34);
+  -webkit-backdrop-filter:blur(26px) saturate(165%);backdrop-filter:blur(26px) saturate(165%);
+  border:1.5px solid rgba(255,255,255,.30);
+  box-shadow:0 24px 60px rgba(0,0,0,.30),inset 0 1.5px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.10);overflow:hidden}
+.glass::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.13) 42%,rgba(255,255,255,0) 54%)}
+.escuro{background:linear-gradient(150deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.04) 50%),rgba(10,31,35,.55)}
+
+/* degradê de baixo (acabamento + esconde o canto) */
+#grad{left:0;top:1380px;width:1080px;height:540px;background:linear-gradient(to bottom,rgba(10,31,35,0) 0%,rgba(10,31,35,.55) 40%,rgba(10,31,35,.86) 72%,rgba(10,31,35,.94) 100%)}
+
+/* ---------- capa e CTA ---------- */
+.topo{left:50%;top:236px;transform:translateX(-50%);border-radius:34px;padding:26px 58px 32px;text-align:center;white-space:nowrap}
+.chip{display:inline-block;font:700 15px Mont;letter-spacing:.36em;padding:9px 16px 9px 22px;border-radius:40px;color:var(--pet);background:var(--amarelo);box-shadow:0 6px 18px rgba(255,201,60,.35)}
+.t1{font:800 70px/1 Mont;color:#fff;letter-spacing:-.005em;margin-top:18px;text-shadow:0 2px 14px rgba(0,0,0,.25)}
+.t2{font:300 44px/1.1 Mont;color:var(--bege);margin-top:6px;letter-spacing:.02em}
+.t2 b{font-weight:800;color:var(--amarelo)}
+.cta1{font:800 50px/1.05 Mont;color:#fff;letter-spacing:.02em;margin-top:16px}
+.cta2{font:italic 400 27px Mont;color:var(--bege);margin-top:8px}
+.linha{width:60px;height:2px;margin:18px auto 14px;background:linear-gradient(90deg,transparent,var(--amarelo),transparent)}
+.cta3{font:700 18px Mont;letter-spacing:.42em;margin-left:.42em;color:var(--bege)}
+
+/* ---------- cartão do frasco ---------- */
+#cart{left:806px;top:468px;width:250px;height:500px;border-radius:30px}
+#cart .num{position:absolute;left:20px;top:18px;font:700 15px Mont;letter-spacing:.2em;color:var(--bege);opacity:.9}
+#cart .num b{color:var(--amarelo);font-weight:800}
+#cart .chao{position:absolute;left:40px;right:40px;top:368px;height:26px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.42),rgba(0,0,0,0))}
+#cart .luz{position:absolute;left:-40px;right:-40px;top:40px;height:420px;background:radial-gradient(closest-side,rgba(255,201,60,.30),rgba(212,154,78,.10) 55%,rgba(212,154,78,0))}
+#cart .txt{position:absolute;left:18px;right:18px;bottom:24px;text-align:center}
+#cart .m{font:700 14px Mont;letter-spacing:.44em;margin-left:.44em;color:var(--amarelo)}
+#cart .n{font:800 24px/1.12 Mont;color:#fff;margin-top:8px}
+#selo{left:0;top:0;padding:10px 18px;border-radius:18px;font:800 34px/1 Mont;color:var(--pet);background:var(--amarelo);box-shadow:0 10px 26px rgba(255,201,60,.45);white-space:nowrap}
+#selo small{font:700 15px Mont;letter-spacing:.2em;margin-left:6px}
+
+/* ---------- frascos ---------- */
+#palco{left:0;top:0;width:1080px;height:1920px}
+.fr{position:absolute;left:0;top:0;width:200px;height:280px;transform-origin:50% 100%}
+.fr img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+
+/* ---------- quadro de fixação ---------- */
+#quadro{left:52px;top:1226px;width:976px;height:392px;border-radius:34px}
+.cols{position:absolute;inset:0;display:flex}
+.col{flex:1;position:relative}
+.col+.col::after{content:'';position:absolute;left:0;top:22px;bottom:22px;width:1px;background:linear-gradient(transparent,rgba(255,255,255,.22) 20%,rgba(255,255,255,.22) 80%,transparent)}
+.cab{position:absolute;left:0;right:0;top:16px;text-align:center}
+.cab .v{font:800 54px/1 Mont;color:#fff;letter-spacing:-.01em}
+.cab .v small{font:700 22px Mont;margin-left:2px;color:var(--bege)}
+.cab .med{display:flex;gap:5px;justify-content:center;margin-top:9px}
+.cab .med i{width:22px;height:5px;border-radius:3px;background:rgba(255,255,255,.18)}
+.cab .med i.on{background:linear-gradient(90deg,var(--ambar),var(--amarelo));box-shadow:0 0 10px rgba(255,201,60,.55)}
+.c12 .cab .v{color:var(--amarelo);text-shadow:0 0 22px rgba(255,201,60,.45)}
+.prat{position:absolute;left:18px;right:18px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent)}
+.prat::after{content:'';position:absolute;left:10%;right:10%;top:2px;height:16px;background:linear-gradient(rgba(255,255,255,.10),rgba(255,255,255,0))}
+.acende{position:absolute;inset:6px;border-radius:26px;opacity:0;
+  background:radial-gradient(120% 80% at 50% 100%,rgba(255,201,60,.30),rgba(255,201,60,0) 70%);box-shadow:inset 0 0 0 2px rgba(255,201,60,.85)}
+
+/* ---------- legenda ---------- */
+#leg{position:absolute;left:70px;right:70px;top:1100px;text-align:center}
+#leg .pill{display:inline-block;max-width:940px;padding:12px 28px 14px;border-radius:26px;font:700 46px/1.22 Mont;color:#fff;letter-spacing:.003em;position:relative}
+#leg b.h{color:var(--amarelo);font-weight:800}
+#leg b.n{color:var(--ambar);font-weight:800}
+#leg.ele .pill{font:italic 500 41px/1.24 Mont;color:var(--bege)}
+#leg.ele i{font-style:italic;font-weight:800;color:#fff}
+</style></head><body>
+<img id="bg">
+<div id="grad" class="el"></div>
+
+<div id="capa" class="el topo glass escuro" style="opacity:0">
+  <span class="chip">TESTE DE FIXAÇÃO</span>
+  <div class="t1">QUANTO TEMPO FIXA</div>
+  <div class="t2">cada <b>árabe</b>?</div>
+</div>
+
+<div id="cta" class="el topo glass escuro" style="opacity:0">
+  <span class="chip">SALVA PRA NÃO ESQUECER</span>
+  <div class="cta1">ENTRA NO MEU GRUPO</div>
+  <div class="cta2">o link tá na bio</div>
+  <div class="linha"></div>
+  <div class="cta3">SEGUE A VALOTA PARFUM</div>
+</div>
+
+<div id="cart" class="el glass escuro" style="opacity:0">
+  <div class="luz"></div><div class="chao"></div>
+  <div class="num"></div>
+  <div class="txt"><div class="m"></div><div class="n"></div></div>
+</div>
+
+<div id="quadro" class="el glass escuro">
+  <div class="cols" id="cols"></div>
+</div>
+
+<div id="palco" class="el"></div>
+<div id="selo" class="el" style="opacity:0"></div>
+<div id="leg"></div>
+
+<script>
+let TL = null;
+const $ = id => document.getElementById(id);
+const cl = x => Math.max(0, Math.min(1, x));
+const ease = x => 1 - Math.pow(1 - cl(x), 3);
+const inout = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = cl(x); const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const HS = [6, 8, 10, 12], COL = { 6: 0, 8: 1, 10: 2, 12: 3 };
+const Q = { x: 52, y: 1226, w: 976 }, CW = 976 / 4;
+const PR = [262, 384];            // linha das 2 prateleiras (y dentro do quadro)
+const TH = 118, FW = 200, FH = 280;
+const CART = { cx: 931, base: 846 };   // onde o frasco fica em pé no cartão
+const FLY = .62;
+function vaga(col, i) {   // 2 por prateleira
+  const r = Math.floor(i / 2), c = i % 2;
+  return { x: Q.x + col * CW + CW / 2 + (c ? 50 : -50), y: Q.y + PR[r] - 4 };
+}
+window.setBG = src => new Promise(r => { const i = $('bg'); if (!src) { i.removeAttribute('src'); return r(); } i.onload = () => r(); i.src = src; });
+window.render = function (t) {
+  for (const id of ['capa', 'cta']) {
+    const ev = TL[id], el = $(id);
+    if (t < ev.s || t >= ev.e) { el.style.opacity = 0; continue; }
+    const a = ev.s === 0 ? 1 : ease((t - ev.s) / .5), b = ease((ev.e - t) / .35);
+    el.style.opacity = Math.min(a, b); el.style.transform = `translateX(-50%) translateY(${(1 - a) * 26}px) scale(${.96 + .04 * a})`;
+  }
+  // frascos
+  const cont = {}; let ativo = null;
+  TL.fr.forEach((f, k) => {
+    const el = $('f' + k), col = COL[f.h], idx = cont[col] = (cont[col] ?? -1) + 1, v = vaga(col, idx), s1 = TH / FH;
+    if (t < f.ap) { el.style.opacity = 0; return; }
+    if (t < f.pousa) {
+      const p = (t - f.ap) / .55, bob = Math.sin((t - f.ap) * 2.0) * 5;
+      el.style.opacity = ease(p * 1.8);
+      el.style.transform = `translate(${CART.cx - FW / 2}px,${CART.base - FH + (1 - ease(p)) * 60 + bob}px) scale(${.72 + .28 * back(p)})`;
+      ativo = { f, a: ease((t - f.ap + .15) / .45), sai: 0 }; return;
+    }
+    const q = (t - f.pousa) / FLY;
+    if (q < 1) {
+      const e = inout(q), x0 = CART.cx, y0 = CART.base, x2 = v.x, y2 = v.y, xc = (x0 + x2) / 2 + 40, yc = Math.min(y0, y2) - 150;
+      const x = (1 - e) * (1 - e) * x0 + 2 * (1 - e) * e * xc + e * e * x2, y = (1 - e) * (1 - e) * y0 + 2 * (1 - e) * e * yc + e * e * y2;
+      el.style.opacity = 1;
+      el.style.transform = `translate(${x - FW / 2}px,${y - FH}px) scale(${1 + (s1 - 1) * e}) rotate(${Math.sin(e * Math.PI) * 9}deg)`;
+      ativo = { f, a: 1, sai: ease(q * 1.6) }; return;
+    }
+    const pq = (t - f.pousa - FLY) / .28;
+    el.style.opacity = 1;
+    el.style.transform = `translate(${v.x - FW / 2}px,${v.y - FH}px) scale(${s1 * (pq < 1 ? 1 + .14 * Math.sin(cl(pq) * Math.PI) : 1)})`;
+    if (t - f.pousa < FLY + .45) ativo = ativo || { f, a: 1, sai: 1 };
+  });
+  // cartão do frasco + selo das horas
+  const c = $('cart'), sel = $('selo');
+  if (ativo && ativo.sai < 1) {
+    const op = ativo.a * (1 - ativo.sai);
+    c.style.opacity = op; c.style.transform = `translateX(${(1 - ativo.a) * 60}px) scale(${.96 + .04 * ativo.a})`;
+    if (c.dataset.k !== ativo.f.k) {
+      c.dataset.k = ativo.f.k;
+      c.querySelector('.m').textContent = ativo.f.marca; c.querySelector('.n').textContent = ativo.f.nome;
+      c.querySelector('.num').innerHTML = `<b>${String(ativo.f.n).padStart(2, '0')}</b> / ${TL.total}`;
+    }
+  } else c.style.opacity = 0;
+  // selo "8 h" no instante em que ela fala as horas
+  const fz = TL.fr.find(f => t >= f.pousa - .05 && t < f.pousa + FLY + .2);
+  if (false) {
+    const p = (t - fz.pousa + .05) / .3, fim = (fz.pousa + FLY + .2 - t) / .25;
+    sel.innerHTML = `${fz.h}<small>HORAS</small>`;
+    sel.style.opacity = Math.min(ease(p), ease(fim));
+    sel.style.transform = `translate(${CART.cx - 70}px,${CART.base - 380}px) rotate(-6deg) scale(${.6 + .4 * back(p)})`;
+  } else sel.style.opacity = 0;
+  // colunas acendem quando o frasco pousa
+  const br = [0, 0, 0, 0];
+  TL.fr.forEach(f => { const d = t - (f.pousa + FLY); if (d >= 0 && d < 1.0) br[COL[f.h]] = Math.max(br[COL[f.h]], d < .15 ? d / .15 : 1 - (d - .15) / .85); });
+  document.querySelectorAll('.acende').forEach((b, i) => { b.style.opacity = br[i]; });
+  // legenda
+  const cp = TL.cap.find(c => t >= c.s && t < c.e);
+  $('leg').className = cp && cp.ele ? 'ele' : '';
+  if ($('leg').dataset.s !== String(cp ? cp.s : '-')) {
+    $('leg').dataset.s = cp ? cp.s : '-';
+    $('leg').innerHTML = cp ? `<span class="pill glass escuro">${cp.html}</span>` : '';
+  }
+  if (cp) { const a = ease((t - cp.s) / .14); $('leg').style.opacity = a; $('leg').style.transform = `translateY(${(1 - a) * 8}px)`; }
+};
+window.setTL = tl => {
+  TL = tl;
+  $('cols').innerHTML = HS.map((h, i) => `<div class="col c${h}"><div class="acende"></div><div class="cab"><div class="v">${h}<small>h</small></div>
+    <div class="med">${[0, 1, 2, 3].map(j => `<i class="${j <= i ? 'on' : ''}"></i>`).join('')}</div></div>
+    <div class="prat" style="top:${PR[0]}px"></div><div class="prat" style="top:${PR[1]}px"></div></div>`).join('');
+  $('palco').innerHTML = tl.fr.map((f, k) => `<div class="fr" id="f${k}" style="opacity:0"><img src="${f.img}"></div>`).join('');
+  return Promise.all([...document.querySelectorAll('#palco img')].map(i => i.decode())).then(() => document.fonts.ready);
+};
+</script>
+</body></html>

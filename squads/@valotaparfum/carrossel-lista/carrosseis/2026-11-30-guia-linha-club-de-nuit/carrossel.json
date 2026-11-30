@@ -1,0 +1,27 @@
+{
+  "capa": {"l1": "1 LINHA,", "num": "15", "l2": "GRIFES", "caixa": "ESCONDIDAS",
+           "apoio": "A linha *Club de Nuit* inteira e o perfume de grife que cada um lembra",
+           "frascos": ["milestone", "blue_iconic", "lionheart_woman", "intense_man", "untold", "white_imperiale", "cdn_woman"],
+           "notas": ["abacaxi", "rosa", "lavanda", "acafrao", "baunilha", "bergamota", "mel", "groselha"]},
+  "pares": [
+    ["MASCULINO", "cdn_man", "MAN", "one_million", "1 MILLION", "RABANNE", "LEMBRA O", [["menta","MENTA"],["canela","CANELA"],["couro","COURO"],["toranja","TORANJA"]]],
+    ["MASCULINO", "blue_iconic", "BLUE ICONIC", "bleu", "BLEU DE CHANEL", "CHANEL", "LEMBRA O", [["toranja","TORANJA"],["gengibre","GENGIBRE"],["incenso","INCENSO"],["cedro","CEDRO"]]],
+    ["MASCULINO", "urban_man", "URBAN MAN", "mr_burberry", "MR. BURBERRY", "BURBERRY", "LEMBRA O", [["lavanda","LAVANDA"],["cardamomo","CARDAMOMO"],["cedro","CEDRO"],["menta","MENTA"]]],
+    ["MASCULINO", "urban_elixir", "URBAN MAN ELIXIR", "sauvage", "SAUVAGE", "DIOR", "VAI PRO LADO DO", [["bergamota","BERGAMOTA"],["pimenta_rosa","PIMENTA-ROSA"],["lavanda","LAVANDA"],["vetiver","VETIVER"]]],
+    ["MASCULINO", "lionheart_man", "LIONHEART", "le_male_elixir", "LE MALE ELIXIR", "JEAN PAUL GAULTIER", "LEMBRA O", [["lavanda","LAVANDA"],["mel","MEL"],["baunilha","BAUNILHA"],["tabaco","TABACO"]]],
+    ["MASCULINO", "sillage", "SILLAGE", "smw", "SILVER MOUNTAIN WATER", "CREED", "LEMBRA O", [["groselha","GROSELHA"],["bergamota","BERGAMOTA"],["sandalo","SÂNDALO"]]],
+    ["MASCULINO", "milestone", "MILESTONE", "millesime", "MILLÉSIME IMPÉRIAL", "CREED", "LEMBRA O", [["marinhas","NOTAS DO MAR"],["bergamota","BERGAMOTA"],["frutas_vermelhas","FRUTADO"]]],
+    ["MASCULINO", "precieux", "PRÉCIEUX I", "absolu_aventus", "ABSOLU AVENTUS", "CREED", "LEMBRA O", [["abacaxi","ABACAXI"],["pimenta_rosa","PIMENTA-ROSA"],["limao","LIMÃO"],["patchouli","PATCHOULI"]]],
+    ["MASCULINO", "cdn_oud", "OUD", "erba_pura", "ERBA PURA", "XERJOFF", "PUXA PRO", [["bergamota","BERGAMOTA"],["pessego","FRUTADO"],["baunilha","BAUNILHA"]]],
+    ["FEMININO", "cdn_woman", "WOMAN", "coco_mlle", "COCO MADEMOISELLE", "CHANEL", "LEMBRA O", [["laranja","LARANJA"],["rosa","ROSA"],["jasmim","JASMIM"],["patchouli","PATCHOULI"]]],
+    ["FEMININO", "intense_woman", "INTENSE WOMAN", "noir_de_noir", "NOIR DE NOIR", "TOM FORD", "LEMBRA O", [["rosa","ROSA"],["acafrao","AÇAFRÃO"],["oud","OUD"],["patchouli","PATCHOULI"]]],
+    ["FEMININO", "lionheart_woman", "LIONHEART WOMAN", "goddess", "GODDESS", "BURBERRY", "LEMBRA O", [["baunilha","BAUNILHA"],["lavanda","LAVANDA"],["cacau","CACAU"],["gengibre","GENGIBRE"]]],
+    ["FEMININO", "untold", "UNTOLD", "br540", "BACCARAT ROUGE 540", "MAISON FRANCIS KURKDJIAN", "LEMBRA O", [["acafrao","AÇAFRÃO"],["jasmim","JASMIM"],["cedro","CEDRO"]]],
+    ["FEMININO", "white_imperiale", "WHITE IMPERIALE", "delina_exclusif", "DELINA EXCLUSIF", "PARFUMS DE MARLY", "VAI PRO LADO DO", [["lichia","LICHIA"],["rosa","ROSA"],["incenso","INCENSO"],["baunilha","BAUNILHA"]]]
+  ],
+  "aventus": {"trio": [["intense_man", "CLÁSSICO"], ["intense_extrait", "EXTRAIT"], ["intense_limited", "LIMITED EDITION"]],
+              "notas": [["abacaxi","ABACAXI"],["groselha","GROSELHA"],["betula","BÉTULA"],["maca","MAÇÃ"]]},
+  "final": {"titulo": "Quer esses perfumes *originais* com *preço bom*?",
+            "apoio": "Entra no meu grupo de perfumes no WhatsApp. O link tá na bio.",
+            "pilula": "SALVA PRA NÃO ESQUECER"}
+}

@@ -52,6 +52,6 @@ Cedar Chic, MYSLF, Le Male Elixir e Althaïr: os quatro estão em alta, mas nem 
 Salva pra não esquecer e siga @valotaparfum para mais dicas e achados de perfumaria.
 #perfumesarabes #liquidbrun #cedrusblanc #intensofuego #perfume
 
-**TikTok:** Versões acessíveis dos perfumes mais hypados 🔥 qual você já conhecia? Salva pra não esquecer e siga @valotaparfum para mais dicas e achados de perfumaria. #perfumesarabes #cedarchic #myslf #lemaleelixir #althair
+**TikTok:** Versões acessíveis dos perfumes mais hypados 🔥 Salva pra não esquecer e siga @valotaparfum para mais dicas e achados de perfumaria. #perfumesarabes #cedarchic #myslf #lemaleelixir #althair
 
 Hashtags extras: #noblecedar #fahad #rayhaanelixir #lionheart #historicsahara #perfumes #cheiroso

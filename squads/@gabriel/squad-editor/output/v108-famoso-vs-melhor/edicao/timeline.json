@@ -1,0 +1,244 @@
+{
+ "fim": 26.167,
+ "fala": 24.667,
+ "total": 6,
+ "cap": [
+  {
+   "s": 0.0,
+   "e": 0.83,
+   "html": "Esse é o mais"
+  },
+  {
+   "s": 0.83,
+   "e": 1.515,
+   "html": "<b class=h>famoso,</b>"
+  },
+  {
+   "s": 1.515,
+   "e": 2.642,
+   "html": "mas esse é muito"
+  },
+  {
+   "s": 2.642,
+   "e": 3.242,
+   "html": "<b class=h>melhor.</b>"
+  },
+  {
+   "s": 3.242,
+   "e": 3.691,
+   "html": "Esse,"
+  },
+  {
+   "s": 3.691,
+   "e": 4.418,
+   "html": "literalmente,"
+  },
+  {
+   "s": 4.418,
+   "e": 5.242,
+   "html": "todos <b class=h>conhecem,</b>"
+  },
+  {
+   "s": 5.242,
+   "e": 6.442,
+   "html": "mas esse é bem"
+  },
+  {
+   "s": 6.442,
+   "e": 6.909,
+   "html": "<b class=h>melhor.</b>"
+  },
+  {
+   "s": 6.909,
+   "e": 7.873,
+   "html": "Esse é o mais"
+  },
+  {
+   "s": 7.873,
+   "e": 8.545,
+   "html": "<b class=h>famoso,</b>"
+  },
+  {
+   "s": 8.545,
+   "e": 10.273,
+   "html": "mas esse é <b class=h>absurdo.</b>"
+  },
+  {
+   "s": 10.273,
+   "e": 11.091,
+   "html": "Esse é,"
+  },
+  {
+   "s": 11.091,
+   "e": 12.145,
+   "html": "literalmente,"
+  },
+  {
+   "s": 12.145,
+   "e": 12.636,
+   "html": "um dos mais"
+  },
+  {
+   "s": 12.636,
+   "e": 13.291,
+   "html": "<b class=h>conhecidos,</b>"
+  },
+  {
+   "s": 13.291,
+   "e": 15.0,
+   "html": "mas esse é muito"
+  },
+  {
+   "s": 15.0,
+   "e": 15.515,
+   "html": "<b class=h>melhor.</b>"
+  },
+  {
+   "s": 15.515,
+   "e": 16.073,
+   "html": "Esse é o mais"
+  },
+  {
+   "s": 16.073,
+   "e": 16.697,
+   "html": "<b class=h>famoso,</b>"
+  },
+  {
+   "s": 16.697,
+   "e": 17.721,
+   "html": "mas esse aqui é"
+  },
+  {
+   "s": 17.721,
+   "e": 18.909,
+   "html": "<b class=h>absurdo.</b>"
+  },
+  {
+   "s": 18.909,
+   "e": 19.449,
+   "html": "Esse,"
+  },
+  {
+   "s": 19.449,
+   "e": 20.23,
+   "html": "não tem quem não"
+  },
+  {
+   "s": 20.23,
+   "e": 20.921,
+   "html": "<b class=h>conheça,</b>"
+  },
+  {
+   "s": 20.921,
+   "e": 22.594,
+   "html": "mas esse é muito"
+  },
+  {
+   "s": 22.594,
+   "e": 23.121,
+   "html": "<b class=h>melhor.</b>"
+  },
+  {
+   "s": 23.121,
+   "e": 24.289,
+   "html": "Puro <b class=h>luxo.</b>"
+  }
+ ],
+ "par": [
+  {
+   "n": 1,
+   "f": {
+    "img": "cdn_intense",
+    "marca": "ARMAF",
+    "nome": "Club de Nuit Intense Man"
+   },
+   "m": {
+    "img": "precieux",
+    "marca": "ARMAF",
+    "nome": "Club de Nuit Précieux I"
+   },
+   "tf": 0.0,
+   "tm": 1.624
+  },
+  {
+   "n": 2,
+   "f": {
+    "img": "hawas",
+    "marca": "RASASI",
+    "nome": "Hawas for Him"
+   },
+   "m": {
+    "img": "malibu",
+    "marca": "RASASI",
+    "nome": "Hawas Malibu"
+   },
+   "tf": 3.245,
+   "tm": 5.352
+  },
+  {
+   "n": 3,
+   "f": {
+    "img": "asad",
+    "marca": "LATTAFA",
+    "nome": "Asad"
+   },
+   "m": {
+    "img": "bourbon",
+    "marca": "LATTAFA",
+    "nome": "Asad Bourbon"
+   },
+   "tf": 6.918,
+   "tm": 8.624
+  },
+  {
+   "n": 4,
+   "f": {
+    "img": "rayhaan",
+    "marca": "RAYHAAN",
+    "nome": "Rayhaan Elixir"
+   },
+   "m": {
+    "img": "italia",
+    "marca": "RAYHAAN",
+    "nome": "Italia"
+   },
+   "tf": 10.273,
+   "tm": 13.436
+  },
+  {
+   "n": 5,
+   "f": {
+    "img": "khamrah",
+    "marca": "LATTAFA",
+    "nome": "Khamrah"
+   },
+   "m": {
+    "img": "qahwa",
+    "marca": "LATTAFA",
+    "nome": "Khamrah Qahwa"
+   },
+   "tf": 15.518,
+   "tm": 16.794
+  },
+  {
+   "n": 6,
+   "f": {
+    "img": "gold",
+    "marca": "AL HARAMAIN",
+    "nome": "Amber Oud Gold"
+   },
+   "m": {
+    "img": "bleu",
+    "marca": "AL HARAMAIN",
+    "nome": "Amber Oud Bleu"
+   },
+   "tf": 18.921,
+   "tm": 21.067
+  }
+ ],
+ "cta": {
+  "s": 24.617,
+  "e": 26.167
+ },
+ "frdir": "file:///Users/osianysales/Downloads/ClaudCode/squads/@gabriel/squad-editor/output/v108-famoso-vs-melhor/frascos/raw/"
+}

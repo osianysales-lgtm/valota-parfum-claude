@@ -1,0 +1,86 @@
+[
+ {
+  "arquivo": "raw/cdn_intense.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/precieux.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 2,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/hawas.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/malibu.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/asad.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/bourbon.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/rayhaan.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/italia.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/khamrah.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 2,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/brun.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/gold.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/bleu.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ }
+]

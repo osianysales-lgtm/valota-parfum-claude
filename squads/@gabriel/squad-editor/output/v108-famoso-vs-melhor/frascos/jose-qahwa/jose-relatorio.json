@@ -1,0 +1,16 @@
+[
+ {
+  "arquivo": "raw/khamrah.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 2,
+  "problemas": []
+ },
+ {
+  "arquivo": "raw/qahwa.webp",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 1,
+  "problemas": []
+ }
+]

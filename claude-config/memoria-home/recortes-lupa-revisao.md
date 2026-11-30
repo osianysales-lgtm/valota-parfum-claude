@@ -20,3 +20,9 @@ Em 28/11/2026, no v101/v102 (perfume de cada signo), ela reprovou: "você recort
 - Crédito só em `CREDITOS-FOTOS.txt`. Preferir foto CC0 (Openverse → StockSnap ou Rawpixel), com gente bonita e de frente.
 
 Ver [[arte-revisar-antes-de-entregar]], [[serie-perfume-por-signo]] e [[carrossel-chance-elogiado]].
+
+Atualização em 29/11/2026 (v105): ela reprovou o recorte do Liquid Brun ("está recortado errado"), que vinha do banco do v104, com halo branco na tampa e na base.
+- **Refeito:** foto oficial da frenchavenue.com (Shopify, `/products/liquid-brun.json`, 1334×2000, fundo branco), recortada com o recorte_fino **SEM `simetrico`**. Com `simetrico`, o defeito da máscara de um lado foi espelhado pro outro e a faixa branca na tampa continuou.
+- **How to apply:**
+  - Se aparecer halo nos dois lados da tampa, testar sem `simetrico` antes de usar o encolher-borda.
+  - Frasco vindo de banco antigo também passa pela Lupa de novo.

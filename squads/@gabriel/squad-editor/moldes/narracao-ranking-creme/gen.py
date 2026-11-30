@@ -52,10 +52,10 @@ ITENS = [
       lembra=dict(img=F('althair'), nome='ALTHAÏR', marca='PARFUMS DE MARLY', t=A('Althaïr')),
       rods=R(('NÃO É PRA HOMEM DISCRETO', A('discreto')), ('ELA VAI CHEGAR MAIS PERTO', A('chegue')))),
 ]
-FINAL = dict(t0=A('Então'), l1='SE NÃO QUER QUE ELA', l2='PENSE EM VOCÊ A NOITE TODA', t_l2=A('pensando'),
+FINAL = dict(t0=A('Então'), l1='SE NÃO QUER QUE ELA', l2='PENSE EM VOCÊ<br>A NOITE TODA', t_l2=A('pensando'),
              cons='O CONSELHO É SIMPLES', t_cons=A('conselho'), stamp='NÃO PASSA', t_stamp=A('não', 'simples'),
              l3='NENHUM DESSES 4', t_l3=A('nenhum'), frascos=TODOS)
-CTA = dict(t0=A('Quer', 'desses'), quer='QUER ESSES PERFUMES ORIGINAIS COM PREÇO BOM?', t_entra=A('Entra'), t_whats=A('WhatsApp'),
+CTA = dict(t0=A('Quer', 'desses'), quer='QUER ESSES PERFUMES<br>ORIGINAIS COM PREÇO BOM?', t_entra=A('Entra'), t_whats=A('WhatsApp'),
            t_link=A('link'), t_segue=A('segue', 'bio'), t_mais=A('mais', 'segue'), frascos=TODOS, nums=[4, 3, 2, 1])
 NOMES_SEQ = ['hawas black', 'rasasi', 'hacivat', 'nishane', 'vulcan feu', 'french avenue', 'god of fire', 'asad elixir', 'lattafa',
              'boss bottled absolu', 'liquid brun', 'althair', 'parfums de marly', 'whatsapp', 'valota parfum']

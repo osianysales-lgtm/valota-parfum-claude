@@ -1,0 +1,132 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v109 5 ARABES FRESCOS ASSINATURA ATE 300",
+  "referencia": "roteiro do squad (versão A, Hawas no lugar do Asad); 1º visual (água desenhada) reprovado como amador → editorial: foto real de água no petróleo, luz de estúdio, piso com reflexo, tipografia fina × Gotham",
+  "legenda": {
+    "usar": true,
+    "destaque": "nomes e valor em âmbar",
+    "palavras_chave": []
+  },
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 7.5,
+      "fala": "",
+      "ideia": "chamada de valor",
+      "layout": "cheia",
+      "visual": "5 ÁRABES / ASSINATURA / DE ATÉ R$ 300 + \"e o 1º lembra um Louis Vuitton\" + 5 frascos no piso com reflexo (o nº 1 em silhueta)",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 0
+      }
+    },
+    {
+      "id": "n5",
+      "inicio": 7.5,
+      "fim": 11.75,
+      "fala": "",
+      "ideia": "Hawas",
+      "layout": "cheia",
+      "visual": "Nº 5 HAWAS · RASASI + notas em linha fina: maçã/notas marinhas/bergamota + coluna \"lembra o\" INVICTUS AQUA",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 10.5
+      }
+    },
+    {
+      "id": "n4",
+      "inicio": 11.75,
+      "fim": 13.63,
+      "fala": "",
+      "ideia": "Urban Elixir",
+      "layout": "cheia",
+      "visual": "Nº 4 CLUB DE NUIT URBAN ELIXIR · ARMAF + bergamota/pimenta-rosa/lavanda + LEMBRA O SAUVAGE",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 13.2
+      }
+    },
+    {
+      "id": "n3",
+      "inicio": 13.63,
+      "fim": 17.54,
+      "fala": "",
+      "ideia": "Fakhar Black",
+      "layout": "cheia",
+      "visual": "Nº 3 FAKHAR BLACK · LATTAFA + maçã/gengibre/lavanda + LEMBRA O Y (YSL)",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 16.5
+      }
+    },
+    {
+      "id": "n2",
+      "inicio": 17.54,
+      "fim": 22.13,
+      "fala": "",
+      "ideia": "9am Dive",
+      "layout": "cheia",
+      "visual": "AGORA FICA SÉRIO → Nº 2 9AM DIVE · AFNAN + menta/limão/maçã + COMPARAM AO BLEU DE CHANEL",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 21.8
+      }
+    },
+    {
+      "id": "n1",
+      "inicio": 22.13,
+      "fim": 25.64,
+      "fala": "",
+      "ideia": "Immortal guardado",
+      "layout": "cheia",
+      "visual": "O QUE EU GUARDEI + frasco em silhueta com brilho âmbar + LEMBRA O L'IMMENSITÉ → revela JEAN LOWE IMMORTAL",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 25.3
+      }
+    },
+    {
+      "id": "final",
+      "inicio": 25.64,
+      "fim": 28.06,
+      "fala": "",
+      "ideia": "usa todo dia",
+      "layout": "cheia",
+      "visual": "USA TODO DIA / QUEM FICA NA CABEÇA DELA / É VOCÊ + os 5 frascos no piso com reflexo",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 27.9
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 28.06,
+      "fim": 37.07,
+      "fala": "",
+      "ideia": "grupo + segue",
+      "layout": "cheia",
+      "visual": "QUER ESSES PERFUMES ORIGINAIS… / ENTRA NO MEU GRUPO / O LINK TÁ NA BIO + SEGUE A VALOTA PARFUM → assinatura",
+      "movimento": "fundo de água real em deriva lenta; entrada com desfoque; brilho passa no vidro; troca = escurecida curta de cinema",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 33.5
+      }
+    }
+  ],
+  "audio": "narração narracao_175.wav · ambiente de água baixo, whoosh suave nas trocas, brilho no vidro, tilintar leve no \"lembra o\"; sem música",
+  "encerramento": "CTA do grupo do WhatsApp + SEGUE A VALOTA PARFUM + assinatura",
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-11-30T20:04:35.487Z",
+    "nota": "30/11: 'vai' — visual editorial (foto real de água) + voz com gancho de valor",
+    "impressao": "77c6459417ec0a47"
+  }
+}
