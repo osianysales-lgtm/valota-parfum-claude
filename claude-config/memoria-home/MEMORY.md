@@ -39,3 +39,4 @@
 - [Recortes passam pela Lupa](recortes-lupa-revisao.md) — fonte oficial + recorte_fino.py + zoom no petróleo; nunca crédito escrito na foto
 - [Molde CADA UM NA SUA HORA (v103)](molde-cada-um-na-sua-hora.md) — família por horário: letreiro de aeroporto + cenários SVG na paleta; frascos da loja oficial (Shopify), notas da Fragrantica via Playwright
 - [v104 árabes que não saem no banho](v104-arabes-nao-saem-no-banho.md) — molde narracao-ranking-creme (ranking 4→1 creme); Hawas Black, Vulcan Feu, Asad Elixir, Liquid Brun; IG logado via cópia do perfil
+- [Backup no GitHub](backup-github.md) — ~/Downloads/ClaudCode/salvar-no-github.sh salva as 3 memórias + controle; o que ela apaga do Mac continua lá
