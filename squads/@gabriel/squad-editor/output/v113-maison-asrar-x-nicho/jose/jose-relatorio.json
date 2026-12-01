@@ -1,0 +1,44 @@
+[
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/ameer.png",
+  "largura": 439,
+  "altura": 939,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/baldafrique.png",
+  "largura": 662,
+  "altura": 938,
+  "halo_pct": 1,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/belgravia.png",
+  "largura": 326,
+  "altura": 940,
+  "halo_pct": 10,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/bleutalisman.png",
+  "largura": 389,
+  "altura": 939,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/decision.png",
+  "largura": 476,
+  "altura": 937,
+  "halo_pct": 4,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v113-maison-asrar-x-nicho/frascos/legacy.png",
+  "largura": 327,
+  "altura": 938,
+  "halo_pct": 0,
+  "problemas": []
+ }
+]

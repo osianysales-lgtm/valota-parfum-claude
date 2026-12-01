@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url("file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:#F2E8D8;font-family:M,Arial;color:#0F2E33;overflow:hidden}
+h1{font-weight:800;font-size:56px;text-align:center;margin-top:36px;letter-spacing:1px}
+.sub{text-align:center;font-weight:400;font-size:28px;margin-top:6px;color:#3d5559}
+.box{margin:22px 36px 0;background:#fff;border-radius:26px;padding:18px 22px;box-shadow:0 6px 24px rgba(15,46,51,.10)}
+.t{font-weight:800;font-size:32px;display:flex;align-items:center;gap:14px}
+.n{background:#0F2E33;color:#FFC93C;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px}
+svg text{font-family:M,Arial}
+.rod{text-align:center;font-weight:600;font-size:25px;margin-top:20px;color:#0F2E33}
+</style></head><body>
+<h1>COMO GRAVAR A MÃO</h1>
+<div class="sub">na frente da TV, com a tela toda verde</div>
+
+<div class="box">
+ <div class="t"><span class="n">1</span>MONTAGEM (vista de trás do celular)</div>
+ <svg id="s1" width="100%" viewBox="0 0 1000 545"></svg>
+</div>
+
+<div class="box">
+ <div class="t"><span class="n">2</span>O QUE O CELULAR VÊ + ONDE SEGURAR</div>
+ <svg id="s2" width="100%" viewBox="0 0 1000 470"></svg>
+</div>
+
+<div class="box">
+ <div class="t"><span class="n">3</span>O GESTO (repete umas 5 vezes)</div>
+ <svg id="s3" width="100%" viewBox="0 0 1000 345"></svg>
+</div>
+<div class="rod">celular PARADO o tempo todo · manga escura e lisa<br>uma vez rápido, outra devagar</div>
+
+<script>
+const G='#00B140',SK='#E2AE8C',SKD='#C98E6C',SL='#22343A',PE='#0F2E33',AM='#D49A4E';
+const T=(x,y,lines,o={})=>lines.map((l,i)=>`<text x="${x}" y="${y+i*(o.lh||30)}" font-size="${o.fs||25}" font-weight="${o.fw||600}" fill="${o.c||PE}" text-anchor="${o.a||'start'}">${l}</text>`).join('');
+const line=(x1,y1,x2,y2,c=PE)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="3" stroke-dasharray="7 6"/><circle cx="${x2}" cy="${y2}" r="7" fill="${c}"/>`;
+function bottle(cx,top,s){ // top = topo da tampa
+ const capW=28*s,capH=28*s,neckH=8*s,bw=78*s,bh=112*s,by=top+capH+neckH;
+ return `<rect x="${cx-capW/2}" y="${top}" width="${capW}" height="${capH}" rx="${4*s}" fill="#2a2a2a"/>
+ <rect x="${cx-9*s}" y="${top+capH}" width="${18*s}" height="${neckH}" fill="#b9b9b9"/>
+ <rect x="${cx-bw/2}" y="${by}" width="${bw}" height="${bh}" rx="${12*s}" fill="rgba(214,160,88,.92)" stroke="#9a6a2c" stroke-width="${2.5*s}"/>
+ <rect x="${cx-bw/2+8*s}" y="${by+8*s}" width="${10*s}" height="${bh-16*s}" rx="${4*s}" fill="rgba(255,255,255,.45)"/>
+ <rect x="${cx-22*s}" y="${by+bh*.42}" width="${44*s}" height="${22*s}" rx="${3*s}" fill="rgba(255,255,255,.75)"/>`;
+}
+function hand(cx,cy,s,ang=0){ // cx,cy = centro da tampa; mão vem da direita, por cima
+ const px=cx+46*s,py=cy-44*s;
+ return `<g transform="rotate(${ang} ${cx} ${cy})">
+ <line x1="${px+40*s}" y1="${py+30*s}" x2="${cx+260*s}" y2="${cy+170*s}" stroke="${SK}" stroke-width="${46*s}" stroke-linecap="round"/>
+ <line x1="${cx+150*s}" y1="${cy+96*s}" x2="${cx+320*s}" y2="${cy+210*s}" stroke="${SL}" stroke-width="${60*s}" stroke-linecap="round"/>
+ <ellipse cx="${px}" cy="${py}" rx="${42*s}" ry="${30*s}" fill="${SK}" transform="rotate(-28 ${px} ${py})"/>
+ <path d="M${px-26*s} ${py+4*s} Q ${cx-26*s} ${cy-24*s} ${cx-17*s} ${cy+2*s}" stroke="${SKD}" stroke-width="${15*s}" fill="none" stroke-linecap="round"/>
+ <path d="M${px-26*s} ${py+4*s} Q ${cx-26*s} ${cy-24*s} ${cx-17*s} ${cy+2*s}" stroke="${SK}" stroke-width="${12*s}" fill="none" stroke-linecap="round"/>
+ <path d="M${px-10*s} ${py-18*s} Q ${cx+2*s} ${cy-40*s} ${cx+2*s} ${cy-16*s}" stroke="${SKD}" stroke-width="${15*s}" fill="none" stroke-linecap="round"/>
+ <path d="M${px-10*s} ${py-18*s} Q ${cx+2*s} ${cy-40*s} ${cx+2*s} ${cy-16*s}" stroke="${SK}" stroke-width="${12*s}" fill="none" stroke-linecap="round"/>
+ <path d="M${px+4*s} ${py-6*s} Q ${cx+24*s} ${cy-24*s} ${cx+17*s} ${cy+1*s}" stroke="${SKD}" stroke-width="${15*s}" fill="none" stroke-linecap="round"/>
+ <path d="M${px+4*s} ${py-6*s} Q ${cx+24*s} ${cy-24*s} ${cx+17*s} ${cy+1*s}" stroke="${SK}" stroke-width="${12*s}" fill="none" stroke-linecap="round"/>
+ </g>`;
+}
+const check=(x,y,r=24)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1f8a4c"/><path d="M${x-11} ${y} l8 9 l15 -17" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+const cross=(x,y,r=24)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c23b2e"/><path d="M${x-9} ${y-9} l18 18 M${x+9} ${y-9} l-18 18" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`;
+
+// ---------- 1 MONTAGEM ----------
+let s1=`<rect x="0" y="0" width="1000" height="545" rx="18" fill="#ece3d4"/>
+<rect x="0" y="470" width="1000" height="75" rx="0" fill="#d9cbb3"/>
+<!-- janela -->
+<rect x="22" y="60" width="140" height="190" fill="#cfe6f5" stroke="#fff" stroke-width="8"/><line x1="92" y1="60" x2="92" y2="250" stroke="#fff" stroke-width="6"/><line x1="22" y1="155" x2="162" y2="155" stroke="#fff" stroke-width="6"/>
+<path d="M170 150 L330 250" stroke="#f0c04a" stroke-width="5" stroke-dasharray="4 10"/><path d="M170 200 L330 290" stroke="#f0c04a" stroke-width="5" stroke-dasharray="4 10"/>
+${T(92,290,['luz de janela','do lado ou','atrás de você'],{a:'middle',fs:22,lh:26})}
+<!-- TV -->
+<rect x="250" y="40" width="500" height="300" rx="10" fill="#111"/><rect x="262" y="52" width="476" height="276" fill="${G}"/>
+<rect x="300" y="340" width="400" height="18" fill="#6b4a33"/><rect x="290" y="358" width="420" height="112" fill="#8a5f42"/>
+<!-- banquinho -->
+<rect x="390" y="300" width="220" height="22" rx="6" fill="#c79a6b"/><rect x="390" y="322" width="220" height="14" fill="#a87b4f"/>
+<rect x="405" y="336" width="16" height="140" fill="#a87b4f"/><rect x="579" y="336" width="16" height="140" fill="#a87b4f"/>
+${bottle(500,152,1.05)}
+<!-- celular de costas -->
+<rect x="420" y="505" width="160" height="40" fill="#5b7c86"/><rect x="430" y="480" width="140" height="28" fill="#c9a24f"/>
+<rect x="452" y="345" width="96" height="140" rx="16" fill="#1b1b1b"/><rect x="462" y="355" width="40" height="44" rx="10" fill="#333"/><circle cx="474" cy="367" r="7" fill="#555"/><circle cx="490" cy="386" r="7" fill="#555"/>
+${line(780,95,752,150)}${T(795,70,['TV com a','imagem verde','em tela cheia'],{fs:23,lh:27})}
+${line(780,275,612,312)}${T(795,250,['frasco num','banquinho, uns','30 cm da TV'],{fs:23,lh:27})}
+${line(770,415,556,420)}${T(785,390,['celular de pé,','apoiado, uns','40 cm do frasco'],{fs:23,lh:27})}`;
+document.getElementById('s1').innerHTML=s1;
+
+// ---------- 2 O QUE O CELULAR VÊ ----------
+let s2=`<rect x="20" y="10" width="250" height="450" rx="34" fill="#111"/><rect x="33" y="23" width="224" height="424" rx="24" fill="${G}"/>
+<clipPath id="cp"><rect x="33" y="23" width="224" height="424" rx="24"/></clipPath>
+<g clip-path="url(#cp)">${bottle(130,215,1.15)}${hand(130,231,0.78)}</g>
+<rect x="300" y="10" width="680" height="450" rx="20" fill="#f7f2e8"/>
+<clipPath id="cz"><rect x="300" y="10" width="680" height="450" rx="20"/></clipPath>
+${T(640,52,['ONDE SEGURAR'],{a:'middle',fs:28,fw:800})}
+<g clip-path="url(#cz)">${bottle(810,110,1.85)}${hand(810,136,1.0)}</g>
+<line x1="615" y1="140" x2="790" y2="138" stroke="#1f8a4c" stroke-width="3"/>
+<line x1="625" y1="325" x2="742" y2="320" stroke="#c23b2e" stroke-width="3"/>
+${check(345,150)}${T(380,110,['SEGURA AQUI:','tampa/gargalo,','por cima,','com 3 dedos'],{fs:23,lh:27})}
+${cross(345,335)}${T(380,300,['NÃO cobre o','corpo do frasco','(eu troco pelo','frasco do duelo)'],{fs:23,lh:27})}`;
+document.getElementById('s2').innerHTML=s2;
+
+// ---------- 3 GESTO ----------
+const fr=(x,inner,lab)=>`<rect x="${x}" y="10" width="300" height="260" rx="18" fill="${G}"/><clipPath id="c${x}"><rect x="${x}" y="10" width="300" height="260" rx="18"/></clipPath><g clip-path="url(#c${x})">${inner}</g>${T(x+150,305,lab,{a:'middle',fs:23,lh:27})}`;
+let s3=fr(20,`${bottle(170,110,1.05)}<g transform="translate(70,60)">${hand(170,124,0.8)}</g>
+<path d="M265 240 Q230 200 215 165" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="8 7"/><path d="M207 172 l6 -14 l10 12" stroke="#fff" stroke-width="5" fill="none"/>`,['1. a mão entra pela','direita, por cima'])
+ +fr(350,`${bottle(500,110,1.05)}${hand(500,124,0.8)}`,['2. pinça a tampa','(não cobre o frasco)'])
+ +fr(680,`<g transform="translate(60,-70)">${bottle(770,110,1.05)}${hand(770,124,0.8)}</g>
+ <path d="M800 210 Q850 150 905 95" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="8 7"/><path d="M893 92 l14 1 l-3 14" stroke="#fff" stroke-width="5" fill="none"/>`,['3. levanta e sai','pela direita']);
+document.getElementById('s3').innerHTML=s3;
+</script>
+</body></html>

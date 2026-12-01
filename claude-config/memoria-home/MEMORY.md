@@ -1,3 +1,4 @@
+- [Sempre em português](sempre-em-portugues.md) — TODO texto pra ela em PT-BR, até os avisos curtos entre passos; ela reclamou de inglês em 30/11
 - [JOSÉ confere TODO recorte antes de mostrar](jose-verifica-todo-recorte.md) — OBRIGATÓRIO; NÃO recortar: usar PNG pronto (Fragrantica dark-375x500.ID.2x.webp) + medir borda branca + conferir cor real
 - [Direção de arte do Instagram Valota](valota-instagram-direcao-de-arte.md) — sempre checar últimas 9 publicações + cadência Petróleo & Âmbar antes de criar capa
 - [Tipografia de posts e vídeos](tipografia-posts-videos.md) — usar Montserrat (ExtraBold, Regular, Light/Thin) + Gotham em todo post/vídeo novo
@@ -55,3 +56,12 @@
 - [Gancho com valor](gancho-com-valor.md) — público gosta de preço no gancho: "5 ÁRABES ASSINATURA DE ATÉ R$ 300"; fala abre pelo valor
 - [Molde EDITORIAL ÁGUA (v109)](molde-agua-fresca-creme.md) — creme com água DESENHADA reprovado ("amador, cara de IA"); caminho editorial APROVADO e renderizado ("vai"): foto real de água + tipografia fina
 - [Tirar eco do áudio gravado](audio-gravado-tirar-eco.md) — limpar_audio.sh (perfil de ruído + expansor de eco + EQ) em todo vídeo gravado; versão forte come sílaba
+- [Referência "igual" = tradução fiel](referencia-igual-traducao-fiel.md) — "exatamente igual, até a fala": traduzir a ref frase a frase, curto, sem squad/ponte/CTA falado; pronúncias Le Male/9PM/Liquid Brun
+- [Fumaça = vídeo real](fumaca-video-real.md) — fumaça/névoa de vídeo Mixkit tingido (fotos arrastadas reprovadas); nuvem que engole e revela; molde narracao-infieis-fumaca v110
+- [v111 sedutores sem grana](v111-perfumes-sedutores-sem-grana.md) — ref @albertokouty DcWY92kDVa5; 2º Cecil → Ana Abiyedh (proposto), His fica sem 'eu usei'; renderizado; molde narracao-sedutores-noite (bokeh + clarão reais, silhueta acende, preço)
+- [Molde SEDUTORES · NOITE (v111)](v111-perfumes-sedutores-sem-grana.md) — moldes/narracao-sedutores-noite: bokeh + clarão de vídeo real, frasco silhueta que acende, notas pipocam, foto de cena, preço "a partir de"
+- [Ref Hawas Chrome "suco de manga"](ref-hawas-chrome-suco-de-manga.md) — reel chileno DgRFZJ2xqSz 30/11: segredo no final (cadeado), notas em bolinhas, ≈ Erba Pura; v112 avatar 17 s + narração, CTA "me segue" + card do perfil
+- [Ref torneio AZIZ DdJ_cAJBGs6](ref-torneio-aziz-DdJ_cAJBGs6.md) — chaveamento 16 masculinos, campeão Absolu Aventus; árabe só com whisper large-v3
+- [PRONÚNCIAS FIXAS dos perfumes](pronuncias-perfumes.md) — tabela ensinada por ela (Ninshãne, Absolú, Últra Mêil, Blê de Shanél, Iv Sã Lo Rã…); usar SEMPRE no roteiro_voz
+- [Ref Tonyboy Maison Asrar DgLjR_DoXFC](ref-tonyboy-maison-asrar-DgLjR_DoXFC.md) — viral 01/12: 3 árabes × nicho, preço vermelho×verde, cartelas acordes/pontuação; transcrição+estratégia na pasta ref
+- [Molde TORNEIO chaveamento + mão real (v112)](molde-torneio-chaveamento-mao.md) — mata-mata Champions, mão dela na TV verde tirando o vencedor; 2 passes Daphne + camada da mão

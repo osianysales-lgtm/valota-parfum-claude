@@ -24,3 +24,8 @@ Em 29/11/2026, na legenda do v104, ela pediu: "deixa menor e sem incentivar um f
 **Atualização (30/11, v109):** a legenda de 3 partes ainda ficou grande. Ela pediu "quero pequena" duas vezes.
 - **Formato que ela quer:** 1 linha com o gancho do vídeo (valor + promessa) + 1 linha do grupo ("Entra no meu grupo de perfumes no WhatsApp, o link tá na bio.") + 5 hashtags.
 - Sem linha de dica e sem o CTA longo de salva/siga.
+
+**Atualização (30/11, v110 "3 perfumes de infiéis", comédia):**
+- Ela reprovou "Top perfumes de infiéis 😈 + linha do grupo" ("muito ruim").
+- Em vídeo de humor ou provocação, a legenda NÃO chama pro grupo. O CTA é mandar pro amigo, ligado à piada: "manda pro amigo que tem um desses perfumes".
+- Gancho com personalidade, nunca a tradução seca da legenda da referência.

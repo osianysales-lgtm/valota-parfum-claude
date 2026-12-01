@@ -1,0 +1,161 @@
+{
+  "tipo": "motion",
+  "titulo": "REELS v112 HAWAS CHROME SUCO DE MANGA 150",
+  "referencia": "reel DgRFZJ2xqSz (Chile, 35 s): mesma fala e ordem (versão A, tradução), segredo no final com cadeado, notas em bolinhas, quando usar, ≈ Erba Pura + preço, piada do suco de manga; CTA trocado por 'me segue' + card do perfil",
+  "legenda": {
+    "usar": true,
+    "destaque": "amarelo",
+    "palavras_chave": [
+      "Hawas Chrome",
+      "Rasasi",
+      "Erba Pura",
+      "Xerjoff",
+      "R$ 1.300",
+      "Valota Parfum"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "s1",
+      "inicio": 0,
+      "fim": 4.03,
+      "fala": "Existe um perfume tão frutado que, quando você passa, as pessoas te perguntam o que você tá bebendo.",
+      "layout": "pessoa",
+      "visual": "avatar GRANDE no centro + 4 frutas reais em volta (pêssego, laranja, manga, maracujá) + título O ÁRABE COM / CHEIRO DE SUCO; raios âmbar girando no fundo petróleo",
+      "movimento": "frutas flutuando; capa completa no quadro 0",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 0
+      }
+    },
+    {
+      "id": "s2",
+      "inicio": 4.03,
+      "fim": 10.26,
+      "fala": "E ele ainda guarda um segredo que eu só te conto no final, só que antes… é árabe e não tem nada daquele cheiro de incenso.",
+      "layout": "sobreposta",
+      "visual": "avatar encolhe pro canto esquerdo (1050 px, maior que no v68) e apresenta o telão: frasco em silhueta com ?, cadeado no 'segredo' que vai pro canto; pílula ÁRABE + foto do incenso com carimbo SEM INCENSO",
+      "movimento": "avatar desliza e encolhe; cadeado voa pro canto",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 7
+      }
+    },
+    {
+      "id": "s3",
+      "inicio": 10.26,
+      "fim": 14.66,
+      "fala": "Ele se chama Hawas Chrome, da Rasasi, e acabou de sair, em 2026.",
+      "layout": "sobreposta",
+      "visual": "silhueta acende (clarão) e vira o frasco real; HAWAS CHROME · RASASI · selo NOVO 2026",
+      "movimento": "clarão + brilho",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 13.8
+      }
+    },
+    {
+      "id": "s4",
+      "inicio": 14.66,
+      "fim": 19.95,
+      "fala": "E já abre com pêssego, laranja doce e frutas amarelas, como se alguém tivesse espremido uma fruteira inteira na sua camisa.",
+      "layout": "sobreposta",
+      "visual": "SAÍDA: bolinhas com foto real de cada nota; no 'espremido' as frutas explodem do frasco pra volta da Osiany",
+      "movimento": "pop por palavra; frutas voam",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 18.9
+      }
+    },
+    {
+      "id": "s5",
+      "inicio": 19.95,
+      "fim": 26.08,
+      "fala": "Só que o melhor vem depois… manga com maracujá… almíscar, âmbar e baunilha…",
+      "layout": "cheia",
+      "visual": "avatar sai; só narração. Frasco grande + pirâmide SAÍDA/CORAÇÃO/FUNDO com fotos reais das notas",
+      "movimento": "notas pipocam na fala",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 25
+      }
+    },
+    {
+      "id": "s6",
+      "inicio": 26.08,
+      "fim": 28.96,
+      "fala": "Por isso ele brilha de dia, na primavera e no verão,",
+      "layout": "cheia",
+      "visual": "QUANDO USAR: 3 fotos reais em cards (DE DIA, PRIMAVERA, VERÃO)",
+      "movimento": "cards entram um por um",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 28.7
+      }
+    },
+    {
+      "id": "s7",
+      "inicio": 28.96,
+      "fim": 31.45,
+      "fala": "e é aí que entra o segredo que eu te prometi lá no começo.",
+      "layout": "cheia",
+      "visual": "tela escurece, holofote âmbar, O SEGREDO, cadeado vem pro centro e ABRE no 'começo'",
+      "movimento": "cadeado abre com som",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 31.2
+      }
+    },
+    {
+      "id": "s8",
+      "inicio": 31.45,
+      "fim": 36.89,
+      "fala": "É que a comunidade compara o cheiro dele com o Erba Pura, da Xerjoff, um perfume que passa de mil e trezentos reais.",
+      "layout": "cheia",
+      "visual": "A COMUNIDADE COMPARA · Hawas Chrome ≈ Erba Pura (frascos Fragrantica) · etiqueta MAIS DE R$ 1.300",
+      "movimento": "Erba entra no nome, etiqueta carimba no preço",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 36.5
+      }
+    },
+    {
+      "id": "s9",
+      "inicio": 36.89,
+      "fim": 41.63,
+      "fala": "Então, da próxima vez que te perguntarem o que você tá bebendo, fala que é suco de manga de mil e trezentos reais.",
+      "layout": "cheia",
+      "visual": "frasco + FOTO REAL de copo de suco de manga, carimbo SUCO DE MANGA, etiqueta R$ 1.300 no copo",
+      "movimento": "carimbo e etiqueta batem na fala",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 40.9
+      }
+    },
+    {
+      "id": "s10",
+      "inicio": 41.63,
+      "fim": 45.54,
+      "fala": "E me segue pra mais dicas e achados de perfumaria.",
+      "layout": "cheia",
+      "visual": "card do perfil em vidro: foto da Osiany, @valotaparfum, Valota Parfum, botão Seguir → Seguindo (toque), MAIS DICAS E ACHADOS DE PERFUMARIA",
+      "movimento": "card sobe, toque no botão",
+      "quadro": {
+        "html": "index_150.html",
+        "t": 43
+      }
+    }
+  ],
+  "encerramento": "card do perfil (foto, @valotaparfum, Seguir → Seguindo, sem nº de seguidores) + 'me segue pra mais dicas e achados de perfumaria'",
+  "audio": {
+    "narracao": "narracao_150.wav",
+    "trilha": "sem música (ela coloca no Instagram)",
+    "efeitos": "whoosh nas trocas, pop nas notas, suspense + cadeado quebrando no segredo, brilho no nome, carimbo e caixa registradora nos preços, clique no Seguir"
+  },
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-12-01T02:42:44.565Z",
+    "nota": "Osiany (30/11): só pediu pra arrumar o recorte do peito/camisa na abertura grande ('eu só achei o recorte... não tá bem recortado'); corrigido com o avatar na largura da tela. Resto do storyboard sem objeção.",
+    "impressao": "6d754c91e2803dc2"
+  }
+}

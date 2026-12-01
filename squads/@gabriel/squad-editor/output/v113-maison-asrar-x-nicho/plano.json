@@ -1,0 +1,93 @@
+{
+  "tipo": "motion",
+  "titulo": "v113 O nicho perdeu o seu diferencial (Maison Asrar × nicho)",
+  "referencia": "reel @Tonyboy DgLjR_DoXFC (3 melhores Maison Asrar × nicho), versão B do squad, narração sem 'comprei/testei'",
+  "cenas": [
+    {
+      "id": "capa",
+      "inicio": 0,
+      "fim": 10.018,
+      "fala": "Perfume de nicho sempre foi o jeito mais cheiroso… dói no bolso de quem pagou caro.",
+      "visual": "O NICHO PERDEU / O SEU DIFERENCIAL + pílula 'a culpa é de uma casa árabe' + vitrine petróleo com Decision, Bleu Talisman e Bal d'Afrique em redomas, placas R$ 1.697 / 3.999 / 3.599; anel amarelo no último",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 0.05
+      }
+    },
+    {
+      "id": "par1-ameer",
+      "inicio": 10.018,
+      "fim": 20.9,
+      "fala": "E antes que alguém diga… aguentando melhor o calor.",
+      "visual": "objeção '“ÁRABE É PRA QUEM NÃO PODE PAGAR”' riscada; chips MESMO INCENSO/MIRRA/CARDAMOMO com scanner âmbar; Decision na redoma × Ameer solto; placas R$ 1.697 × R$ 479; pílulas ABRE MAIS CÍTRICO / AGUENTA MELHOR O CALOR",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 19.6
+      }
+    },
+    {
+      "id": "par2-legacy",
+      "inicio": 20.9,
+      "fim": 31.63,
+      "fala": "Agora, se você acha que dá pra sentir a diferença… quase quatro mil.",
+      "visual": "caixa DÁ PRA SENTIR A DIFERENÇA DE LONGE?; chips PERA/GENGIBRE/FLOR DE LARANJEIRA; Bleu Talisman × Legacy; R$ 3.999 × R$ 355; NINGUÉM PERGUNTA O PREÇO → PERGUNTA O NOME",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 29.8
+      }
+    },
+    {
+      "id": "par3-belgravia",
+      "inicio": 31.63,
+      "fim": 41.62,
+      "fala": "Só que o terceiro é o que tira o sono do nicho… mais de três mil e quinhentos.",
+      "visual": "caixa O QUE TIRA O SONO DO NICHO; árabe borrado com ? até 'Belgravia'; chips GROSELHA PRETA/BERGAMOTA/LIMÃO; Bal d'Afrique Absolu × Belgravia; R$ 3.599 × R$ 581; R$ 3 MIL DE DIFERENÇA",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 40.8
+      }
+    },
+    {
+      "id": "manifesto",
+      "inicio": 41.62,
+      "fim": 48.07,
+      "fala": "Então a má notícia… é de quem não quer pagar à toa.",
+      "visual": "A MÁ NOTÍCIA / O FRASCO CARO DEIXOU DE SER DIFERENCIAL → A BOA NOTÍCIA / PERFUME BOM NÃO É MAIS COISA DE RICO; redomas sobem e os nichos viram os 3 árabes; 3 NICHOS R$ 9.295 riscado → 3 ÁRABES R$ 1.415",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 47.2
+      }
+    },
+    {
+      "id": "ponte",
+      "inicio": 48.07,
+      "fim": 52.2,
+      "fala": "Agora, o vendedor da loja de nicho que me perdoe, mas esse vídeo ele não vai mandar pra ninguém.",
+      "visual": "O VENDEDOR DA LOJA DE NICHO QUE ME PERDOE + vitrine dos nichos + carimbo ESSE VÍDEO ELE NÃO VAI MANDAR PRA NINGUÉM (nichos ficam cinza)",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 51.6
+      }
+    },
+    {
+      "id": "cta",
+      "inicio": 52.2,
+      "fim": 61.7,
+      "fala": "Quer esses perfumes originais com preço bom? Entra no meu grupo… segue a Valota Parfum…",
+      "visual": "CTA do grupo do WhatsApp + O LINK TÁ NA BIO + 3 árabes nos pedestais + SEGUE A VALOTA PARFUM + assinatura",
+      "quadro": {
+        "html": "index_175.html",
+        "t": 57.5
+      }
+    }
+  ],
+  "encerramento": "CTA do grupo do WhatsApp + segue + assinatura VALOTA PARFUM @valotaparfum",
+  "audio": {
+    "narracao": "narracao_175.wav",
+    "efeitos": "tilintar de vidro na capa, whoosh nas trocas, lupa no scanner de cada nota, ding no preço do árabe, riser + brilho no Belgravia, carimbo na ponte, ding no segue; sem música"
+  },
+  "legenda": {
+    "usar": true,
+    "destaque": "chave"
+  }
+}

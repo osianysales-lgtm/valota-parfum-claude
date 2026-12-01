@@ -1,0 +1,258 @@
+{
+ "narracao": {
+  "file": "narracao_175.wav",
+  "volume": 1
+ },
+ "sfx": [
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 0.05,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 4.339,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 8.173,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 6.88,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 7.0,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 7.12,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 9.968,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 10.642,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/swipe_tela.mp3",
+   "t": 12.406,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 12.811,
+   "volume": 0.28
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 15.584,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 13.577,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 14.4,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 15.036,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 17.594,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_acerto.mp3",
+   "t": 18.603,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 19.266,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 19.823,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 20.848,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 21.581,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 22.855,
+   "volume": 0.28
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 25.622,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 23.541,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 24.059,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 24.901,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 31.022,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_acerto.mp3",
+   "t": 29.536,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 27.32,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 27.983,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 31.576,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 32.402,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/riser_curto.mp3",
+   "t": 32.583,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/plim_brilho_magico.mp3",
+   "t": 33.483,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 36.402,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 34.316,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 35.211,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/lupa_whoosh.mp3",
+   "t": 36.047,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 40.482,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_acerto.mp3",
+   "t": 38.93,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 40.887,
+   "volume": 0.16
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 41.567,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/suspense_dun.mp3",
+   "t": 41.889,
+   "volume": 0.2
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/vidro_tilintar.mp3",
+   "t": 44.403,
+   "volume": 0.24
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 44.653,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_acerto.mp3",
+   "t": 46.705,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 48.022,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 51.124,
+   "volume": 0.32
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 52.148,
+   "volume": 0.26
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 55.589,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_notificacao.mp3",
+   "t": 56.537,
+   "volume": 0.3
+  }
+ ]
+}

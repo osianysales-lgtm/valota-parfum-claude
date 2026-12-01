@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MV;src:url(fontes/Montserrat-VariableFont_wght.ttf);font-weight:100 900}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--luz:#1A4A52;--amb:#D49A4E;--cre:#F2E8D8;--ama:#FFC93C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#061416}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 760px 980px at 50% 44%,#163E45 0%,#0F2E33 38%,#0A1F23 70%,#051214 100%)}
+.fu{position:absolute;background-size:cover;background-position:center;mix-blend-mode:screen;will-change:transform,opacity;pointer-events:none}
+#luz{position:absolute;left:50%;top:820px;width:980px;height:1100px;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(212,154,78,.34),rgba(212,154,78,.10) 55%,rgba(212,154,78,0));mix-blend-mode:screen}
+#feixe{position:absolute;left:50%;top:0;width:900px;height:1250px;transform:translateX(-50%);mix-blend-mode:screen;
+  background:linear-gradient(180deg,rgba(242,232,216,.16),rgba(242,232,216,0) 85%);clip-path:polygon(40% 0,60% 0,92% 100%,8% 100%);filter:blur(28px)}
+#chao{position:absolute;left:0;right:0;top:1160px;height:1px;background:linear-gradient(90deg,rgba(212,154,78,0),rgba(212,154,78,.6) 30%,rgba(242,232,216,.85) 50%,rgba(212,154,78,.6) 70%,rgba(212,154,78,0))}
+.cena{position:absolute;inset:0;display:none}
+.c{position:absolute;left:0;right:0;text-align:center}
+.fr{position:absolute;display:flex;align-items:flex-end;justify-content:center}
+.fr img{max-width:100%;max-height:100%;object-fit:contain}
+.ref{position:absolute;display:flex;align-items:flex-start;justify-content:center;opacity:.2;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,0) 18%);mask-image:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,0) 18%)}
+.ref img{max-width:100%;max-height:100%;object-fit:contain;transform:scaleY(-1)}
+.brilho{position:absolute;pointer-events:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:center bottom;mask-position:center bottom;mix-blend-mode:screen}
+/* chamada igual à ref: bloco grosso branco + itálico manuscrito amarelo + 😈 */
+.t1{font-family:MV;font-weight:900;color:#fff;font-size:150px;letter-spacing:2px;line-height:1;white-space:nowrap;display:inline-block;
+  text-shadow:0 6px 0 rgba(0,0,0,.35),0 10px 40px rgba(0,0,0,.6)}
+.t2{font-family:'Bodoni 72','Didot',serif;font-style:italic;font-weight:700;color:var(--ama);font-size:150px;line-height:1;white-space:nowrap;display:inline-block;
+  text-shadow:0 4px 0 rgba(0,0,0,.35),0 0 40px rgba(255,201,60,.35)}
+.emo{font-family:'Apple Color Emoji';font-style:normal;font-size:.8em;vertical-align:.08em;margin-left:14px;display:inline-block}
+.nome{position:absolute;left:0;width:1080px;top:1188px;text-align:center}
+.nome b{display:inline-block;font-family:GB;color:var(--cre);font-size:78px;letter-spacing:3px;line-height:1;white-space:nowrap;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.nome i{display:block;font-style:normal;font-family:MV;font-weight:600;color:var(--amb);letter-spacing:9px;font-size:30px;margin-top:16px;white-space:nowrap}
+.selo{position:absolute;font-family:MV;font-weight:900;white-space:nowrap;letter-spacing:3px;border-radius:6px}
+#leg{position:absolute;left:110px;right:150px;top:1380px;height:140px;display:flex;align-items:center;justify-content:center;text-align:center}
+#leg .cx{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:12px 22px;border-radius:10px;border-left:4px solid rgba(212,154,78,0)}
+#leg span{font-family:MV;font-weight:800;font-size:56px;color:#fff;margin:0 9px;display:inline-block;text-transform:uppercase;letter-spacing:1px;
+  text-shadow:0 0 3px #000,0 3px 0 rgba(0,0,0,.55),0 2px 18px rgba(0,0,0,.75)}
+#leg span.h{color:var(--ama)}
+/* meme */
+#sirene{position:absolute;inset:-400px;mix-blend-mode:screen;opacity:0}
+#escurece{position:absolute;inset:0;background:#030b0c;opacity:0}
+#card{position:absolute;left:62px;top:470px;width:956px;height:538px;border:8px solid var(--cre);box-shadow:0 30px 80px rgba(0,0,0,.7);overflow:hidden;background:#000}
+#card .in{position:absolute;inset:0;transform-origin:52% 45%}
+#card img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.55) contrast(1.08) saturate(.9)}
+#tarja{position:absolute;left:330px;top:196px;width:300px;height:70px;background:#000;transform:rotate(-2deg);box-shadow:0 0 0 2px rgba(255,255,255,.08)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#vin{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 720px 1100px at 50% 46%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#ass{position:absolute;left:0;right:0;top:1430px;text-align:center;opacity:0}
+#ass b{display:block;font-family:GB;font-size:52px;color:var(--cre);letter-spacing:8px}
+#ass i{display:block;font-style:normal;font-family:MV;font-weight:500;font-size:30px;color:var(--amb);margin-top:12px;letter-spacing:6px}
+</style></head><body>
+<div id="bg"></div>
+<div id="fumaca">
+ <video id="vNeb" class="fu" src="fumaca/neblina.mp4" muted playsinline preload="auto" style="inset:0;width:1080px;height:1920px;opacity:.32"></video>
+ <video id="vSw" class="fu" src="fumaca/swirl_amb.mp4" muted playsinline preload="auto" style="left:-60px;top:-60px;width:1200px;height:2133px;opacity:.75;
+   -webkit-mask-image:radial-gradient(ellipse 620px 900px at 50% 58%,#000 30%,rgba(0,0,0,.35) 70%,rgba(0,0,0,.12) 100%);mask-image:radial-gradient(ellipse 620px 900px at 50% 58%,#000 30%,rgba(0,0,0,.35) 70%,rgba(0,0,0,.12) 100%)"></video>
+</div>
+<div id="feixe"></div><div id="luz"></div><div id="chao"></div>
+<div id="stage"></div>
+<video id="vFio" class="fu" src="fumaca/fio.mp4" muted playsinline preload="auto" style="inset:0;width:1080px;height:1920px;opacity:.5;
+   -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 30%,#000 55%,#000 64%,rgba(0,0,0,0) 72%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 30%,#000 55%,#000 64%,rgba(0,0,0,0) 72%)"></video>
+<video id="puff" class="fu" src="fumaca/nuvem.mp4" muted playsinline preload="auto" style="left:-90px;top:0;width:1260px;height:2240px;opacity:0;
+   -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 22%,#000 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 22%,#000 100%)"></video>
+<div id="vin"></div>
+<div id="leg"><div class="cx"></div></div>
+<div id="ass"><b>VALOTA PARFUM</b><i>@valotaparfum</i></div>
+<div id="flash"></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s),stage=$('#stage');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const CHAO=1160;
+function cena(id){const d=document.createElement('div');d.className='cena';d.id=id;stage.appendChild(d);return d}
+function add(par,html){const w=document.createElement('div');w.innerHTML=html.trim();const e=w.firstChild;par.appendChild(e);return e}
+function frasco(par,img,x,w,h){
+  const r=add(par,`<div class="ref" style="left:${x}px;top:${CHAO+2}px;width:${w}px;height:${h}px"><img src="${img}"></div>`);
+  const f=add(par,`<div class="fr" style="left:${x}px;top:${CHAO-h}px;width:${w}px;height:${h}px"><img src="${img}"></div>`);
+  const b=add(par,`<div class="brilho" style="left:${x}px;top:${CHAO-h}px;width:${w}px;height:${h}px;-webkit-mask-image:url(${img});mask-image:url(${img})"></div>`);
+  return {f,r,b,im:f.querySelector('img'),ri:r.querySelector('img')}}
+function brilho(o,t0,t){const p=cl((t-t0)/1.0);const x=-40+180*eio(p);
+  o.b.style.background=`linear-gradient(105deg,rgba(255,255,255,0) ${x-20}%,rgba(255,240,215,.6) ${x}%,rgba(255,255,255,0) ${x+20}%)`;o.b.style.opacity=p>0&&p<1?1:0}
+function fade(e,t0,t,{d=0.5,y=22,blur=10}={}){const g=eo(cl((t-t0)/d));
+  e.style.opacity=g.toFixed(3);e.style.transform=`translateY(${(y*(1-g)).toFixed(1)}px)`;e.style.filter=g<1?`blur(${(blur*(1-g)).toFixed(1)}px)`:'';return g}
+function show(el,on){el.style.display=on?'block':'none';return on}
+
+
+// ── CAPA (quadro 0 completo: é o quadro do feed)
+const capa=cena('capa');
+const k1=add(capa,`<div class="c" style="top:250px"><span class="t1" data-fit="880">3 PERFUMES</span></div>`);
+const k2=add(capa,`<div class="c" style="top:415px"><span class="t2">de infiéis<span class="emo">😈</span></span></div>`);
+const cw=300,cg=-10,cx0=(1080-(3*cw+2*cg))/2;
+const cFr=D.CAPA.frascos.map((img,i)=>frasco(capa,img,cx0+i*(cw+cg),cw,i===1?420:440));
+
+// ── MEME: "não me queima, por favor"
+const M=D.MEME,meme=cena('meme');
+const sirene=add(meme,`<div id="sirene"></div>`);
+const card=add(meme,`<div id="card"><div class="in"><img src="fotos/flagra.jpg"><div id="tarja"></div></div></div>`);
+const cin=card.querySelector('.in'),tarja=card.querySelector('#tarja');
+const selo=add(meme,`<div class="selo" style="left:250px;top:925px;font-size:40px;padding:14px 24px;color:var(--noite);background:var(--ama);transform:rotate(-8deg);box-shadow:0 10px 30px rgba(0,0,0,.5)">IDENTIDADE PRESERVADA</div>`);
+
+// ── FRASCOS
+const IT=D.ITENS.map((s,k)=>{const e=cena('i'+k);const o={s,e};
+ o.fr=frasco(e,s.img,250,580,770);
+ o.nm=add(e,`<div class="nome"><b data-fit="860">${s.nome}</b><i>${s.marca}</i></div>`);
+ if(s.t_ltd){o.ltd=add(e,`<div class="selo" style="left:600px;top:560px;font-size:34px;padding:12px 22px;color:var(--noite);background:var(--ama);transform:rotate(-7deg);box-shadow:0 10px 30px rgba(0,0,0,.5)">LIMITED EDITION</div>`);
+   o.rei=add(e,`<div class="c" style="top:215px"><span class="t2" style="font-size:108px">o rei dos infiéis<span class="emo">👑</span></span></div>`)}
+ return o});
+
+function ajustar(){if(!document.fonts||document.fonts.status!=='loaded')return;
+ document.querySelectorAll('[data-fit]:not([data-ok])').forEach(e=>{if(!e.offsetWidth)return;const max=+e.dataset.fit;let fs=parseFloat(getComputedStyle(e).fontSize);
+  while(e.scrollWidth>max&&fs>14){fs-=2;e.style.fontSize=fs+'px'}e.dataset.ok=1})}
+
+const leg=$('#leg'),lcx=leg.querySelector('.cx');let legAtual=-1;
+const ruido=t=>Math.sin(t*91.7)*Math.cos(t*57.3);
+window.render=function(t){
+ const noMeme=t>=M.t0&&t<M.t1;
+
+ // fumaça (vídeo real): no meme fica mais apagada; o âmbar respira com a luz
+ $('#vSw').style.opacity=(noMeme?0.25:0.72+0.1*Math.sin(t*1.1)).toFixed(3);
+ $('#vNeb').style.opacity=(noMeme?0.18:0.32).toFixed(3);
+ $('#vFio').style.opacity=(noMeme||t<M.t1?0:0.45).toFixed(3);
+ $('#luz').style.opacity=noMeme?0:(0.82+0.18*Math.sin(t*1.6)).toFixed(3);
+ $('#feixe').style.opacity=noMeme?0:1;$('#chao').style.opacity=noMeme?0:1;
+
+ // capa
+ if(show(capa,t<M.t0)){cFr.forEach((o,i)=>{const b=(Math.sin(t*1.3+i*1.2)*4).toFixed(1);o.f.style.transform=`translateY(${-b}px)`;o.r.style.transform=`translateY(${b}px)`;
+     o.im.style.filter='drop-shadow(0 0 22px rgba(212,154,78,.35)) drop-shadow(0 26px 30px rgba(0,0,0,.6))';brilho(o,0.25+i*0.22,t)});
+   const z=1+0.03*cl(t/1.5);k1.style.transform=`scale(${z})`;k2.style.transform=`scale(${z})`}
+
+ // meme
+ if(show(meme,noMeme)){const tm=t-M.t0;
+   sirene.style.opacity=1;
+   const a=tm*540;sirene.style.background=`conic-gradient(from ${a}deg at 50% 50%,rgba(212,154,78,.0) 0deg,rgba(212,154,78,.95) 18deg,rgba(212,154,78,0) 48deg,rgba(0,0,0,0) 180deg,rgba(26,74,82,.0) 180deg,rgba(90,170,180,.8) 198deg,rgba(26,74,82,0) 228deg)`;
+   const g=eo(cl(tm/0.18));let sh=0;for(const f of M.flashes){const d=t-f;if(d>=0&&d<0.14)sh=Math.max(sh,1-d/0.14)}
+   card.style.transform=`translate(${(ruido(t)*14*sh).toFixed(1)}px,${(ruido(t+3)*12*sh+60*(1-g)).toFixed(1)}px) rotate(${(-2.5+ruido(t+7)*1.5*sh).toFixed(2)}deg) scale(${(0.92+0.08*g).toFixed(3)})`;
+   card.style.opacity=g.toFixed(3);
+   cin.style.transform=`scale(${(1.02+0.10*cl(tm/1.6)).toFixed(4)})`;
+   const tj=cl((t-M.t_tarja)/0.08);tarja.style.opacity=tj;tarja.style.transform=`rotate(-2deg) scaleX(${tj.toFixed(3)})`;
+   const sp=cl((t-M.t_selo-0.1)/0.16);selo.style.opacity=sp>0?1:0;selo.style.transform=`rotate(-8deg) scale(${(1.8-0.8*eo(sp)).toFixed(3)})`}
+
+ // frascos
+ IT.forEach(o=>{const s=o.s;if(!show(o.e,t>=s.t0&&t<s.t1))return;
+   const g=eo(cl((t-s.t0-0.05)/0.7));
+   const z=1+0.035*cl((t-s.t0)/3);
+   o.fr.f.style.opacity=g;o.fr.r.style.opacity=g;
+   o.fr.f.style.transform=`translateY(${(50*(1-g)).toFixed(1)}px) scale(${z.toFixed(4)})`;o.fr.f.style.transformOrigin='50% 100%';
+   o.fr.im.style.filter=`blur(${(16*(1-g)).toFixed(1)}px) brightness(${(0.25+0.75*g).toFixed(3)}) drop-shadow(0 0 30px rgba(212,154,78,${(0.4*g).toFixed(2)})) drop-shadow(0 30px 40px rgba(0,0,0,.6))`;
+   brilho(o.fr,s.t_nome+0.1,t);
+   fade(o.nm,s.t_nome-0.08,t,{y:18});
+   if(o.ltd){const p=cl((t-s.t_ltd)/0.16);o.ltd.style.opacity=p>0?1:0;o.ltd.style.transform=`rotate(-7deg) scale(${(1.7-0.7*eo(p)).toFixed(3)})`;
+     const r=eo(cl((t-s.t_rei+0.05)/0.35));o.rei.style.opacity=r;o.rei.style.transform=`scale(${(1.25-0.25*r).toFixed(3)})`;o.rei.style.filter=r<1?`blur(${(8*(1-r)).toFixed(1)}px)`:'';
+     if(t>s.t_rei)brilho(o.fr,s.t_rei+0.05,t)}});
+
+ // lufada de fumaça que cobre cada troca de frasco
+ let pf=0,py=1900;for(const s of D.ITENS){const p=(t-(s.t0-0.45))/1.15;if(p>0&&p<1){const a=p<.4?eo(p/.4):1-eio((p-.4)/.6);if(a>pf){pf=a;py=1500*(1-eo(Math.min(1,p/.45)))-260*p}}}
+ const pu=$('#puff');pu.style.opacity=(pf*0.97).toFixed(3);pu.style.transform=`translateY(${py.toFixed(1)}px)`;
+
+ // flashes de paparazzi
+ let fl=0;for(const f of M.flashes){const d=t-f;if(d>=0&&d<0.25)fl=Math.max(fl,Math.exp(-d/0.05))}
+ $('#flash').style.opacity=(fl*0.85).toFixed(3);
+
+ $('#ass').style.opacity=cl((t-D.FALA_FIM-0.35)/0.5).toFixed(3);
+ let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+ if(gi!==legAtual){legAtual=gi;lcx.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+ leg.style.opacity=gi>=0&&t<D.FALA_FIM+0.15?1:0;
+ const cx=cl((pf-0.12)/0.25);lcx.style.background=`rgba(4,12,14,${(0.92*cx).toFixed(3)})`;lcx.style.borderLeftColor=`rgba(212,154,78,${cx.toFixed(3)})`;
+ ajustar();
+};
+</script></body></html>

@@ -1,0 +1,187 @@
+{
+  "tipo": "motion",
+  "titulo": "v112 Torneio dos 16 masculinos",
+  "referencia": "reel @AZIZ DdJ_cAJBGs6 (mata-mata de perfumes), versão Valota Parfum com escolhas dela",
+  "cenas": [
+    {
+      "id": "abertura",
+      "inicio": 0,
+      "fim": 4.931,
+      "fala": "Eu tô com dezesseis perfumes masculinos aqui na mesa…",
+      "visual": "gancho 16 PERFUMES MASCULINOS. ESCOLHI SÓ UM. + chaveamento acendendo + mesa no foco",
+      "quadro": {
+        "html": "quadros/quadro.html",
+        "t": 0
+      }
+    },
+    {
+      "id": "vinheta-oitavas",
+      "inicio": 4.931,
+      "fim": 7.426,
+      "fala": "",
+      "visual": "vinheta de fase oitavas (holofote + título dourado)"
+    },
+    {
+      "id": "r16-0",
+      "inicio": 7.376,
+      "fim": 12.36,
+      "fala": "bleu-de-chanel x sauvage",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-1",
+      "inicio": 12.393,
+      "fim": 18.367,
+      "fala": "dylan-blue x nishane-hacivat",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-2",
+      "inicio": 18.403,
+      "fim": 23.719,
+      "fala": "absolu-aventus x silver-mountain-water",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-3",
+      "inicio": 23.752,
+      "fim": 30.08,
+      "fala": "y-edp x myslf",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-4",
+      "inicio": 30.112,
+      "fim": 37.965,
+      "fala": "ultra-male x le-beau-le-parfum",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-5",
+      "inicio": 38.001,
+      "fim": 44.201,
+      "fala": "le-male-elixir x stronger-with-you-intensely",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-6",
+      "inicio": 44.19,
+      "fim": 49.775,
+      "fala": "bentley-intense x bentley-azure",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "r16-7",
+      "inicio": 49.823,
+      "fim": 56.99,
+      "fala": "versace-pour-homme x the-one-edp",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "vinheta-quartas",
+      "inicio": 56.825,
+      "fim": 58.642,
+      "fala": "",
+      "visual": "vinheta de fase quartas (holofote + título dourado)"
+    },
+    {
+      "id": "qf-0",
+      "inicio": 58.542,
+      "fim": 66.799,
+      "fala": "bleu-de-chanel x nishane-hacivat",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "qf-1",
+      "inicio": 66.839,
+      "fim": 71.037,
+      "fala": "absolu-aventus x myslf",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "qf-2",
+      "inicio": 71.104,
+      "fim": 76.887,
+      "fala": "stronger-with-you-intensely x ultra-male",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "qf-3",
+      "inicio": 76.928,
+      "fim": 83.529,
+      "fala": "bentley-intense x versace-pour-homme",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "vinheta-semi",
+      "inicio": 83.409,
+      "fim": 84.916,
+      "fala": "",
+      "visual": "vinheta de fase semi (holofote + título dourado)"
+    },
+    {
+      "id": "sf-1",
+      "inicio": 84.816,
+      "fim": 91.911,
+      "fala": "versace-pour-homme x stronger-with-you-intensely",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "sf-0",
+      "inicio": 91.985,
+      "fim": 98.307,
+      "fala": "nishane-hacivat x absolu-aventus",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (R); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "vinheta-final",
+      "inicio": 98.182,
+      "fim": 99.627,
+      "fala": "",
+      "visual": "vinheta de fase final (holofote + título dourado)"
+    },
+    {
+      "id": "f-0",
+      "inicio": 99.527,
+      "fim": 108.369,
+      "fala": "absolu-aventus x versace-pour-homme",
+      "visual": "placar + 2 frascos na mesa; mão real tira o vencedor (L); CLASSIFICADO/ELIMINADO; chaveamento acende"
+    },
+    {
+      "id": "campeao",
+      "inicio": 106.813,
+      "fim": 108.415,
+      "fala": "o campeão é o Creed",
+      "visual": "CAMPEÃO + taça acesa + fumaça real + confete"
+    },
+    {
+      "id": "var",
+      "inicio": 108.415,
+      "fim": 111.067,
+      "fala": "pode chamar o VAR",
+      "visual": "tela VAR → RESULTADO CONFIRMADO"
+    },
+    {
+      "id": "cta",
+      "inicio": 111.067,
+      "fim": 114.897,
+      "fala": "Me segue para mais dicas e achados de perfumaria",
+      "visual": "card do perfil Seguir → Seguindo"
+    }
+  ],
+  "encerramento": "card do perfil @valotaparfum Seguir → Seguindo",
+  "audio": {
+    "narracao": "narracao_final.wav",
+    "efeitos": "impacto + carimbo em cada vencedor, whoosh nas vinhetas, riser antes da final, brilho no campeão, glitch/ding no VAR, click no Seguir"
+  },
+  "legenda": {
+    "usar": true,
+    "destaque": "chave"
+  },
+  "aprovacao": {
+    "aprovado": true,
+    "em": "2026-12-01T04:06:11.471Z",
+    "nota": "Osiany aprovou os 5 quadros do visual (abertura, oitavas, vinheta quartas, semifinal, final) em 01/12/2026: 'ok pode fazer'. Voz aprovada antes: 'show agora sim aprovado'.",
+    "impressao": "f651b07afdae9601"
+  }
+}

@@ -1,0 +1,313 @@
+{
+ "narracao": {
+  "file": "narracao_final.wav",
+  "volume": 1
+ },
+ "sfx": [
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 7.376,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 10.989,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 11.029,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 12.393,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 17.189,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 17.229,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 18.403,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 22.532,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 22.572,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 23.752,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 28.365,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 28.405,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 30.112,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 36.603,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 36.643,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 38.001,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 42.97,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 43.01,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 44.19,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 48.616,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 48.656,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 49.823,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 55.621,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 55.661,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 58.542,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 65.623,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 65.663,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 66.839,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 69.701,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 69.741,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 71.104,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 74.303,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 74.343,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 76.928,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 82.391,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 82.431,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 84.816,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 90.587,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 90.627,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 91.985,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 97.272,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 97.312,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_rapido.mp3",
+   "t": 99.527,
+   "volume": 0.22
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 105.963,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/carimbo.mp3",
+   "t": 106.003,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 4.931,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 56.825,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 83.409,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/whoosh_suave.mp3",
+   "t": 98.182,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/riser_curto.mp3",
+   "t": 96.582,
+   "volume": 0.35
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/shine_brilho.mp3",
+   "t": 106.813,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/impact_grave.mp3",
+   "t": 106.863,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/glitch_digital.mp3",
+   "t": 108.465,
+   "volume": 0.3
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/ding_acerto.mp3",
+   "t": 109.665,
+   "volume": 0.45
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/click_ui.mp3",
+   "t": 111.399,
+   "volume": 0.55
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 0.25,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 0.61,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 0.97,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 1.33,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 1.69,
+   "volume": 0.1
+  },
+  {
+   "file": "../../biblioteca_audio/efeitos/pop_leve.mp3",
+   "t": 2.05,
+   "volume": 0.1
+  }
+ ]
+}

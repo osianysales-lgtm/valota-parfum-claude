@@ -1,0 +1,123 @@
+[
+ {
+  "arquivo": "output/frascos-torneio/orig/absolu-aventus-2023.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/absolu-aventus-2025.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/bentley-azure.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/bentley-intense.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 4,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/bleu-de-chanel.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/dylan-blue.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/le-beau-le-parfum.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/le-male-elixir.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/myslf.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/nishane-hacivat.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/sauvage.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/silver-mountain-water.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 1,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/stronger-with-you-intensely.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": [
+   "1 pedacinho(s) solto(s) fora do frasco (resto de fundo/caixa?)"
+  ]
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/the-one-edp.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/ultra-male.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/versace-pour-homme.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 2,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/frascos-torneio/orig/y-edp.png",
+  "largura": 750,
+  "altura": 1000,
+  "halo_pct": 8,
+  "problemas": []
+ }
+]

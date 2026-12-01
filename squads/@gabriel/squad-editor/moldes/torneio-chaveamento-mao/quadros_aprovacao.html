@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url("file:///Users/osianysales/Downloads/ClaudCode/squads/@valotaparfum/carrossel-tweet/fonts/Montserrat-VariableFont_wght.ttf");font-weight:100 900}
+@font-face{font-family:G;src:url("file:///Users/osianysales/Library/Fonts/Gotham%20Black.otf")}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#050D0F;font-family:M;color:#F2E8D8;position:relative}
+.abs{position:absolute}
+#bg{inset:0;background:
+  radial-gradient(ellipse 620px 900px at 640px 1080px, rgba(212,154,78,.20), transparent 70%),
+  radial-gradient(ellipse 900px 700px at 540px 300px, rgba(26,74,82,.55), transparent 75%),
+  linear-gradient(#071518,#040A0B)}
+#cone{left:0;top:620px;width:1080px;height:900px;background:conic-gradient(from 180deg at 640px 0px, transparent 0deg, rgba(255,225,170,.10) 160deg, rgba(255,225,170,.16) 180deg, rgba(255,225,170,.10) 200deg, transparent 360deg);filter:blur(18px);mix-blend-mode:screen}
+#scene{left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#scene img{position:absolute}
+.fr{-webkit-box-reflect:below -2px linear-gradient(transparent 78%, rgba(255,255,255,.22))}
+.sombra{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),transparent);}
+.perde{filter:grayscale(1) brightness(.42)}
+#mao{filter:sepia(.18) saturate(1.05) brightness(.92) hue-rotate(-6deg)}
+/* placar */
+#placar{left:90px;top:205px;width:900px;height:96px;border-radius:22px;background:rgba(15,46,51,.55);backdrop-filter:blur(22px) saturate(1.3);border:1.5px solid rgba(242,232,216,.22);box-shadow:0 10px 40px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;gap:22px}
+#placar .fase{position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,#D49A4E,#FFC93C);color:#0A1F23;font:800 21px M;letter-spacing:3px;padding:6px 18px;border-radius:30px;white-space:nowrap}
+#placar .n{font:800 31px M;letter-spacing:.5px;width:360px;line-height:1.05}
+#placar .n.e{text-align:right}#placar .n.d{text-align:left}
+#placar .vs{width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE08A,#D49A4E 70%);color:#0A1F23;font:900 28px G;display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(255,201,60,.45);flex:none}
+/* chaveamento */
+#chave{left:90px;top:318px;width:900px;height:372px;border-radius:24px;background:rgba(10,31,35,.45);backdrop-filter:blur(18px);border:1.5px solid rgba(242,232,216,.14);overflow:visible}
+#chave svg{position:absolute;left:0;top:0}
+.sl{position:absolute;width:50px;height:68px;display:flex;align-items:flex-end;justify-content:center}
+.sl img{max-width:50px;max-height:68px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}
+.sl.cai img{filter:grayscale(1) brightness(.35)}
+.sl.cai::after{content:"";position:absolute;inset:6px 2px;background:linear-gradient(45deg,transparent 46%,rgba(242,232,216,.45) 48%,rgba(242,232,216,.45) 52%,transparent 54%),linear-gradient(-45deg,transparent 46%,rgba(242,232,216,.45) 48%,rgba(242,232,216,.45) 52%,transparent 54%)}
+.sl.vez::before{content:"";position:absolute;left:-6px;right:-6px;top:-6px;bottom:-6px;border-radius:12px;border:3px solid #FFC93C;box-shadow:0 0 22px rgba(255,201,60,.7)}
+.sl.vazio{border:1.5px dashed rgba(242,232,216,.25);border-radius:10px}
+/* carimbos */
+.carimbo{position:absolute;font:900 44px G;letter-spacing:2px;padding:10px 22px 8px;border-radius:12px;white-space:nowrap}
+.cl{color:#FFC93C;border:5px solid #FFC93C;background:rgba(10,31,35,.55);box-shadow:0 0 34px rgba(255,201,60,.55), inset 0 0 18px rgba(255,201,60,.25);transform:rotate(-9deg)}
+.el{color:#F2E8D8;border:5px solid rgba(242,232,216,.85);background:rgba(5,13,15,.55);transform:rotate(8deg);opacity:.92}
+/* legenda */
+#leg{left:110px;width:860px;top:1440px;text-align:center;font:700 44px M;line-height:1.22;text-shadow:0 3px 14px rgba(0,0,0,.95),0 0 3px #000}
+#leg b{color:#FFC93C;font-weight:800}
+.titulo{position:absolute;left:0;width:1080px;text-align:center}
+</style></head><body>
+<div id="bg" class="abs"></div><div id="cone" class="abs"></div>
+<div id="mesa" class="abs" style="inset:0"></div>
+<div id="scene" class="abs"></div>
+<div id="extra"></div>
+<div id="chave" class="abs"></div>
+<div id="placar" class="abs"></div>
+<div id="leg" class="abs"></div>
+<script>
+const FR='../../frascos-torneio/final/';
+const BB={"absolu-aventus":[112,32,636,967],"bentley-azure":[103,33,645,968],"bentley-intense":[103,30,644,969],"bleu-de-chanel":[35,32,714,967],"dylan-blue":[125,33,623,967],"le-beau-le-parfum":[156,31,593,967],"le-male-elixir":[169,33,581,967],"myslf":[241,32,507,967],"nishane-hacivat":[81,32,667,967],"sauvage":[176,34,574,960],"silver-mountain-water":[120,32,630,967],"stronger-with-you-intensely":[79,30,670,969],"the-one-edp":[84,30,663,967],"ultra-male":[168,32,580,968],"versace-pour-homme":[123,32,626,967],"y-edp":[173,30,572,967]};
+const R16=["bleu-de-chanel","sauvage","dylan-blue","nishane-hacivat","absolu-aventus","silver-mountain-water","y-edp","myslf","ultra-male","le-beau-le-parfum","le-male-elixir","stronger-with-you-intensely","bentley-intense","bentley-azure","versace-pour-homme","the-one-edp"];
+const WIN={r16:["bleu-de-chanel","nishane-hacivat","absolu-aventus","myslf","ultra-male","stronger-with-you-intensely","bentley-intense","versace-pour-homme"],qf:["nishane-hacivat","absolu-aventus","stronger-with-you-intensely","versace-pour-homme"],sf:["absolu-aventus","versace-pour-homme"],f:["absolu-aventus"]};
+const q=+(new URLSearchParams(location.search).get('q')||1);
+const $=id=>document.getElementById(id);
+
+// ---------- CHAVEAMENTO ----------
+// estado: quantos jogos decididos por fase {r16:n, qf:n, sf:n, f:n} + jogo da vez
+function chave(est,vez,ouro){
+ const W=900,H=372, x0=22, step=(W-2*x0)/16;
+ const Y={r16:300,qf:212,sf:136,f:64};
+ const cx=i=>x0+step*(i+.5);
+ const pos={r16:[...Array(16)].map((_,i)=>cx(i)),qf:[...Array(8)].map((_,i)=>(cx(2*i)+cx(2*i+1))/2)};
+ pos.sf=[...Array(4)].map((_,i)=>(pos.qf[2*i]+pos.qf[2*i+1])/2); pos.f=[...Array(2)].map((_,i)=>(pos.sf[2*i]+pos.sf[2*i+1])/2);
+ const camp=(pos.f[0]+pos.f[1])/2;
+ let svg=`<svg width="${W}" height="${H}">`;
+ const fases=['r16','qf','sf','f'], prox={r16:'qf',qf:'sf',sf:'f',f:'c'};
+ const lado=(f,i)=>f==='r16'?R16[i]:(f==='qf'?WIN.r16[i]:f==='sf'?WIN.qf[i]:WIN.sf[i]);
+ for(const f of fases){
+  const n=pos[f].length, yTop=Y[f]-38, yNext=f==='f'?20:Y[prox[f]]+40;
+  for(let j=0;j<n/2;j++){
+   const a=pos[f][2*j],b=pos[f][2*j+1],m=(a+b)/2, ym=(yTop+yNext)/2+4;
+   const decid=(est[f]||[]).includes(j);
+   const winI = decid? (lado(f,2*j)===WIN[f][j]?2*j:2*j+1) : -1;
+   const base='rgba(242,232,216,.28)', gold='#FFC93C';
+   svg+=`<path d="M${a} ${yTop} V${ym} H${b} V${yTop}" stroke="${base}" stroke-width="2.5" fill="none"/><path d="M${m} ${ym} V${yNext}" stroke="${decid?gold:base}" stroke-width="${decid?4:2.5}" fill="none" ${decid?'filter="url(#gl)"':''}/>`;
+   if(decid){const wx=pos[f][winI];svg+=`<path d="M${wx} ${yTop} V${ym} H${m}" stroke="${gold}" stroke-width="4" fill="none" filter="url(#gl)"/>`;}
+  }
+ }
+ svg+=`<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>`;
+ let h=svg;
+ // slots
+ for(const f of fases){
+  const n=pos[f].length;
+  for(let i=0;i<n;i++){
+   const jogo=Math.floor(i/2); const ant={qf:'r16',sf:'qf',f:'sf'}[f];
+   let nome = f==='r16' ? R16[i] : ((est[ant]||[]).includes(i) ? WIN[ant][i] : null);
+   let cls='sl';
+   if(!nome) cls+=' vazio';
+   else{
+     const dec=(est[f]||[]).includes(jogo);
+     if(dec && WIN[f][jogo]!==nome) cls+=' cai';
+     if(vez && vez[0]===f && vez[1]===jogo) cls+=' vez';
+   }
+   const sz=f==='r16'?1:1.08;
+   h+=`<div class="${cls}" style="left:${pos[f][i]-25}px;top:${Y[f]-34}px;transform:scale(${sz})">${nome?`<img src="${FR}${nome}.png">`:''}</div>`;
+  }
+ }
+ // taça no topo
+ h+=`<div style="position:absolute;left:${camp-(ouro?45:30)}px;top:${ouro?-112:-8}px;width:90px;height:100px">${taca(ouro?90:60,ouro)}</div>`;
+ if((est.f||[]).length){h+=`<div class="sl vez" style="left:${camp-25}px;top:6px;transform:scale(1.15)"><img src="${FR}${WIN.f[0]}.png"></div>`;}
+ $('chave').innerHTML=h;
+}
+function taca(w,acesa){
+ const g=acesa?'url(#tg)':'rgba(212,154,78,.55)', glow=acesa?'filter:drop-shadow(0 0 10px rgba(255,201,60,.9))':'';
+ return `<svg viewBox="0 0 100 120" width="${w}" style="${glow}"><defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#D49A4E"/><stop offset=".5" stop-color="#FFE7A3"/><stop offset="1" stop-color="#D49A4E"/></linearGradient></defs>
+ <g fill="none" stroke="${g}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M28 10 H72 V40 C72 58 62 68 50 70 C38 68 28 58 28 40 Z"/>
+ <path d="M28 18 C14 18 12 34 20 42 C24 46 29 48 31 50"/><path d="M72 18 C86 18 88 34 80 42 C76 46 71 48 69 50"/>
+ <path d="M50 70 V86"/><path d="M40 86 H60 L64 98 H36 Z"/><path d="M30 98 H70 V108 H30 Z"/>
+ <path d="M40 22 C40 40 44 52 50 58" stroke-width="2" opacity=".6"/></g></svg>`;
+}
+function placar(fase,e,d){ $('placar').innerHTML=`<div class="fase">${fase}</div><div class="n e">${e}</div><div class="vs">VS</div><div class="n d">${d}</div>`; }
+
+// ---------- CENA (mesa + frascos + mão) ----------
+// coordenadas da fonte (quadro 1080x1920 do vídeo dela) -> tela: s, tx, ty
+const S=.82, TX=200, TY=1400-.82*1110;
+function frasco(nome,cxSrc,baseSrc,hSrc,extra=''){ // em coords da fonte
+ const b=BB[nome], hImg=b[3]-b[1], k=hSrc/hImg, w=750*k, left=cxSrc-((b[0]+b[2])/2)*k, top=baseSrc-b[3]*k;
+ return `<div class="sombra" style="left:${cxSrc-(b[2]-b[0])*k*.62}px;top:${baseSrc-14}px;width:${(b[2]-b[0])*k*1.24}px;height:40px"></div><img class="fr ${extra}" src="${FR}${nome}.png" style="left:${left}px;top:${top}px;width:${w}px">`;
+}
+function cena(html,s=S,tx=TX,ty=TY){ $('scene').style.transform=`translate(${tx}px,${ty}px) scale(${s})`; $('scene').innerHTML=html;
+ $('mesa').innerHTML=`<img src="base/mesa.png" style="position:absolute;left:-243px;top:${1392-1109*.82}px;width:1566px;height:1574px"><div style="position:absolute;inset:0;background:radial-gradient(ellipse 560px 300px at 600px 1470px,transparent 0%,rgba(4,10,11,.35) 55%,rgba(4,10,11,.92) 100%),linear-gradient(transparent 1600px,rgba(4,10,11,.75) 1880px)"></div>`; }
+
+// ---------- QUADROS ----------
+if(q===1){ // ABERTURA
+ chave({},null,false);
+ $('placar').style.display='none';
+ cena('');
+ $('extra').innerHTML=`<div class="titulo" style="top:715px;font:900 104px G;line-height:.98;letter-spacing:1px;color:#F2E8D8;text-shadow:0 6px 30px rgba(0,0,0,.8)">16 PERFUMES<br>MASCULINOS.</div>
+ <div class="titulo" style="top:938px"><span style="display:inline-block;font:900 92px G;color:#0A1F23;background:linear-gradient(90deg,#D49A4E,#FFC93C,#D49A4E);padding:14px 34px 6px;border-radius:16px;box-shadow:0 0 50px rgba(255,201,60,.45)">ESCOLHI SÓ UM.</span></div>
+ <div class="titulo" style="top:1094px;font:600 30px M;letter-spacing:8px;color:#D49A4E">CAMPEONATO · ELIMINATÓRIA</div>`;
+ $('chave').style.top='250px';
+ $('leg').innerHTML='Eu tô com dezesseis perfumes masculinos aqui na mesa,';
+}
+if(q===2){ // OITAVAS JOGO 5
+ chave({r16:[0,1,2,3]},['r16',4],false);
+ placar('OITAVAS DE FINAL · JOGO 5/8','ULTRA MALE','LE BEAU LE PARFUM');
+ cena(frasco('le-beau-le-parfum',190,1135,560,'perde')+frasco('ultra-male',522,1112,606)+`<img id="mao" src="base/mao4.png" style="left:0;top:0;width:1080px">`);
+ $('extra').innerHTML=`<div class="carimbo cl" style="left:560px;top:1060px">CLASSIFICADO</div><div class="carimbo el" style="left:90px;top:1150px">ELIMINADO</div>`;
+ $('leg').innerHTML='mas quem segue no campeonato é o <b>Ultra Male</b>.';
+}
+if(q===3){ // VINHETA QUARTAS
+ chave({r16:[0,1,2,3,4,5,6,7]},null,false);
+ $('placar').style.display='none';
+ cena('');
+ $('chave').style.transform='scale(1.12)';$('chave').style.top='420px';
+ $('cone').style.display='none';
+ $('extra').innerHTML=`
+ <div class="abs" style="left:-200px;top:820px;width:1480px;height:520px;background:linear-gradient(100deg,transparent 20%,rgba(255,225,170,.10) 45%,rgba(255,225,170,.18) 50%,rgba(255,225,170,.10) 55%,transparent 80%);filter:blur(6px);transform:rotate(-14deg)"></div>
+ <div class="titulo" style="top:905px;font:600 30px M;letter-spacing:10px;color:#D49A4E">8 CLASSIFICADOS · 4 JOGOS</div>
+ <div class="titulo" style="top:950px;font:900 132px G;line-height:.95;background:linear-gradient(180deg,#FFF1C4,#FFC93C 55%,#D49A4E);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 8px 30px rgba(0,0,0,.7))">QUARTAS<br>DE FINAL</div>
+ <div class="abs" style="left:240px;top:1230px;width:600px;height:3px;background:linear-gradient(90deg,transparent,#FFC93C,transparent)"></div>`;
+ $('leg').innerHTML='Agora começam as <b>quartas de final</b>,';
+}
+if(q===4){ // SEMIFINAL JOGO 2
+ chave({r16:[0,1,2,3,4,5,6,7],qf:[0,1,2,3],sf:[1]},['sf',0],false);
+ placar('SEMIFINAL · JOGO 2/2','ABSOLU AVENTUS','NISHANE HACIVAT');
+ cena(frasco('nishane-hacivat',300,1135,520)+frasco('absolu-aventus',640,1135,600));
+ $('leg').innerHTML='fica de frente com o próprio <b>Aventus</b>,';
+}
+if(q===5){ // FINAL CAMPEÃO
+ chave({r16:[0,1,2,3,4,5,6,7],qf:[0,1,2,3],sf:[0,1],f:[0]},null,true); $('chave').style.top='330px';
+ $('placar').style.display='none';
+ cena(frasco('absolu-aventus',415,1135,560));
+ $('extra').innerHTML=`<div class="titulo" style="top:712px;font:600 30px M;letter-spacing:12px;color:#D49A4E">GRANDE FINAL</div>
+ <div class="titulo" style="top:748px;font:900 122px G;letter-spacing:4px;background:linear-gradient(180deg,#FFF1C4,#FFC93C 55%,#D49A4E);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 30px rgba(255,201,60,.45))">CAMPEÃO</div>
+ <div class="titulo" style="top:880px;font:700 34px M;letter-spacing:4px">CREED ABSOLU AVENTUS</div>`+
+ [...Array(70)].map((_,i)=>{const x=(i*137)%1080, yy=(i*263)%900, y=yy<180? 940+yy*2.2 : (yy<620? 940+yy : 1560+(yy%200)), r=(i*47)%180, w=6+(i%4)*3, h=12+(i%3)*6, o=.35+((i*17)%60)/100; return `<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${i%3?'#FFC93C':'#D49A4E'};opacity:${o};transform:rotate(${r}deg);border-radius:2px;filter:blur(${i%5===0?2:0}px)"></div>`}).join('');
+ $('cone').style.opacity='1.6';
+ $('leg').innerHTML='porque o campeão é o <b>Creed</b>.';
+}
+</script>
+</body></html>
