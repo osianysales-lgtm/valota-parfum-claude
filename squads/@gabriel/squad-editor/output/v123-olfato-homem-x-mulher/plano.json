@@ -1,0 +1,236 @@
+{
+  "tipo": "motion",
+  "titulo": "v123 · Homem ou mulher: quem tem o nariz melhor? (narração CREME limpa, voz 1,75x)",
+  "referencia": "reel Df0fb3bJnIG (@victorhugo1988): mesma copy, falas de homem trocadas pro jeito da Osiany; layout creme limpo, um visual por cena, dados reais com fonte",
+  "legenda": {
+    "usar": true,
+    "destaque": "chave",
+    "palavras_chave": [
+      "UFRJ",
+      "50%",
+      "1,5",
+      "2019",
+      "nós",
+      "HD",
+      "premium",
+      "fábrica"
+    ]
+  },
+  "cenas": [
+    {
+      "id": "gancho",
+      "inicio": 0,
+      "fim": 6.866,
+      "fala": "Olha a polêmica: quem tem o melhor olfato, o homem ou a mulher?… não vai gostar nadinha",
+      "ideia": "gancho escrito fixo",
+      "layout": "cheia",
+      "visual": "HOMEM OU MULHER: QUEM TEM O NARIZ MELHOR? grande + bolas ELE × ELA; depois vira o título fixo do topo (2 linhas, 46 px, y 250)",
+      "movimento": "fade + escala suave",
+      "quadro": {
+        "html": "index.html",
+        "t": 3
+      }
+    },
+    {
+      "id": "ufrj",
+      "inicio": 6.866,
+      "fim": 12.789,
+      "fala": "E a resposta veio de uma pesquisa brasileira, da UFRJ… bulbo olfatório",
+      "ideia": "ufrj",
+      "layout": "cheia",
+      "visual": "UFRJ gigante + \"contou as células do centro do cheiro\"; fonte do estudo pequena",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 9.6
+      }
+    },
+    {
+      "id": "neuro",
+      "inicio": 12.789,
+      "fim": 20.13,
+      "fala": "…quase 50% mais neurônios… amigas, a gente ganha deles nisso também",
+      "ideia": "neuro",
+      "layout": "cheia",
+      "visual": "2 barras ELAS 6,9 mi × ELES 3,5 mi crescendo + \"+50% pra gente\"",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 15.5
+      }
+    },
+    {
+      "id": "fabrica",
+      "inicio": 20.13,
+      "fim": 21.757,
+      "fala": "…é de fábrica, viu?",
+      "ideia": "fabrica",
+      "layout": "cheia",
+      "visual": "pílula âmbar É DE FÁBRICA",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 20.6
+      }
+    },
+    {
+      "id": "natgeo",
+      "inicio": 21.757,
+      "fim": 28.166,
+      "fala": "…National Geographic… um milhão e meio de respostas",
+      "ideia": "natgeo",
+      "layout": "cheia",
+      "visual": "contador 0 → 1,5 MILHÃO de respostas; fonte 1986",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 26
+      }
+    },
+    {
+      "id": "nos",
+      "inicio": 28.166,
+      "fim": 30.969,
+      "fala": "E adivinha quem mais acertou os cheiros? Nós, as mulheres, claro.",
+      "ideia": "nos",
+      "layout": "cheia",
+      "visual": "QUEM MAIS ACERTOU? → pílula NÓS",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 30.4
+      }
+    },
+    {
+      "id": "rev",
+      "inicio": 30.969,
+      "fim": 40.762,
+      "fala": "Já em 2019, uma revisão… a gente ganha em tudo…",
+      "ideia": "rev",
+      "layout": "cheia",
+      "visual": "2019 + 3 checks entrando um por vez; fonte 2019",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 39.8
+      }
+    },
+    {
+      "id": "mes",
+      "inicio": 40.762,
+      "fim": 50.287,
+      "fala": "…muda ao longo do mês… ovulação… almíscar, pele limpa",
+      "ideia": "mes",
+      "layout": "cheia",
+      "visual": "gráfico do mês desenhando, pico OVULAÇÃO, \"mais sensível ao almíscar\"",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 48.5
+      }
+    },
+    {
+      "id": "hd",
+      "inicio": 50.287,
+      "fim": 56.059,
+      "fala": "Então, amiga, se o perfume do boy parece forte demais… modo HD",
+      "ideia": "hd",
+      "layout": "cheia",
+      "visual": "\"O PERFUME DO BOY TÁ FORTE DEMAIS?\" → selo HD (frase-chave sem efeito sonoro)",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 55.8
+      }
+    },
+    {
+      "id": "chat",
+      "inicio": 56.059,
+      "fim": 59.477,
+      "fala": "…\"tá sentindo esse cheiro?\" e ele responde \"que cheiro?\"",
+      "ideia": "chat",
+      "layout": "cheia",
+      "visual": "2 balões de conversa: VOCÊ (âmbar) / ELE (petróleo)",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 59.3
+      }
+    },
+    {
+      "id": "equip",
+      "inicio": 59.477,
+      "fim": 66.909,
+      "fala": "Calma, que ele não tá te ignorando… menos equipamento… querido, pode ir se explicando",
+      "ideia": "equip",
+      "layout": "cheia",
+      "visual": "3 frases grandes, uma de cada vez",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 61
+      }
+    },
+    {
+      "id": "premium",
+      "inicio": 66.909,
+      "fim": 70.982,
+      "fala": "…nariz premium não se contenta com um perfume só",
+      "ideia": "premium",
+      "layout": "cheia",
+      "visual": "pílula NARIZ PREMIUM",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 68.5
+      }
+    },
+    {
+      "id": "variedade",
+      "inicio": 70.982,
+      "fim": 77.133,
+      "fala": "…quase 50% mais neurônios pedindo variedade… reclamar com a UFRJ",
+      "ideia": "variedade",
+      "layout": "cheia",
+      "visual": "+50% NEURÔNIOS PEDINDO VARIEDADE + \"reclamou da coleção? fala com a UFRJ\"",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 76
+      }
+    },
+    {
+      "id": "homem",
+      "inicio": 77.133,
+      "fim": 80.118,
+      "fala": "E homem, não fica triste não… ela vai notar tudo",
+      "ideia": "homem",
+      "layout": "cheia",
+      "visual": "HOMEM, NÃO FICA TRISTE → ELA VAI NOTAR TUDO",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 79.6
+      }
+    },
+    {
+      "id": "final",
+      "inicio": 80.118,
+      "fim": 86.49,
+      "fala": "…comenta aqui embaixo: na sua casa, quem tem o melhor nariz?",
+      "ideia": "final",
+      "layout": "cheia",
+      "visual": "pergunta + caixa de comentário digitando \"EU, CLARO!\" + assinatura Valota Parfum",
+      "movimento": "sobe com fade; um elemento por vez na hora da palavra",
+      "quadro": {
+        "html": "index.html",
+        "t": 84.5
+      }
+    }
+  ],
+  "audio": {
+    "narracao": "narracao_175_limpa.wav (voz Osiany Sales v2, 1,75x, ronco filtrado)",
+    "trilha": "trilha_ciencia_comica.mp3 vol 0,11",
+    "efeitos": "11 efeitos curtos e baixos; frase do modo HD sem efeito"
+  }
+}

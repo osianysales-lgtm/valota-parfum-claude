@@ -24,3 +24,5 @@ O arquivo é `copy-viral-perfumes/output/videos/2026-12-01-maison-asrar-x-nicho-
   - Os frascos vêm da Fragrantica dark, todos aprovados pelo José.
   - O storyboard foi mandado pra aprovação; render só depois do "aprovado" (plano.js aprovar).
   - O disco estava com 2,3 GB livres.
+- **Renderizado (01/12):** ela aprovou o storyboard com "pronto". O vídeo saiu em `output/v113-maison-asrar-x-nicho/REELS v113 O NICHO PERDEU O SEU DIFERENCIAL 175.mp4` (61,7 s), e o LEIA.md está no molde.
+- **Renderizado (01/12):** ela aprovou o storyboard com "pronto". O vídeo saiu em `output/v113-maison-asrar-x-nicho/REELS v113 O NICHO PERDEU O SEU DIFERENCIAL 175.mp4` (61,7 s), e o LEIA.md está no molde.

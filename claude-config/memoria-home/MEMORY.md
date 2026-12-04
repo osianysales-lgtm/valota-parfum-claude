@@ -1,3 +1,4 @@
+- [NUNCA apagar nada / não rodar backup sozinho](nunca-apagar-nada.md) — 01/12 a ClaudCode foi esvaziada quando rodei salvar-no-github.sh; "não posso perder nada e nunca mais faça isso"
 - [Sempre em português](sempre-em-portugues.md) — TODO texto pra ela em PT-BR, até os avisos curtos entre passos; ela reclamou de inglês em 30/11
 - [JOSÉ confere TODO recorte antes de mostrar](jose-verifica-todo-recorte.md) — OBRIGATÓRIO; NÃO recortar: usar PNG pronto (Fragrantica dark-375x500.ID.2x.webp) + medir borda branca + conferir cor real
 - [Direção de arte do Instagram Valota](valota-instagram-direcao-de-arte.md) — sempre checar últimas 9 publicações + cadência Petróleo & Âmbar antes de criar capa
@@ -41,7 +42,7 @@
 - [Recortes passam pela Lupa](recortes-lupa-revisao.md) — fonte oficial + recorte_fino.py + zoom no petróleo; nunca crédito escrito na foto
 - [Molde CADA UM NA SUA HORA (v103)](molde-cada-um-na-sua-hora.md) — família por horário: letreiro de aeroporto + cenários SVG na paleta; frascos da loja oficial (Shopify), notas da Fragrantica via Playwright
 - [v104 árabes que não saem no banho](v104-arabes-nao-saem-no-banho.md) — molde narracao-ranking-creme (ranking 4→1 creme); Hawas Black, Vulcan Feu, Asad Elixir, Liquid Brun; IG logado via cópia do perfil
-- [Backup no GitHub](backup-github.md) — ~/Downloads/ClaudCode/salvar-no-github.sh salva as 3 memórias + controle; o que ela apaga do Mac continua lá
+- [Backup no GitHub](backup-github.md) — repo valota-parfum-claude; NÃO rodar o script sem ela pedir (ver nunca-apagar-nada); restaurado do GitHub em 01/12
 - [Letras na zona segura do Reels](letras-zona-segura-reels.md) — largura útil 860 px, nada sob os botões da direita/base, letra mínima ~30–34 px
 - [Legenda curta e sem frasco menor](legenda-curta-sem-frasco-menor.md) — gancho + 1 linha de dica (fato conferido, nada inventado) + CTA; nunca "testa antes do frasco grande"/decant/amostra
 - [Molde ESTRANHOS (ficha de acordes)](carrossel-estranhos.md) — gerar_estranhos.py: frasco + barras de acordes Fragrantica (estranho em caixa petróleo/amarelo) + fotos das notas; bege
@@ -65,3 +66,4 @@
 - [PRONÚNCIAS FIXAS dos perfumes](pronuncias-perfumes.md) — tabela ensinada por ela (Ninshãne, Absolú, Últra Mêil, Blê de Shanél, Iv Sã Lo Rã…); usar SEMPRE no roteiro_voz
 - [Ref Tonyboy Maison Asrar DgLjR_DoXFC](ref-tonyboy-maison-asrar-DgLjR_DoXFC.md) — viral 01/12: 3 árabes × nicho, preço vermelho×verde, cartelas acordes/pontuação; transcrição+estratégia na pasta ref
 - [Molde TORNEIO chaveamento + mão real (v112)](molde-torneio-chaveamento-mao.md) — mata-mata Champions, mão dela na TV verde tirando o vencedor; 2 passes Daphne + camada da mão
+- [Molde NOTAS · FRUTA INTEIRA (01/12)](carrossel-notas-frutas-parte2.md) — gerar_notas_frutas.py agora em ~/Documents/Valota Parfum - Carrosseis; fruta real tela cheia, SEM etiqueta de mercado; maracujá reprovado

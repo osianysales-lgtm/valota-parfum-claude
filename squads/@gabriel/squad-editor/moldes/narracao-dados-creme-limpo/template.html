@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(fontes/Montserrat-VariableFont_wght.ttf);font-weight:100 900}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--amb:#D49A4E;--cre:#F2E8D8;--cre2:#FBF5EA}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cre)}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 1000px 1200px at 50% 40%,var(--cre2) 0%,var(--cre) 58%,#E9DCC6 100%)}
+/* título fixo: 2 linhas ~46 px a partir de y 250 */
+#tit{position:absolute;left:0;right:0;top:250px;text-align:center;font-family:M;font-weight:900;font-size:46px;line-height:58px;color:var(--pet);letter-spacing:1px;opacity:0}
+#tit span{display:block}
+#tit:after{content:'';display:block;width:90px;height:6px;border-radius:3px;background:var(--amb);margin:22px auto 0}
+/* gancho grande da abertura */
+#hook{position:absolute;left:0;right:0;top:600px;text-align:center}
+#hook .a{font-family:M;font-weight:900;font-size:64px;color:var(--pet);letter-spacing:2px}
+#hook .b{font-family:GB;font-size:118px;line-height:1.02;color:var(--pet);margin-top:18px;text-shadow:0 7px 0 rgba(212,154,78,.45)}
+#hook .vs{display:flex;justify-content:center;align-items:center;gap:40px;margin-top:70px}
+.bola{width:210px;height:210px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:GB;font-size:64px;letter-spacing:2px}
+.bola.ele{background:var(--pet);color:var(--cre)}
+.bola.ela{background:var(--amb);color:var(--noite)}
+.x{font-family:GB;font-size:60px;color:var(--pet)}
+/* cenas */
+.cena{position:absolute;left:0;right:0;top:0;height:1460px;opacity:0}
+.c{position:absolute;left:70px;right:70px;text-align:center}
+.lab{font-family:M;font-weight:800;font-size:38px;letter-spacing:6px;color:var(--pet);opacity:.85}
+.big{font-family:GB;font-size:190px;line-height:1;color:var(--pet);text-shadow:0 9px 0 rgba(212,154,78,.45)}
+.med{font-family:GB;font-size:104px;line-height:1.04;color:var(--pet);text-shadow:0 6px 0 rgba(212,154,78,.45)}
+.sub{font-family:M;font-weight:800;font-size:46px;line-height:1.25;color:var(--pet)}
+.fonte{position:absolute;left:70px;right:70px;top:1388px;text-align:center;font-family:M;font-weight:700;font-size:30px;color:var(--pet);opacity:.75}
+.pill{display:inline-block;font-family:M;font-weight:900;font-size:46px;color:var(--cre);background:var(--pet);padding:18px 42px 16px;border-radius:999px;letter-spacing:1px}
+.pill.amb{background:var(--amb);color:var(--noite)}
+/* barras */
+.barra{display:flex;align-items:center;gap:26px;margin:0 auto;width:900px}
+.barra .n{width:170px;text-align:right;font-family:GB;font-size:52px;color:var(--pet)}
+.barra .tr{flex:1;height:96px;border-radius:20px;background:rgba(15,46,51,.08);position:relative;overflow:hidden}
+.barra .fi{position:absolute;left:0;top:0;bottom:0;border-radius:20px;display:flex;align-items:center;justify-content:flex-end;padding-right:24px;font-family:M;font-weight:900;font-size:40px;white-space:nowrap}
+.barra.ela .fi{background:var(--amb);color:var(--noite)}
+.barra.ele .fi{background:var(--pet);color:var(--cre)}
+/* checklist */
+.ck{display:flex;align-items:center;gap:26px;width:860px;margin:0 auto 34px;text-align:left;font-family:M;font-weight:800;font-size:48px;color:var(--pet);opacity:0}
+.ck i{flex:none;width:78px;height:78px;border-radius:50%;background:var(--amb);display:flex;align-items:center;justify-content:center;font-style:normal;font-family:GB;font-size:44px;color:var(--noite)}
+/* gráfico do mês */
+#graf{position:absolute;left:110px;top:640px;width:860px;height:470px}
+#graf .eixo{position:absolute;left:0;right:0;bottom:60px;height:4px;background:rgba(15,46,51,.35);border-radius:2px}
+#graf .d{position:absolute;bottom:0;font-family:M;font-weight:800;font-size:32px;color:var(--pet);opacity:.8}
+#graf svg{position:absolute;left:0;top:0}
+#graf .pico{position:absolute;left:430px;top:0;transform:translateX(-50%);opacity:0}
+/* balões */
+.bal{position:absolute;max-width:760px;padding:34px 46px;border-radius:44px;font-family:M;font-weight:800;font-size:54px;line-height:1.2;opacity:0}
+.bal.ela{right:110px;background:var(--amb);color:var(--noite);border-bottom-right-radius:10px}
+.bal.ele{left:110px;background:var(--pet);color:var(--cre);border-bottom-left-radius:10px}
+.bal small{display:block;font-size:32px;font-weight:800;letter-spacing:3px;margin-bottom:8px;opacity:.85}
+/* troca de frases dentro de uma cena */
+.fase{position:absolute;left:70px;right:70px;text-align:center;opacity:0}
+/* caixa de comentário */
+.coment{width:880px;margin:0 auto;height:118px;border-radius:999px;background:var(--cre2);border:4px solid var(--pet);display:flex;align-items:center;padding:0 46px;font-family:M;font-weight:800;font-size:44px;color:var(--pet);gap:20px}
+.coment .cur{width:5px;height:56px;background:var(--pet)}
+/* legenda */
+#leg{position:absolute;left:60px;right:60px;top:1480px;height:120px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+#leg span{font-family:M;font-weight:900;font-size:60px;color:var(--pet);margin:0 9px;display:inline-block;text-transform:uppercase;padding:0 10px;border-radius:12px}
+#leg span.h{background:var(--amb);color:var(--noite)}
+#ass{position:absolute;left:0;right:0;top:1340px;text-align:center;opacity:0}
+#ass b{display:block;font-family:GB;font-size:64px;color:var(--pet);letter-spacing:10px}
+#ass i{display:block;font-style:normal;font-family:M;font-weight:800;font-size:36px;color:var(--pet);margin-top:10px;letter-spacing:3px;opacity:.85}
+</style></head><body>
+<div id="bg"></div>
+<div id="tit"><span>HOMEM OU MULHER:</span><span>QUEM TEM O NARIZ MELHOR?</span></div>
+<div id="hook"><div class="a">HOMEM OU MULHER:</div><div class="b">QUEM TEM O<br>NARIZ MELHOR?</div>
+  <div class="vs"><div class="bola ele">ELE</div><div class="x">×</div><div class="bola ela">ELA</div></div></div>
+<div id="stage">
+ <div class="cena" id="ufrj">
+  <div class="c" style="top:560px"><div class="lab">PESQUISA BRASILEIRA</div></div>
+  <div class="c" style="top:650px"><div class="big">UFRJ</div></div>
+  <div class="c q1" style="top:930px;opacity:0"><div class="sub">contou as células<br>do “centro do cheiro”<br>do cérebro</div></div>
+  <div class="fonte">Oliveira-Pinto et al. · PLOS ONE · 2014</div>
+ </div>
+ <div class="cena" id="neuro">
+  <div class="c" style="top:520px"><div class="lab">NEURÔNIOS NO CENTRO DO CHEIRO</div></div>
+  <div class="c" style="top:640px"><div class="barra ela"><div class="n">ELAS</div><div class="tr"><div class="fi" id="fiA">6,9 MILHÕES</div></div></div></div>
+  <div class="c" style="top:780px"><div class="barra ele"><div class="n">ELES</div><div class="tr"><div class="fi" id="fiB">3,5 MI</div></div></div></div>
+  <div class="c mais" style="top:960px;opacity:0"><div class="big">+50%</div><div class="sub" style="margin-top:20px">pra gente</div></div>
+  <div class="fonte">Oliveira-Pinto et al. · PLOS ONE · 2014</div>
+ </div>
+ <div class="cena" id="fabrica">
+  <div class="c" style="top:700px"><div class="lab">E O MAIS PROVÁVEL?</div></div>
+  <div class="c" style="top:800px"><span class="pill amb" style="font-size:72px;padding:28px 60px 24px">É DE FÁBRICA</span></div>
+ </div>
+ <div class="cena" id="natgeo">
+  <div class="c" style="top:540px"><div class="lab">NATIONAL GEOGRAPHIC · ANOS 80</div></div>
+  <div class="c" style="top:660px"><div class="big" id="cont">1,5</div><div class="med" style="margin-top:10px">MILHÃO</div><div class="sub" style="margin-top:22px">de respostas</div></div>
+  <div class="fonte">National Geographic Smell Survey · 1986</div>
+ </div>
+ <div class="cena" id="nos">
+  <div class="c" style="top:600px"><div class="med" style="font-size:88px">QUEM MAIS<br>ACERTOU?</div></div>
+  <div class="c r" style="top:900px;opacity:0"><span class="pill amb" style="font-size:96px;padding:30px 80px 26px">NÓS</span></div>
+ </div>
+ <div class="cena" id="rev">
+  <div class="c" style="top:500px"><div class="lab">REVISÃO DE MILHARES DE TESTES</div></div>
+  <div class="c" style="top:580px"><div class="big" id="ano">2019</div></div>
+  <div class="c" style="top:850px">
+   <div class="ck" id="k1"><i>✓</i>sente o cheiro mais fraco</div>
+   <div class="ck" id="k2"><i>✓</i>diferencia melhor</div>
+   <div class="ck" id="k3"><i>✓</i>acerta o nome do cheiro</div>
+  </div>
+  <div class="fonte">Sorokowski et al. · Frontiers in Psychology · 2019</div>
+ </div>
+ <div class="cena" id="mes">
+  <div class="c" style="top:500px"><div class="lab">O SEU NARIZ MUDA NO MÊS</div></div>
+  <div id="graf">
+   <svg width="860" height="420" viewBox="0 0 860 420"><path id="curva" d="M0,350 C120,350 200,330 290,250 C360,180 390,70 430,70 C470,70 500,180 570,250 C660,330 740,350 860,350" fill="none" stroke="#D49A4E" stroke-width="14" stroke-linecap="round"/></svg>
+   <div class="eixo"></div>
+   <div class="d" style="left:0">dia 1</div><div class="d" style="right:0">dia 28</div>
+   <div class="pico"><span class="pill" style="font-size:38px;padding:14px 32px 12px">OVULAÇÃO</span></div>
+  </div>
+  <div class="c alm" style="top:1170px;opacity:0"><div class="sub">mais sensível ao <b style="font-weight:900">almíscar</b>:<br>o cheirinho de pele limpa</div></div>
+ </div>
+ <div class="cena" id="hd">
+  <div class="fase f1" style="top:640px"><div class="med" style="font-size:92px">O PERFUME DO BOY<br>TÁ FORTE DEMAIS?</div></div>
+  <div class="fase f2" style="top:600px"><div class="lab">NÃO, AMIGA</div><div style="margin-top:40px"><span class="pill amb" style="font-size:150px;padding:30px 70px 22px;font-family:GB;border-radius:40px">HD</span></div><div class="sub" style="margin-top:44px">você que tá no modo HD</div></div>
+ </div>
+ <div class="cena" id="chat">
+  <div class="bal ela" id="b1" style="top:640px"><small>VOCÊ</small>Tá sentindo<br>esse cheiro?</div>
+  <div class="bal ele" id="b2" style="top:950px"><small>ELE</small>Que cheiro?</div>
+ </div>
+ <div class="cena" id="equip">
+  <div class="fase f1" style="top:600px"><div class="lab">ELE NÃO TÁ TE IGNORANDO</div><div class="med" style="margin-top:40px">SÓ VEIO COM<br>MENOS<br>EQUIPAMENTO</div></div>
+  <div class="fase f2" style="top:640px"><div class="med" style="font-size:96px">VOCÊ<br>PERCEBE<br>TUDO</div></div>
+  <div class="fase f3" style="top:660px"><div class="med" style="font-size:88px">QUERIDO,<br>PODE IR SE<br>EXPLICANDO</div></div>
+ </div>
+ <div class="cena" id="premium">
+  <div class="c" style="top:640px"><span class="pill" style="font-size:84px;padding:30px 64px 26px">NARIZ PREMIUM</span></div>
+  <div class="c" style="top:860px"><div class="sub">não se contenta com<br>um perfume só</div></div>
+ </div>
+ <div class="cena" id="variedade">
+  <div class="c" style="top:560px"><div class="big">+50%</div></div>
+  <div class="c" style="top:800px"><div class="med" style="font-size:80px">NEURÔNIOS<br>PEDINDO<br>VARIEDADE</div></div>
+  <div class="c recl" style="top:1170px;opacity:0"><div class="sub">reclamou da coleção?<br>fala com a UFRJ</div></div>
+ </div>
+ <div class="cena" id="homem">
+  <div class="fase f1" style="top:660px"><div class="med" style="font-size:96px">HOMEM,<br>NÃO FICA<br>TRISTE</div></div>
+  <div class="fase f2" style="top:660px"><div class="med" style="font-size:96px">ELA VAI<br>NOTAR<br>TUDO</div></div>
+ </div>
+ <div class="cena" id="final">
+  <div class="c" style="top:560px"><div class="lab">NA SUA CASA</div><div class="med" style="font-size:96px;margin-top:30px">QUEM TEM<br>O MELHOR<br>NARIZ?</div></div>
+  <div class="c cm" style="top:1050px;opacity:0"><div class="coment"><span id="dig"></span><span class="cur"></span></div></div>
+ </div>
+</div>
+<div id="leg"></div>
+<div id="ass"><b>VALOTA PARFUM</b><i>@valotaparfum</i></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eb=p=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+const pop=(e,t,t0,d=.35)=>{const p=cl((t-t0)/d);e.style.opacity=p.toFixed(3);e.style.transform=`scale(${(0.88+0.12*eb(p)).toFixed(3)})`;};
+const sobe=(e,t,t0,d=.4)=>{const p=cl((t-t0)/d);e.style.opacity=p.toFixed(3);e.style.transform=`translateY(${(26*(1-eo(p))).toFixed(1)}px)`;};
+// fases: lista de [t0, seletor]; cada uma fica até a próxima
+function fases(c,t,L){L.forEach(([t0,s],i)=>{const e=c.querySelector(s),nx=L[i+1];const pin=cl((t-t0)/.3),pout=nx?cl((t-(nx[0]-.15))/.15):0;e.style.opacity=(eo(pin)*(1-pout)).toFixed(3);e.style.transform=`translateY(${(22*(1-eo(pin))).toFixed(1)}px)`})}
+const curva=$('#curva'),LC=curva.getTotalLength();curva.style.strokeDasharray=LC;
+const leg=$('#leg');let legAtual=-1;const DIG='EU, CLARO!';
+window.render=function(t){
+  const K=D.K;
+  // gancho grande → título fixo
+  const h=$('#hook'),ht=D.HOOK_FIM;
+  if(t<ht){h.style.opacity=t<ht-.25?1:cl((ht-t)/.25);h.querySelector('.b').style.transform=`scale(${(1.1-0.1*eo(cl(t/.5))).toFixed(3)})`;
+    h.querySelectorAll('.bola').forEach((b,i)=>{const p=cl((t-.5-.2*i)/.4);b.style.opacity=p;b.style.transform=`scale(${(0.6+0.4*eb(p)).toFixed(3)})`});h.querySelector('.x').style.opacity=cl((t-.9)/.3)}
+  else h.style.opacity=0;
+  const ti=$('#tit');const pt=cl((t-ht+.05)/.4);ti.style.opacity=pt;ti.style.transform=`translateY(${(20*(1-eo(pt))).toFixed(1)}px)`;
+  // cenas
+  for(const id in D.CENA){const n=document.getElementById(id),[a,b]=D.CENA[id];
+    if(t<a||t>=b){n.style.opacity=0;continue}
+    const pin=cl((t-a)/.35),pout=cl((t-(b-.2))/.2);n.style.opacity=(eo(pin)*(1-pout)).toFixed(3);n.style.transform=`translateY(${(18*(1-eo(pin))).toFixed(1)}px)`}
+  sobe($('#ufrj .q1'),t,K.celulas);
+  {const a=D.CENA.neuro[0];const p=eo(cl((t-a-.2)/.9));$('#fiA').style.width=(100*p)+'%';$('#fiB').style.width=(50.7*eo(cl((t-a-.45)/.9)))+'%';pop($('#neuro .mais'),t,K.cinq)}
+  {const [a]=D.CENA.natgeo;const p=eo(cl((t-K.milhao+.6)/.9));$('#cont').textContent=(1.5*p).toFixed(1).replace('.',',')}
+  pop($('#nos .r'),t,K.nos);
+  ['#k1','#k2','#k3'].forEach((s,i)=>sobe($(s),t,K.ck[i]));
+  {const p=cl((t-K.muda)/1.6);curva.style.strokeDashoffset=(LC*(1-eo(p))).toFixed(1);pop($('#graf .pico'),t,K.ovul);$('#graf .pico').style.transform+=' translateX(-50%)';sobe($('#mes .alm'),t,K.alm)}
+  fases($('#hd'),t,[[D.CENA.hd[0],'.f1'],[K.hd,'.f2']]);
+  sobe($('#b1'),t,K.b1);sobe($('#b2'),t,K.b2);
+  fases($('#equip'),t,[[D.CENA.equip[0],'.f1'],[K.percebe,'.f2'],[K.querido,'.f3']]);
+  sobe($('#variedade .recl'),t,K.recl);
+  fases($('#homem'),t,[[D.CENA.homem[0],'.f1'],[K.notar,'.f2']]);
+  {sobe($('#final .cm'),t,K.comenta);const nd=Math.floor(cl((t-K.comenta-.4)/1.2)*DIG.length);$('#dig').textContent=DIG.slice(0,nd);$('#final .cur').style.opacity=(Math.floor(t*2.5)%2)?.2:1}
+  // assinatura no fim
+  const fa=cl((t-D.FALA_FIM-.3)/.4);$('#ass').style.opacity=fa;
+  // legenda
+  let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+  if(gi!==legAtual){legAtual=gi;leg.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+  leg.style.opacity=gi>=0&&t<D.FALA_FIM+.1?1:0;
+};
+</script></body></html>

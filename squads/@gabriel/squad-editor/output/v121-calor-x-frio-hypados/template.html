@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- v121 · CALOR × FRIO (repeteco do viral Dfwl1HEzmxH, 57,9 mil views): 4 duplas, 2,25 s cada, só música
+     cenário = quadro do viral limpo no Gemini (mesa + cidade à noite), frascos da biblioteca aprovados pelo José -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#cam{position:absolute;inset:0;transform-origin:50% 60%}
+#bg{position:absolute;left:0;top:-8px;width:1080px;height:1935px}
+.fr{position:absolute;transform-origin:50% 100%}
+.fr img.b{display:block;filter:brightness(.80) contrast(1.06) sepia(.16) saturate(.95) drop-shadow(0 6px 6px rgba(0,0,0,.45))}
+.fr img.r{position:absolute;left:0;top:100%;display:block;transform:scaleY(-1);opacity:.16;filter:brightness(.6) blur(1.5px) sepia(.3);
+  -webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 30%)}
+.sh{position:absolute;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent)}
+img.mao{position:absolute;z-index:2;filter:brightness(.78) contrast(1.05) sepia(.12) drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+#vin{position:absolute;inset:0;background:radial-gradient(85% 65% at 50% 55%,transparent 55%,rgba(0,0,0,.55) 100%);pointer-events:none}
+#gr{position:absolute;inset:0;opacity:.10;mix-blend-mode:overlay;pointer-events:none}
+.tp{position:absolute;top:500px;width:540px;text-align:center;font-family:-apple-system,'SF Pro Display','Helvetica Neue',sans-serif;
+  color:#fff;font-size:80px;font-weight:500;letter-spacing:-1px;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+.nm{position:absolute;top:610px;width:540px;display:flex;flex-direction:column;align-items:center;font-family:-apple-system,'SF Pro Display','Helvetica Neue',sans-serif}
+.nm b{color:#fff;font-size:42px;font-weight:800;letter-spacing:.5px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.nm i{font-style:normal;margin-top:8px;color:#fff;font-size:30px;font-weight:600;background:rgba(10,8,6,.62);padding:5px 16px 7px;border-radius:22px;white-space:nowrap}
+</style></head><body>
+<div id="cam"><img id="bg" src="cenario/gemini-mesa-vazia-768.png"><div id="st"></div></div>
+<canvas id="gr" width="540" height="960"></canvas><div id="vin"></div><div id="tx"></div>
+<script>
+const P=[ // [frasco calor, nome, lembra, °C] × [frasco frio, nome, lembra, °C]
+ [['1a_turathi-blue','TURATHI BLUE','Tygar','30°C🔥'],['1b_liquid-brun','LIQUID BRUN','Althaïr','0°C❄️']],
+ [['2a_sillage','CDN SILLAGE','Silver Mountain Water','35°C🔥'],['2b_odyssey-white','ODYSSEY WHITE','Stronger With You','12°C❄️']],
+ [['3a_urban-man-elixir','URBAN ELIXIR','Sauvage EDT','32°C🔥'],['3b_asad-elixir','ASAD ELIXIR','Boss Bottled Absolu','8°C❄️']],
+ [['4a_khamrah-waha','KHAMRAH WAHA','Le Beau Le Parfum','28°C🔥'],['4b_intenso-fuego','INTENSO FUEGO','MYSLF','6°C❄️']]];
+const BORDA={"1a_turathi-blue": [0.0844, 0.9124, 0.38], "1b_liquid-brun": [0.0754, 0.9325, 0.38], "2a_sillage": [0.018, 0.9749, 0.38], "2b_odyssey-white": [0.0026, 0.8436, 0.38], "3a_urban-man-elixir": [0.0265, 0.9788, 0.38], "3b_asad-elixir": [0.0451, 0.9643, 0.38], "4a_khamrah-waha": [0.0024, 0.9988, 0.38], "4b_intenso-fuego": [0.0037, 0.9927, 0.38]};
+const DUR=2.25, BASE=1535, CX=[335,745], DESL=360, MW=830, MH=576, PX=827, PY=317, ME=0.80;
+const $=s=>document.querySelector(s);
+P.forEach((par,k)=>par.forEach(([f,n,l,t],j)=>{
+  $('#st').insertAdjacentHTML('beforeend',`<img class="mao" id="m${k}${j}" src="mao/mao-${j?'direita':'esquerda'}.png"><div class="sh" id="s${k}${j}"></div><div class="fr" id="f${k}${j}"><img class="b" src="frascos/${f}.png"><img class="r" src="frascos/${f}.png"></div>`);
+  $('#tx').insertAdjacentHTML('beforeend',`<div class="tp" id="t${k}${j}" style="left:${j*540}px">${t}</div><div class="nm" id="n${k}${j}" style="left:${j*540}px"><b>${n}</b><i>lembra o ${l}</i></div>`);
+}));
+// grão de filme (semente fixa por quadro → render determinístico)
+const g=$('#gr').getContext('2d'), id=g.createImageData(540,960);
+function grao(s){let x=s*9301+49297;for(let i=0;i<id.data.length;i+=4){x=(x*1103515245+12345)&0x7fffffff;const v=(x>>16)&255;id.data[i]=id.data[i+1]=id.data[i+2]=v;id.data[i+3]=255}g.putImageData(id,0,0)}
+const eo=x=>{x=Math.min(Math.max(x,0),1);const c1=1.25,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)}; // ease-out com passadinha
+window.seek=t=>{
+  const k=Math.min(3,Math.floor(t/DUR)), u=t-k*DUR;
+  $('#cam').style.transform=`scale(${1.035+0.01*Math.sin(t*.7)}) translate(${Math.sin(t*1.3)*4}px,${Math.cos(t*1.1)*3}px) rotate(${Math.sin(t*.9)*.25}deg)`;
+  P.forEach((par,kk)=>par.forEach((_,j)=>{
+    const on=kk===k, el=$(`#f${kk}${j}`), sh=$(`#s${kk}${j}`);
+    [el,sh,$(`#m${kk}${j}`),$(`#t${kk}${j}`),$(`#n${kk}${j}`)].forEach(e=>e.style.display=on?'block':'none'); $(`#n${kk}${j}`).style.display=on?'flex':'none';
+    if(!on) return;
+    const im=el.querySelector('.b'); if(!el.dataset.w||!(+el.dataset.w>0)){const s=Math.min(400/im.naturalWidth,640/im.naturalHeight);el.dataset.w=im.naturalWidth*s;el.dataset.h=im.naturalHeight*s;
+      el.querySelectorAll('img').forEach(i=>{i.style.width=el.dataset.w+'px';i.style.height=el.dataset.h+'px'});el.style.width=el.dataset.w+'px';el.style.height=el.dataset.h+'px'}
+    const w=+el.dataset.w, h=+el.dataset.h, p=Math.min(1,u/DUR), e=1-Math.pow(1-p,2.2);
+    const cx=CX[j]+(j?1:-1)*DESL*(1-e), x=cx-w/2;
+    const bob=Math.sin(t*5.3+j*2)*1.2;
+    el.style.left=x+'px'; el.style.top=(BASE-h+bob*0.3)+'px'; el.style.transform=`rotate(${(Math.sin(t*3.1+j)*0.35).toFixed(2)}deg)`;
+    sh.style.left=(x+w*0.02)+'px'; sh.style.width=(w*0.96)+'px'; sh.style.top=(BASE-17)+'px';
+    // dedo encostado na lateral de fora do frasco, a ~40% da altura
+    const m=$(`#m${kk}${j}`), mw=MW*ME, mh=MH*ME, bd=BORDA[P[kk][j][0]], ty=BASE-h*bd[2]+bob;
+    m.style.width=mw+'px'; m.style.height=mh+'px'; m.style.top=(ty-PY*ME)+'px';
+    m.style.left=(j? (x+w*bd[1]-10-(MW-PX)*ME) : (x+w*bd[0]+10-PX*ME))+'px';
+    // textos acompanham o frasco
+    $(`#t${kk}${j}`).style.left=(cx-270)+'px'; $(`#n${kk}${j}`).style.left=(cx-270)+'px';
+  }));
+  grao(Math.floor(t*30));
+};
+window.addEventListener('load',()=>seek(0));
+</script></body></html>

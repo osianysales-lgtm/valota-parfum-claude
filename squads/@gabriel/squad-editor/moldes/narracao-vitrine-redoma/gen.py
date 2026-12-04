@@ -18,7 +18,7 @@ F = lambda x: 'frascos/' + x + '.png'
 CH = lambda *p: [dict(txt=a, t=t) for a, t in p]
 
 CAPA = dict(fim=I(54, 'E'), t_culpa=I(22, 'culpa'), t_asrar=I(29, 'Maison'), t_tres=I(36, 'três'), t_ultimo=I(42, 'último'), t_doi=I(47, 'dói'),
-            frascos=[F('decision'), F('bleutalisman'), F('baldafrique')], precos=['R$ 1.697', 'R$ 3.999', 'R$ 3.599'])
+            frascos=[F('decision'), F('bluetalisman'), F('baldafrique')], precos=['R$ 1.697', 'R$ 3.999', 'R$ 3.599'])
 PARES = [
  dict(t0=I(54, 'E'), obj='“ÁRABE É PRA QUEM<br>NÃO PODE PAGAR”', t_obj=I(58, 'diga'), t_risca=I(68, 'repara'),
       arabe=dict(img=F('ameer'), nome='AMEER', marca='MAISON ASRAR', t=I(70, 'Ameer'), preco='R$ 479', t_preco=I(99, 'Ameer')),
@@ -27,7 +27,7 @@ PARES = [
       rods=CH(('ABRE MAIS CÍTRICO', I(103, 'cítrico')), ('AGUENTA MELHOR O CALOR', I(104, 'aguentando')))),
  dict(t0=I(108, 'Agora'), pre='DÁ PRA SENTIR A<br>DIFERENÇA DE LONGE?', t_pre=I(113, 'dá'),
       arabe=dict(img=F('legacy'), nome='LEGACY', marca='MAISON ASRAR', t=I(121, 'Legacy'), preco='R$ 355', t_preco=I(158, 'trezentos')),
-      nicho=dict(img=F('bleutalisman'), nome='BLEU TALISMAN', marca='EX NIHILO', t=I(136, 'Bleu'), preco='R$ 3.999', t_preco=I(166, 'quatro')),
+      nicho=dict(img=F('bluetalisman'), nome='BLUE TALISMAN', marca='EX NIHILO', t=I(136, 'Blue'), preco='R$ 3.999', t_preco=I(166, 'quatro')),
       chips=CH(('MESMA PERA', I(125, 'pera')), ('MESMO GENGIBRE', I(128, 'gengibre')), ('MESMA FLOR DE LARANJEIRA', I(132, 'flor'))),
       rods=CH(('NINGUÉM PERGUNTA O PREÇO', I(145, 'ninguém')), ('PERGUNTA O NOME', I(149, 'pergunta')))),
  dict(t0=I(168, 'Só'), pre='O QUE TIRA O<br>SONO DO NICHO', t_pre=I(175, 'tira'), misterio=True,
@@ -38,13 +38,13 @@ PARES = [
 ]
 MANIF = dict(t0=I(219, 'Então'), t_ma=I(221, 'má'), t_frasco=I(226, 'frasco'), t_soma1=I(227, 'caro'), t_boa=I(234, 'boa'),
              t_perf=I(237, 'perfume'), t_soma2=I(247, 'quem'),
-             nichos=[F('decision'), F('bleutalisman'), F('baldafrique')], arabes=[F('ameer'), F('legacy'), F('belgravia')],
+             nichos=[F('decision'), F('bluetalisman'), F('baldafrique')], arabes=[F('ameer'), F('legacy'), F('belgravia')],
              soma1='3 NICHOS · R$ 9.295', soma2='3 ÁRABES · R$ 1.415')
 PONTE = dict(t0=I(253, 'Agora'), t_vend=I(255, 'vendedor'), t_stamp=I(269, 'mandar'),
              nichos=MANIF['nichos'], precos=CAPA['precos'])
 CTA = dict(t0=I(272, 'Quer'), t_entra=I(279, 'Entra'), t_whats=I(286, 'WhatsApp'), t_link=I(288, 'link'), t_segue=I(293, 'segue'),
            t_mais=I(298, 'mais'), frascos=MANIF['arabes'])
-NOMES_SEQ = ['maison asrar', 'ameer', 'decision', 'amouage', 'legacy', 'bleu talisman', 'ex nihilo', 'belgravia', "bal dafrique absolu",
+NOMES_SEQ = ['maison asrar', 'ameer', 'decision', 'amouage', 'legacy', 'blue talisman', 'ex nihilo', 'belgravia', "bal dafrique absolu",
              'byredo', 'whatsapp', 'valota parfum']
 
 ini = [p['t0'] for p in PARES] + [MANIF['t0']]

@@ -1,0 +1,11 @@
+[
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/4a_khamrah-waha.png",
+  "largura": 1671,
+  "altura": 2251,
+  "halo_pct": 44,
+  "problemas": [
+   "possível halo branco na borda (44% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/1a_turathi-blue.png",
+  "largura": 628,
+  "altura": 944,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/1b_liquid-brun.png",
+  "largura": 252,
+  "altura": 645,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/2a_sillage.png",
+  "largura": 557,
+  "altura": 938,
+  "halo_pct": 4,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/2b_odyssey-white.png",
+  "largura": 761,
+  "altura": 1100,
+  "halo_pct": 1,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/3a_urban-man-elixir.png",
+  "largura": 378,
+  "altura": 587,
+  "halo_pct": 0,
+  "problemas": [
+   "resolução baixa (378x587); buscar foto maior se o frasco for aparecer grande"
+  ]
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/3b_asad-elixir.png",
+  "largura": 532,
+  "altura": 1223,
+  "halo_pct": 60,
+  "problemas": [
+   "possível halo branco na borda (60% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/4a_hawas.png",
+  "largura": 506,
+  "altura": 910,
+  "halo_pct": 19,
+  "problemas": [
+   "possível halo branco na borda (19% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/4b_intenso-fuego.png",
+  "largura": 546,
+  "altura": 938,
+  "halo_pct": 0,
+  "problemas": []
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/3b_asad-elixir.png",
+  "largura": 532,
+  "altura": 1223,
+  "halo_pct": 0,
+  "problemas": []
+ },
+ {
+  "arquivo": "output/v121-calor-x-frio-hypados/frascos/4a_hawas.png",
+  "largura": 506,
+  "altura": 910,
+  "halo_pct": 21,
+  "problemas": [
+   "possível halo branco na borda (21% da borda clara e sem cor); rodar defringe.js 4 + alisar.js 2 (vidro transparente pode dar falso alarme: olhar o zoom)"
+  ]
+ }
+]

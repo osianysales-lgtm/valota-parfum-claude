@@ -91,7 +91,7 @@ Cada molde mostra o que vai em cada etapa. Fórmulas de gancho: `ganchos.md`. Es
 
 | | TikTok | Instagram Reels |
 |---|---|---|
-| Legenda | Curta (1–2 linhas), com a **palavra-chave de busca** no início ("perfume árabe pra calor") | Pode ter 3–6 linhas: gancho na 1ª linha, mini-resumo, CTA |
+| Legenda | Curta (1–2 linhas), com a **palavra-chave de busca** no início ("perfume árabe pra calor") | No MÁXIMO 3 linhas (Osiany 02/12/2026: "criativa e pequena, sem textão"): gancho criativo + 1 linha de dica + CTA, sem lista |
 | Busca | Escreva como o público pesquisa: "melhor perfume masculino barato", "perfume que fixa" | Palavra-chave na 1ª linha da legenda e no texto da capa |
 | Hashtags | 3–5 (mistura de nicho e amplas: #perfumemasculino #perfumesarabes + nome do perfume) | 3–5 relevantes no fim |
 | Texto na tela | Gancho escrito + texto curto por bloco | O mesmo, mais **capa** com título legível no grid (até 5 palavras) |

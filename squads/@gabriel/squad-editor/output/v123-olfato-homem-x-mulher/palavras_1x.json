@@ -1,0 +1,2410 @@
+{
+"palavras": [
+{
+"word": "Olha",
+"voz": "Olha",
+"start": 0.0,
+"end": 0.418
+},
+{
+"word": "a",
+"voz": "a",
+"start": 0.441,
+"end": 0.499
+},
+{
+"word": "polêmica:",
+"voz": "polêmica:",
+"start": 0.569,
+"end": 1.3
+},
+{
+"word": "quem",
+"voz": "quem",
+"start": 1.382,
+"end": 1.579
+},
+{
+"word": "tem",
+"voz": "tem",
+"start": 1.637,
+"end": 1.788
+},
+{
+"word": "o",
+"voz": "o",
+"start": 1.811,
+"end": 1.834
+},
+{
+"word": "melhor",
+"voz": "melhor",
+"start": 1.869,
+"end": 2.183
+},
+{
+"word": "olfato,",
+"voz": "olfato,",
+"start": 2.241,
+"end": 2.937
+},
+{
+"word": "o",
+"voz": "o",
+"start": 3.03,
+"end": 3.111
+},
+{
+"word": "homem",
+"voz": "homem",
+"start": 3.158,
+"end": 3.529
+},
+{
+"word": "ou",
+"voz": "ou",
+"start": 3.657,
+"end": 3.715
+},
+{
+"word": "a",
+"voz": "a",
+"start": 3.75,
+"end": 3.773
+},
+{
+"word": "mulher?",
+"voz": "mulher?",
+"start": 3.82,
+"end": 4.249
+},
+{
+"word": "Porque",
+"voz": "Porque",
+"start": 4.656,
+"end": 4.934
+},
+{
+"word": "a",
+"voz": "a",
+"start": 4.969,
+"end": 5.004
+},
+{
+"word": "ciência",
+"voz": "ciência",
+"start": 5.027,
+"end": 5.352
+},
+{
+"word": "já",
+"voz": "já",
+"start": 5.399,
+"end": 5.492
+},
+{
+"word": "respondeu,",
+"voz": "respondeu,",
+"start": 5.538,
+"end": 6.304
+},
+{
+"word": "e",
+"voz": "e",
+"start": 6.49,
+"end": 6.618
+},
+{
+"word": "tem",
+"voz": "tem",
+"start": 6.676,
+"end": 6.827
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 6.873,
+"end": 7.14
+},
+{
+"word": "que",
+"voz": "que",
+"start": 7.187,
+"end": 7.256
+},
+{
+"word": "não",
+"voz": "não",
+"start": 7.303,
+"end": 7.407
+},
+{
+"word": "vai",
+"voz": "vai",
+"start": 7.442,
+"end": 7.535
+},
+{
+"word": "gostar",
+"voz": "gostar",
+"start": 7.581,
+"end": 7.883
+},
+{
+"word": "nadinha.",
+"voz": "nadinha.",
+"start": 7.93,
+"end": 8.557
+},
+{
+"word": "E",
+"voz": "E",
+"start": 8.683,
+"end": 8.811
+},
+{
+"word": "a",
+"voz": "a",
+"start": 8.892,
+"end": 8.915
+},
+{
+"word": "resposta",
+"voz": "resposta",
+"start": 8.973,
+"end": 9.647
+},
+{
+"word": "veio",
+"voz": "veio",
+"start": 9.74,
+"end": 10.065
+},
+{
+"word": "de",
+"voz": "de",
+"start": 10.111,
+"end": 10.169
+},
+{
+"word": "uma",
+"voz": "uma",
+"start": 10.193,
+"end": 10.32
+},
+{
+"word": "pesquisa",
+"voz": "pesquisa",
+"start": 10.367,
+"end": 10.796
+},
+{
+"word": "brasileira,",
+"voz": "brasileira,",
+"start": 10.843,
+"end": 11.621
+},
+{
+"word": "da",
+"voz": "da",
+"start": 11.783,
+"end": 11.957
+},
+{
+"word": "UFRJ,",
+"voz": "u-éfe-érre-jóta,",
+"start": 12.015,
+"end": 13.9
+},
+{
+"word": "onde",
+"voz": "onde",
+"start": 14.046,
+"end": 14.371
+},
+{
+"word": "os",
+"voz": "os",
+"start": 14.406,
+"end": 14.476
+},
+{
+"word": "pesquisadores",
+"voz": "pesquisadores",
+"start": 14.545,
+"end": 15.532
+},
+{
+"word": "contaram",
+"voz": "contaram",
+"start": 15.66,
+"end": 16.298
+},
+{
+"word": "as",
+"voz": "as",
+"start": 16.391,
+"end": 16.577
+},
+{
+"word": "células",
+"voz": "células",
+"start": 16.623,
+"end": 17.215
+},
+{
+"word": "da",
+"voz": "da",
+"start": 17.274,
+"end": 17.366
+},
+{
+"word": "parte",
+"voz": "parte",
+"start": 17.424,
+"end": 17.738
+},
+{
+"word": "do",
+"voz": "do",
+"start": 17.784,
+"end": 17.877
+},
+{
+"word": "cérebro",
+"voz": "cérebro",
+"start": 17.924,
+"end": 18.562
+},
+{
+"word": "que",
+"voz": "que",
+"start": 18.749,
+"end": 18.888
+},
+{
+"word": "processa",
+"voz": "processa",
+"start": 18.934,
+"end": 19.666
+},
+{
+"word": "o",
+"voz": "o",
+"start": 19.759,
+"end": 19.898
+},
+{
+"word": "cheiro,",
+"voz": "cheiro,",
+"start": 19.944,
+"end": 20.49
+},
+{
+"word": "o",
+"voz": "o",
+"start": 20.711,
+"end": 20.838
+},
+{
+"word": "bulbo",
+"voz": "bulbo",
+"start": 20.931,
+"end": 21.326
+},
+{
+"word": "olfatório.",
+"voz": "olfatório.",
+"start": 21.349,
+"end": 22.243
+},
+{
+"word": "E,",
+"voz": "E,",
+"start": 22.38,
+"end": 22.902
+},
+{
+"word": "em",
+"voz": "em",
+"start": 22.926,
+"end": 23.111
+},
+{
+"word": "média,",
+"voz": "média,",
+"start": 23.169,
+"end": 23.692
+},
+{
+"word": "as",
+"voz": "as",
+"start": 23.727,
+"end": 23.889
+},
+{
+"word": "mulheres",
+"voz": "mulheres",
+"start": 23.947,
+"end": 24.354
+},
+{
+"word": "tinham",
+"voz": "tinham",
+"start": 24.377,
+"end": 24.644
+},
+{
+"word": "quase",
+"voz": "quase",
+"start": 24.702,
+"end": 24.992
+},
+{
+"word": "cinquenta",
+"voz": "cinquenta",
+"start": 25.073,
+"end": 25.631
+},
+{
+"word": "por",
+"voz": "por",
+"start": 25.689,
+"end": 25.828
+},
+{
+"word": "cento",
+"voz": "cento",
+"start": 25.886,
+"end": 26.2
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 26.258,
+"end": 26.467
+},
+{
+"word": "neurônios",
+"voz": "neurônios",
+"start": 26.536,
+"end": 27.082
+},
+{
+"word": "ali",
+"voz": "ali",
+"start": 27.152,
+"end": 27.361
+},
+{
+"word": "do",
+"voz": "do",
+"start": 27.407,
+"end": 27.488
+},
+{
+"word": "que",
+"voz": "que",
+"start": 27.546,
+"end": 27.662
+},
+{
+"word": "os",
+"voz": "os",
+"start": 27.709,
+"end": 27.813
+},
+{
+"word": "homens,",
+"voz": "homens,",
+"start": 27.883,
+"end": 28.475
+},
+{
+"word": "ou",
+"voz": "ou",
+"start": 28.661,
+"end": 28.789
+},
+{
+"word": "seja,",
+"voz": "seja,",
+"start": 28.858,
+"end": 29.276
+},
+{
+"word": "amigas,",
+"voz": "amigas,",
+"start": 29.346,
+"end": 29.984
+},
+{
+"word": "a",
+"voz": "a",
+"start": 30.112,
+"end": 30.147
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 30.205,
+"end": 30.449
+},
+{
+"word": "ganha",
+"voz": "ganha",
+"start": 30.507,
+"end": 30.739
+},
+{
+"word": "deles",
+"voz": "deles",
+"start": 30.797,
+"end": 31.053
+},
+{
+"word": "nisso",
+"voz": "nisso",
+"start": 31.122,
+"end": 31.424
+},
+{
+"word": "também,",
+"voz": "também,",
+"start": 31.482,
+"end": 32.028
+},
+{
+"word": "e",
+"voz": "e",
+"start": 32.174,
+"end": 32.302
+},
+{
+"word": "o",
+"voz": "o",
+"start": 32.349,
+"end": 32.395
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 32.453,
+"end": 32.604
+},
+{
+"word": "provável",
+"voz": "provável",
+"start": 32.65,
+"end": 33.173
+},
+{
+"word": "é",
+"voz": "é",
+"start": 33.254,
+"end": 33.289
+},
+{
+"word": "que",
+"voz": "que",
+"start": 33.359,
+"end": 33.428
+},
+{
+"word": "a",
+"voz": "a",
+"start": 33.463,
+"end": 33.486
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 33.533,
+"end": 33.835
+},
+{
+"word": "já",
+"voz": "já",
+"start": 33.893,
+"end": 33.997
+},
+{
+"word": "nasça",
+"voz": "nasça",
+"start": 34.067,
+"end": 34.404
+},
+{
+"word": "assim,",
+"voz": "assim,",
+"start": 34.427,
+"end": 34.938
+},
+{
+"word": "é",
+"voz": "é",
+"start": 35.228,
+"end": 35.286
+},
+{
+"word": "de",
+"voz": "de",
+"start": 35.425,
+"end": 35.495
+},
+{
+"word": "fábrica,",
+"voz": "fábrica,",
+"start": 35.588,
+"end": 36.075
+},
+{
+"word": "viu?",
+"voz": "viu?",
+"start": 36.11,
+"end": 36.493
+},
+{
+"word": "E",
+"voz": "E",
+"start": 36.612,
+"end": 36.705
+},
+{
+"word": "não",
+"voz": "não",
+"start": 36.798,
+"end": 36.937
+},
+{
+"word": "é",
+"voz": "é",
+"start": 36.995,
+"end": 37.03
+},
+{
+"word": "só",
+"voz": "só",
+"start": 37.099,
+"end": 37.227
+},
+{
+"word": "esse",
+"voz": "esse",
+"start": 37.297,
+"end": 37.483
+},
+{
+"word": "estudo,",
+"voz": "estudo,",
+"start": 37.506,
+"end": 38.051
+},
+{
+"word": "porque",
+"voz": "porque",
+"start": 38.075,
+"end": 38.342
+},
+{
+"word": "nos",
+"voz": "nos",
+"start": 38.4,
+"end": 38.539
+},
+{
+"word": "anos",
+"voz": "anos",
+"start": 38.597,
+"end": 38.76
+},
+{
+"word": "oitenta",
+"voz": "oitenta",
+"start": 38.818,
+"end": 39.329
+},
+{
+"word": "a",
+"voz": "a",
+"start": 39.352,
+"end": 39.375
+},
+{
+"word": "National",
+"voz": "Néchonal",
+"start": 39.421,
+"end": 39.874
+},
+{
+"word": "Geographic",
+"voz": "Geográfic",
+"start": 39.932,
+"end": 40.49
+},
+{
+"word": "mandou",
+"voz": "mandou",
+"start": 40.617,
+"end": 40.919
+},
+{
+"word": "amostras",
+"voz": "amostras",
+"start": 40.977,
+"end": 41.476
+},
+{
+"word": "de",
+"voz": "de",
+"start": 41.534,
+"end": 41.627
+},
+{
+"word": "cheiro",
+"voz": "cheiro",
+"start": 41.685,
+"end": 41.987
+},
+{
+"word": "pros",
+"voz": "pros",
+"start": 42.022,
+"end": 42.196
+},
+{
+"word": "leitores",
+"voz": "leitores",
+"start": 42.254,
+"end": 42.858
+},
+{
+"word": "e",
+"voz": "e",
+"start": 43.052,
+"end": 43.192
+},
+{
+"word": "recebeu",
+"voz": "recebeu",
+"start": 43.238,
+"end": 43.679
+},
+{
+"word": "um",
+"voz": "um",
+"start": 43.807,
+"end": 43.935
+},
+{
+"word": "milhão",
+"voz": "milhão",
+"start": 43.993,
+"end": 44.353
+},
+{
+"word": "e",
+"voz": "e",
+"start": 44.399,
+"end": 44.422
+},
+{
+"word": "meio",
+"voz": "meio",
+"start": 44.492,
+"end": 44.747
+},
+{
+"word": "de",
+"voz": "de",
+"start": 44.794,
+"end": 44.875
+},
+{
+"word": "respostas,",
+"voz": "respostas,",
+"start": 44.922,
+"end": 45.92
+},
+{
+"word": "numa",
+"voz": "numa",
+"start": 46.066,
+"end": 46.275
+},
+{
+"word": "das",
+"voz": "das",
+"start": 46.333,
+"end": 46.484
+},
+{
+"word": "maiores",
+"voz": "maiores",
+"start": 46.554,
+"end": 46.983
+},
+{
+"word": "pesquisas",
+"voz": "pesquisas",
+"start": 47.053,
+"end": 47.634
+},
+{
+"word": "de",
+"voz": "de",
+"start": 47.692,
+"end": 47.75
+},
+{
+"word": "olfato",
+"voz": "olfato",
+"start": 47.808,
+"end": 48.307
+},
+{
+"word": "da",
+"voz": "da",
+"start": 48.365,
+"end": 48.446
+},
+{
+"word": "história.",
+"voz": "história.",
+"start": 48.47,
+"end": 49.2
+},
+{
+"word": "E",
+"voz": "E",
+"start": 49.291,
+"end": 49.383
+},
+{
+"word": "adivinha",
+"voz": "adivinha",
+"start": 49.453,
+"end": 50.034
+},
+{
+"word": "quem",
+"voz": "quem",
+"start": 50.103,
+"end": 50.266
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 50.324,
+"end": 50.614
+},
+{
+"word": "acertou",
+"voz": "acertou",
+"start": 50.672,
+"end": 51.113
+},
+{
+"word": "os",
+"voz": "os",
+"start": 51.137,
+"end": 51.195
+},
+{
+"word": "cheiros?",
+"voz": "cheiros?",
+"start": 51.218,
+"end": 52.019
+},
+{
+"word": "Nós,",
+"voz": "Nós,",
+"start": 52.205,
+"end": 52.727
+},
+{
+"word": "as",
+"voz": "as",
+"start": 52.774,
+"end": 52.901
+},
+{
+"word": "mulheres,",
+"voz": "mulheres,",
+"start": 52.971,
+"end": 53.435
+},
+{
+"word": "claro.",
+"voz": "claro.",
+"start": 53.459,
+"end": 54.03
+},
+{
+"word": "Já",
+"voz": "Já",
+"start": 54.195,
+"end": 54.462
+},
+{
+"word": "em",
+"voz": "em",
+"start": 54.555,
+"end": 54.601
+},
+{
+"word": "dois",
+"voz": "dois",
+"start": 54.659,
+"end": 54.938
+},
+{
+"word": "mil",
+"voz": "mil",
+"start": 55.066,
+"end": 55.263
+},
+{
+"word": "e",
+"voz": "e",
+"start": 55.298,
+"end": 55.344
+},
+{
+"word": "dezenove,",
+"voz": "dezenove,",
+"start": 55.391,
+"end": 56.238
+},
+{
+"word": "uma",
+"voz": "uma",
+"start": 56.401,
+"end": 56.587
+},
+{
+"word": "revisão",
+"voz": "revisão",
+"start": 56.633,
+"end": 57.156
+},
+{
+"word": "juntou",
+"voz": "juntou",
+"start": 57.19,
+"end": 57.55
+},
+{
+"word": "milhares",
+"voz": "milhares",
+"start": 57.608,
+"end": 58.27
+},
+{
+"word": "de",
+"voz": "de",
+"start": 58.305,
+"end": 58.375
+},
+{
+"word": "testes",
+"voz": "testes",
+"start": 58.467,
+"end": 59.164
+},
+{
+"word": "e",
+"voz": "e",
+"start": 59.292,
+"end": 59.42
+},
+{
+"word": "chegou",
+"voz": "chegou",
+"start": 59.466,
+"end": 59.768
+},
+{
+"word": "na",
+"voz": "na",
+"start": 59.814,
+"end": 59.896
+},
+{
+"word": "mesma",
+"voz": "mesma",
+"start": 59.965,
+"end": 60.325
+},
+{
+"word": "conclusão,",
+"voz": "conclusão,",
+"start": 60.372,
+"end": 61.19
+},
+{
+"word": "porque",
+"voz": "porque",
+"start": 61.292,
+"end": 61.594
+},
+{
+"word": "em",
+"voz": "em",
+"start": 61.629,
+"end": 61.687
+},
+{
+"word": "média",
+"voz": "média",
+"start": 61.745,
+"end": 62.163
+},
+{
+"word": "a",
+"voz": "a",
+"start": 62.186,
+"end": 62.209
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 62.256,
+"end": 62.523
+},
+{
+"word": "ganha",
+"voz": "ganha",
+"start": 62.581,
+"end": 62.871
+},
+{
+"word": "em",
+"voz": "em",
+"start": 62.906,
+"end": 62.987
+},
+{
+"word": "tudo:",
+"voz": "tudo:",
+"start": 63.115,
+"end": 63.672
+},
+{
+"word": "sente",
+"voz": "sente",
+"start": 63.963,
+"end": 64.462
+},
+{
+"word": "o",
+"voz": "o",
+"start": 64.532,
+"end": 64.59
+},
+{
+"word": "cheiro",
+"voz": "cheiro",
+"start": 64.636,
+"end": 64.961
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 65.019,
+"end": 65.24
+},
+{
+"word": "fraquinho,",
+"voz": "fraquinho,",
+"start": 65.367,
+"end": 66.436
+},
+{
+"word": "diferencia",
+"voz": "diferencia",
+"start": 66.563,
+"end": 67.411
+},
+{
+"word": "melhor",
+"voz": "melhor",
+"start": 67.457,
+"end": 67.806
+},
+{
+"word": "um",
+"voz": "um",
+"start": 67.887,
+"end": 68.061
+},
+{
+"word": "do",
+"voz": "do",
+"start": 68.131,
+"end": 68.224
+},
+{
+"word": "outro",
+"voz": "outro",
+"start": 68.316,
+"end": 68.711
+},
+{
+"word": "e",
+"voz": "e",
+"start": 68.758,
+"end": 68.85
+},
+{
+"word": "ainda",
+"voz": "ainda",
+"start": 68.874,
+"end": 69.152
+},
+{
+"word": "acerta",
+"voz": "acerta",
+"start": 69.187,
+"end": 69.675
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 69.744,
+"end": 70.046
+},
+{
+"word": "o",
+"voz": "o",
+"start": 70.116,
+"end": 70.139
+},
+{
+"word": "nome",
+"voz": "nome",
+"start": 70.197,
+"end": 70.464
+},
+{
+"word": "do",
+"voz": "do",
+"start": 70.511,
+"end": 70.592
+},
+{
+"word": "cheiro.",
+"voz": "cheiro.",
+"start": 70.65,
+"end": 71.149
+},
+{
+"word": "Agora",
+"voz": "Agora",
+"start": 71.333,
+"end": 71.879
+},
+{
+"word": "vem",
+"voz": "vem",
+"start": 71.937,
+"end": 72.111
+},
+{
+"word": "a",
+"voz": "a",
+"start": 72.181,
+"end": 72.204
+},
+{
+"word": "parte",
+"voz": "parte",
+"start": 72.285,
+"end": 72.657
+},
+{
+"word": "que",
+"voz": "que",
+"start": 72.715,
+"end": 72.819
+},
+{
+"word": "pouca",
+"voz": "pouca",
+"start": 72.901,
+"end": 73.214
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 73.261,
+"end": 73.516
+},
+{
+"word": "sabe,",
+"voz": "sabe,",
+"start": 73.574,
+"end": 74.12
+},
+{
+"word": "porque",
+"voz": "porque",
+"start": 74.166,
+"end": 74.456
+},
+{
+"word": "vários",
+"voz": "vários",
+"start": 74.526,
+"end": 74.874
+},
+{
+"word": "estudos",
+"voz": "estudos",
+"start": 74.956,
+"end": 75.501
+},
+{
+"word": "mostram",
+"voz": "mostram",
+"start": 75.583,
+"end": 76.001
+},
+{
+"word": "que",
+"voz": "que",
+"start": 76.047,
+"end": 76.151
+},
+{
+"word": "o",
+"voz": "o",
+"start": 76.198,
+"end": 76.221
+},
+{
+"word": "olfato",
+"voz": "olfato",
+"start": 76.291,
+"end": 76.836
+},
+{
+"word": "da",
+"voz": "da",
+"start": 76.894,
+"end": 76.976
+},
+{
+"word": "mulher",
+"voz": "mulher",
+"start": 77.022,
+"end": 77.394
+},
+{
+"word": "muda",
+"voz": "muda",
+"start": 77.475,
+"end": 77.997
+},
+{
+"word": "ao",
+"voz": "ao",
+"start": 78.067,
+"end": 78.206
+},
+{
+"word": "longo",
+"voz": "longo",
+"start": 78.253,
+"end": 78.52
+},
+{
+"word": "do",
+"voz": "do",
+"start": 78.566,
+"end": 78.636
+},
+{
+"word": "mês",
+"voz": "mês",
+"start": 78.706,
+"end": 79.112
+},
+{
+"word": "e",
+"voz": "e",
+"start": 79.367,
+"end": 79.495
+},
+{
+"word": "fica",
+"voz": "fica",
+"start": 79.541,
+"end": 79.785
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 79.843,
+"end": 80.041
+},
+{
+"word": "sensível",
+"voz": "sensível",
+"start": 80.064,
+"end": 80.9
+},
+{
+"word": "perto",
+"voz": "perto",
+"start": 80.958,
+"end": 81.283
+},
+{
+"word": "da",
+"voz": "da",
+"start": 81.329,
+"end": 81.434
+},
+{
+"word": "ovulação,",
+"voz": "ovulação,",
+"start": 81.457,
+"end": 82.154
+},
+{
+"word": "principalmente",
+"voz": "principalmente",
+"start": 82.188,
+"end": 82.85
+},
+{
+"word": "pras",
+"voz": "pras",
+"start": 82.908,
+"end": 83.14
+},
+{
+"word": "notas",
+"voz": "notas",
+"start": 83.21,
+"end": 83.535
+},
+{
+"word": "de",
+"voz": "de",
+"start": 83.582,
+"end": 83.628
+},
+{
+"word": "almíscar,",
+"voz": "almíscar,",
+"start": 83.686,
+"end": 84.58
+},
+{
+"word": "aquele",
+"voz": "aquele",
+"start": 84.766,
+"end": 85.056
+},
+{
+"word": "cheirinho",
+"voz": "cheirinho",
+"start": 85.091,
+"end": 85.451
+},
+{
+"word": "de",
+"voz": "de",
+"start": 85.474,
+"end": 85.555
+},
+{
+"word": "pele",
+"voz": "pele",
+"start": 85.602,
+"end": 85.88
+},
+{
+"word": "limpa",
+"voz": "limpa",
+"start": 85.938,
+"end": 86.368
+},
+{
+"word": "que",
+"voz": "que",
+"start": 86.414,
+"end": 86.484
+},
+{
+"word": "tá",
+"voz": "tá",
+"start": 86.542,
+"end": 86.623
+},
+{
+"word": "em",
+"voz": "em",
+"start": 86.67,
+"end": 86.728
+},
+{
+"word": "muito",
+"voz": "muito",
+"start": 86.774,
+"end": 87.111
+},
+{
+"word": "perfume.",
+"voz": "perfume.",
+"start": 87.146,
+"end": 87.9
+},
+{
+"word": "Então,",
+"voz": "Então,",
+"start": 88.002,
+"end": 88.408
+},
+{
+"word": "amiga,",
+"voz": "amiga,",
+"start": 88.431,
+"end": 88.977
+},
+{
+"word": "se",
+"voz": "se",
+"start": 89.163,
+"end": 89.511
+},
+{
+"word": "em",
+"voz": "em",
+"start": 89.604,
+"end": 89.767
+},
+{
+"word": "certos",
+"voz": "certos",
+"start": 89.825,
+"end": 90.324
+},
+{
+"word": "dias",
+"voz": "dias",
+"start": 90.359,
+"end": 90.928
+},
+{
+"word": "o",
+"voz": "o",
+"start": 91.09,
+"end": 91.218
+},
+{
+"word": "perfume",
+"voz": "perfume",
+"start": 91.288,
+"end": 91.764
+},
+{
+"word": "do",
+"voz": "do",
+"start": 91.81,
+"end": 91.88
+},
+{
+"word": "boy",
+"voz": "bói",
+"start": 91.949,
+"end": 92.286
+},
+{
+"word": "parece",
+"voz": "parece",
+"start": 92.356,
+"end": 92.75
+},
+{
+"word": "forte",
+"voz": "forte",
+"start": 92.878,
+"end": 93.342
+},
+{
+"word": "demais,",
+"voz": "demais,",
+"start": 93.401,
+"end": 94.004
+},
+{
+"word": "talvez",
+"voz": "talvez",
+"start": 94.039,
+"end": 94.353
+},
+{
+"word": "ele",
+"voz": "ele",
+"start": 94.411,
+"end": 94.527
+},
+{
+"word": "nem",
+"voz": "nem",
+"start": 94.585,
+"end": 94.712
+},
+{
+"word": "tenha",
+"voz": "tenha",
+"start": 94.771,
+"end": 94.979
+},
+{
+"word": "exagerado,",
+"voz": "exagerado,",
+"start": 95.026,
+"end": 96.094
+},
+{
+"word": "é",
+"voz": "é",
+"start": 96.25,
+"end": 96.297
+},
+{
+"word": "você",
+"voz": "você",
+"start": 96.367,
+"end": 96.564
+},
+{
+"word": "que",
+"voz": "que",
+"start": 96.645,
+"end": 96.715
+},
+{
+"word": "tá",
+"voz": "tá",
+"start": 96.761,
+"end": 96.854
+},
+{
+"word": "no",
+"voz": "no",
+"start": 96.912,
+"end": 96.97
+},
+{
+"word": "modo",
+"voz": "modo",
+"start": 97.017,
+"end": 97.272
+},
+{
+"word": "HD,",
+"voz": "agá-dê,",
+"start": 97.295,
+"end": 98.02
+},
+{
+"word": "e",
+"voz": "e",
+"start": 98.103,
+"end": 98.231
+},
+{
+"word": "isso",
+"voz": "isso",
+"start": 98.254,
+"end": 98.44
+},
+{
+"word": "explica",
+"voz": "explica",
+"start": 98.463,
+"end": 98.835
+},
+{
+"word": "muita",
+"voz": "muita",
+"start": 98.881,
+"end": 99.125
+},
+{
+"word": "coisa,",
+"voz": "coisa,",
+"start": 99.206,
+"end": 99.613
+},
+{
+"word": "tipo",
+"voz": "tipo",
+"start": 99.636,
+"end": 99.857
+},
+{
+"word": "quando",
+"voz": "quando",
+"start": 99.903,
+"end": 100.066
+},
+{
+"word": "você",
+"voz": "você",
+"start": 100.1,
+"end": 100.275
+},
+{
+"word": "pergunta",
+"voz": "pergunta",
+"start": 100.344,
+"end": 100.762
+},
+{
+"word": "\"tá",
+"voz": "\"tá",
+"start": 100.785,
+"end": 100.925
+},
+{
+"word": "sentindo",
+"voz": "sentindo",
+"start": 100.994,
+"end": 101.377
+},
+{
+"word": "esse",
+"voz": "esse",
+"start": 101.401,
+"end": 101.586
+},
+{
+"word": "cheiro?\"",
+"voz": "cheiro?\"",
+"start": 101.633,
+"end": 102.028
+},
+{
+"word": "e",
+"voz": "e",
+"start": 102.086,
+"end": 102.109
+},
+{
+"word": "ele",
+"voz": "ele",
+"start": 102.132,
+"end": 102.26
+},
+{
+"word": "responde",
+"voz": "responde",
+"start": 102.295,
+"end": 102.875
+},
+{
+"word": "\"que",
+"voz": "\"que",
+"start": 103.03,
+"end": 103.289
+},
+{
+"word": "cheiro?\".",
+"voz": "cheiro?\".",
+"start": 103.359,
+"end": 103.98
+},
+{
+"word": "Calma,",
+"voz": "Calma,",
+"start": 104.085,
+"end": 104.794
+},
+{
+"word": "que",
+"voz": "que",
+"start": 104.875,
+"end": 104.991
+},
+{
+"word": "ele",
+"voz": "ele",
+"start": 105.014,
+"end": 105.154
+},
+{
+"word": "não",
+"voz": "não",
+"start": 105.2,
+"end": 105.304
+},
+{
+"word": "tá",
+"voz": "tá",
+"start": 105.351,
+"end": 105.444
+},
+{
+"word": "te",
+"voz": "te",
+"start": 105.513,
+"end": 105.571
+},
+{
+"word": "ignorando,",
+"voz": "ignorando,",
+"start": 105.606,
+"end": 106.326
+},
+{
+"word": "ele",
+"voz": "ele",
+"start": 106.384,
+"end": 106.582
+},
+{
+"word": "só",
+"voz": "só",
+"start": 106.628,
+"end": 106.744
+},
+{
+"word": "veio",
+"voz": "veio",
+"start": 106.814,
+"end": 107.034
+},
+{
+"word": "com",
+"voz": "com",
+"start": 107.069,
+"end": 107.197
+},
+{
+"word": "menos",
+"voz": "menos",
+"start": 107.232,
+"end": 107.464
+},
+{
+"word": "equipamento",
+"voz": "equipamento",
+"start": 107.51,
+"end": 108.149
+},
+{
+"word": "mesmo,",
+"voz": "mesmo,",
+"start": 108.207,
+"end": 108.718
+},
+{
+"word": "enquanto",
+"voz": "enquanto",
+"start": 108.858,
+"end": 109.276
+},
+{
+"word": "você",
+"voz": "você",
+"start": 109.323,
+"end": 109.532
+},
+{
+"word": "percebe",
+"voz": "percebe",
+"start": 109.659,
+"end": 110.263
+},
+{
+"word": "a",
+"voz": "a",
+"start": 110.298,
+"end": 110.321
+},
+{
+"word": "nota",
+"voz": "nota",
+"start": 110.402,
+"end": 110.693
+},
+{
+"word": "que",
+"voz": "que",
+"start": 110.739,
+"end": 110.844
+},
+{
+"word": "muda",
+"voz": "muda",
+"start": 110.902,
+"end": 111.169
+},
+{
+"word": "depois",
+"voz": "depois",
+"start": 111.215,
+"end": 111.575
+},
+{
+"word": "de",
+"voz": "de",
+"start": 111.621,
+"end": 111.68
+},
+{
+"word": "uma",
+"voz": "uma",
+"start": 111.726,
+"end": 111.97
+},
+{
+"word": "hora",
+"voz": "hora",
+"start": 112.028,
+"end": 112.353
+},
+{
+"word": "e",
+"voz": "e",
+"start": 112.376,
+"end": 112.399
+},
+{
+"word": "sabe",
+"voz": "sabe",
+"start": 112.457,
+"end": 112.759
+},
+{
+"word": "na",
+"voz": "na",
+"start": 112.794,
+"end": 112.91
+},
+{
+"word": "hora",
+"voz": "hora",
+"start": 112.968,
+"end": 113.142
+},
+{
+"word": "quando",
+"voz": "quando",
+"start": 113.189,
+"end": 113.398
+},
+{
+"word": "o",
+"voz": "o",
+"start": 113.421,
+"end": 113.444
+},
+{
+"word": "cheiro",
+"voz": "cheiro",
+"start": 113.491,
+"end": 113.781
+},
+{
+"word": "não",
+"voz": "não",
+"start": 113.827,
+"end": 113.943
+},
+{
+"word": "é",
+"voz": "é",
+"start": 114.013,
+"end": 114.048
+},
+{
+"word": "dele,",
+"voz": "dele,",
+"start": 114.141,
+"end": 114.675
+},
+{
+"word": "e",
+"voz": "e",
+"start": 114.733,
+"end": 114.895
+},
+{
+"word": "aí,",
+"voz": "aí,",
+"start": 114.93,
+"end": 115.104
+},
+{
+"word": "querido,",
+"voz": "querido,",
+"start": 115.128,
+"end": 115.499
+},
+{
+"word": "pode",
+"voz": "pode",
+"start": 115.534,
+"end": 115.801
+},
+{
+"word": "ir",
+"voz": "ir",
+"start": 115.824,
+"end": 115.871
+},
+{
+"word": "se",
+"voz": "se",
+"start": 115.929,
+"end": 116.022
+},
+{
+"word": "explicando.",
+"voz": "explicando.",
+"start": 116.056,
+"end": 116.8
+},
+{
+"word": "Por",
+"voz": "Por",
+"start": 117.09,
+"end": 117.264
+},
+{
+"word": "isso",
+"voz": "isso",
+"start": 117.31,
+"end": 117.461
+},
+{
+"word": "a",
+"voz": "a",
+"start": 117.485,
+"end": 117.508
+},
+{
+"word": "gente",
+"voz": "gente",
+"start": 117.554,
+"end": 117.775
+},
+{
+"word": "tem",
+"voz": "tem",
+"start": 117.81,
+"end": 117.949
+},
+{
+"word": "todo",
+"voz": "todo",
+"start": 118.007,
+"end": 118.251
+},
+{
+"word": "o",
+"voz": "o",
+"start": 118.274,
+"end": 118.297
+},
+{
+"word": "direito",
+"voz": "direito",
+"start": 118.355,
+"end": 118.738
+},
+{
+"word": "de",
+"voz": "de",
+"start": 118.796,
+"end": 118.866
+},
+{
+"word": "ter",
+"voz": "ter",
+"start": 118.924,
+"end": 119.052
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 119.11,
+"end": 119.307
+},
+{
+"word": "perfume",
+"voz": "perfume",
+"start": 119.389,
+"end": 119.876
+},
+{
+"word": "que",
+"voz": "que",
+"start": 119.923,
+"end": 120.062
+},
+{
+"word": "ele,",
+"voz": "ele,",
+"start": 120.19,
+"end": 120.584
+},
+{
+"word": "porque",
+"voz": "porque",
+"start": 120.77,
+"end": 121.014
+},
+{
+"word": "nariz",
+"voz": "nariz",
+"start": 121.06,
+"end": 121.327
+},
+{
+"word": "premium",
+"voz": "prêmium",
+"start": 121.42,
+"end": 121.803
+},
+{
+"word": "não",
+"voz": "não",
+"start": 121.861,
+"end": 122.024
+},
+{
+"word": "se",
+"voz": "se",
+"start": 122.07,
+"end": 122.152
+},
+{
+"word": "contenta",
+"voz": "contenta",
+"start": 122.21,
+"end": 122.686
+},
+{
+"word": "com",
+"voz": "com",
+"start": 122.732,
+"end": 122.86
+},
+{
+"word": "um",
+"voz": "um",
+"start": 122.918,
+"end": 122.976
+},
+{
+"word": "perfume",
+"voz": "perfume",
+"start": 123.034,
+"end": 123.533
+},
+{
+"word": "só,",
+"voz": "só,",
+"start": 123.591,
+"end": 124.032
+},
+{
+"word": "e",
+"voz": "e",
+"start": 124.218,
+"end": 124.346
+},
+{
+"word": "da",
+"voz": "da",
+"start": 124.404,
+"end": 124.497
+},
+{
+"word": "próxima",
+"voz": "próxima",
+"start": 124.543,
+"end": 124.903
+},
+{
+"word": "vez",
+"voz": "vez",
+"start": 124.95,
+"end": 125.1
+},
+{
+"word": "que",
+"voz": "que",
+"start": 125.17,
+"end": 125.251
+},
+{
+"word": "reclamarem",
+"voz": "reclamarem",
+"start": 125.286,
+"end": 125.855
+},
+{
+"word": "da",
+"voz": "da",
+"start": 125.902,
+"end": 125.971
+},
+{
+"word": "sua",
+"voz": "sua",
+"start": 126.006,
+"end": 126.134
+},
+{
+"word": "coleção,",
+"voz": "coleção,",
+"start": 126.169,
+"end": 126.923
+},
+{
+"word": "explica",
+"voz": "explica",
+"start": 127.009,
+"end": 127.485
+},
+{
+"word": "que",
+"voz": "que",
+"start": 127.543,
+"end": 127.647
+},
+{
+"word": "são",
+"voz": "são",
+"start": 127.705,
+"end": 127.879
+},
+{
+"word": "quase",
+"voz": "quase",
+"start": 127.926,
+"end": 128.193
+},
+{
+"word": "cinquenta",
+"voz": "cinquenta",
+"start": 128.239,
+"end": 128.634
+},
+{
+"word": "por",
+"voz": "por",
+"start": 128.68,
+"end": 128.808
+},
+{
+"word": "cento",
+"voz": "cento",
+"start": 128.843,
+"end": 129.157
+},
+{
+"word": "mais",
+"voz": "mais",
+"start": 129.215,
+"end": 129.389
+},
+{
+"word": "neurônios",
+"voz": "neurônios",
+"start": 129.435,
+"end": 129.911
+},
+{
+"word": "pedindo",
+"voz": "pedindo",
+"start": 129.969,
+"end": 130.306
+},
+{
+"word": "variedade,",
+"voz": "variedade,",
+"start": 130.352,
+"end": 131.153
+},
+{
+"word": "e",
+"voz": "e",
+"start": 131.239,
+"end": 131.378
+},
+{
+"word": "quem",
+"voz": "quem",
+"start": 131.448,
+"end": 131.61
+},
+{
+"word": "não",
+"voz": "não",
+"start": 131.634,
+"end": 131.738
+},
+{
+"word": "gostar",
+"voz": "gostar",
+"start": 131.785,
+"end": 132.214
+},
+{
+"word": "vai",
+"voz": "vai",
+"start": 132.284,
+"end": 132.4
+},
+{
+"word": "reclamar",
+"voz": "reclamar",
+"start": 132.423,
+"end": 132.899
+},
+{
+"word": "com",
+"voz": "com",
+"start": 132.969,
+"end": 133.096
+},
+{
+"word": "a",
+"voz": "a",
+"start": 133.166,
+"end": 133.189
+},
+{
+"word": "UFRJ.",
+"voz": "u-éfe-érre-jóta.",
+"start": 133.271,
+"end": 134.908
+},
+{
+"word": "E",
+"voz": "E",
+"start": 134.982,
+"end": 135.144
+},
+{
+"word": "homem,",
+"voz": "homem,",
+"start": 135.237,
+"end": 135.492
+},
+{
+"word": "não",
+"voz": "não",
+"start": 135.516,
+"end": 135.632
+},
+{
+"word": "fica",
+"voz": "fica",
+"start": 135.678,
+"end": 135.91
+},
+{
+"word": "triste",
+"voz": "triste",
+"start": 135.945,
+"end": 136.224
+},
+{
+"word": "não,",
+"voz": "não,",
+"start": 136.305,
+"end": 136.514
+},
+{
+"word": "tá?",
+"voz": "tá?",
+"start": 136.561,
+"end": 136.921
+},
+{
+"word": "Porque",
+"voz": "Porque",
+"start": 137.141,
+"end": 137.501
+},
+{
+"word": "isso",
+"voz": "isso",
+"start": 137.536,
+"end": 137.722
+},
+{
+"word": "só",
+"voz": "só",
+"start": 137.768,
+"end": 137.873
+},
+{
+"word": "quer",
+"voz": "quer",
+"start": 137.942,
+"end": 138.082
+},
+{
+"word": "dizer",
+"voz": "dizer",
+"start": 138.116,
+"end": 138.476
+},
+{
+"word": "que",
+"voz": "que",
+"start": 138.569,
+"end": 138.674
+},
+{
+"word": "ela",
+"voz": "ela",
+"start": 138.697,
+"end": 138.813
+},
+{
+"word": "vai",
+"voz": "vai",
+"start": 138.859,
+"end": 138.975
+},
+{
+"word": "notar",
+"voz": "notar",
+"start": 139.01,
+"end": 139.335
+},
+{
+"word": "tudo,",
+"voz": "tudo,",
+"start": 139.417,
+"end": 139.951
+},
+{
+"word": "então",
+"voz": "então",
+"start": 140.206,
+"end": 140.775
+},
+{
+"word": "escolhe",
+"voz": "escolhe",
+"start": 140.833,
+"end": 141.239
+},
+{
+"word": "bem",
+"voz": "bem",
+"start": 141.309,
+"end": 141.53
+},
+{
+"word": "o",
+"voz": "o",
+"start": 141.576,
+"end": 141.599
+},
+{
+"word": "seu",
+"voz": "seu",
+"start": 141.646,
+"end": 141.773
+},
+{
+"word": "perfume",
+"voz": "perfume",
+"start": 141.82,
+"end": 142.47
+},
+{
+"word": "e",
+"voz": "e",
+"start": 142.517,
+"end": 142.644
+},
+{
+"word": "já",
+"voz": "já",
+"start": 142.714,
+"end": 142.818
+},
+{
+"word": "comenta",
+"voz": "comenta",
+"start": 142.888,
+"end": 143.341
+},
+{
+"word": "aqui",
+"voz": "aqui",
+"start": 143.364,
+"end": 143.573
+},
+{
+"word": "embaixo:",
+"voz": "embaixo:",
+"start": 143.596,
+"end": 144.11
+},
+{
+"word": "na",
+"voz": "na",
+"start": 144.235,
+"end": 144.339
+},
+{
+"word": "sua",
+"voz": "sua",
+"start": 144.386,
+"end": 144.548
+},
+{
+"word": "casa,",
+"voz": "casa,",
+"start": 144.606,
+"end": 145.152
+},
+{
+"word": "quem",
+"voz": "quem",
+"start": 145.28,
+"end": 145.442
+},
+{
+"word": "tem",
+"voz": "tem",
+"start": 145.5,
+"end": 145.628
+},
+{
+"word": "o",
+"voz": "o",
+"start": 145.674,
+"end": 145.698
+},
+{
+"word": "melhor",
+"voz": "melhor",
+"start": 145.732,
+"end": 146.011
+},
+{
+"word": "nariz?",
+"voz": "nariz?",
+"start": 146.057,
+"end": 146.81
+}
+]
+}

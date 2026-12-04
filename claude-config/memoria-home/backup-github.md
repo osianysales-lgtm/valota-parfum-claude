@@ -14,3 +14,5 @@ Backup em github.com/osianysales-lgtm/valota-parfum-claude (repo PÚBLICO em 29/
 - Usa `git add --ignore-removal`: o que ela apaga do Mac pra liberar espaço (outputs, referências) continua no GitHub. Vídeos/PNG/MP3 de output e .env não sobem (.gitignore).
 
 **How to apply:** antes de ela apagar pastas por falta de espaço, rodar o backup. Ver [[moldes-video-pasta-propria]].
+
+**01/12/2026:** a pasta ClaudCode ficou vazia quando EU rodei o script (com bash, de fora da pasta). Ela NÃO apagou; achei que tinha sido ela por um mal-entendido. Restaurei do GitHub no mesmo lugar (~/Downloads/ClaudCode). Ver [[nunca-apagar-nada]].

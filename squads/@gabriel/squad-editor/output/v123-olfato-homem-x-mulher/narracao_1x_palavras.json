@@ -1,0 +1,2012 @@
+{
+  "fonte": "elevenlabs",
+  "voz": "Osiany Sales v2",
+  "voice_id": "LajrwgPkHCxzLCvnEwi7",
+  "palavras": [
+    {
+      "word": "Olha",
+      "start": 0,
+      "end": 0.418
+    },
+    {
+      "word": "a",
+      "start": 0.441,
+      "end": 0.499
+    },
+    {
+      "word": "polêmica:",
+      "start": 0.569,
+      "end": 1.3
+    },
+    {
+      "word": "quem",
+      "start": 1.382,
+      "end": 1.579
+    },
+    {
+      "word": "tem",
+      "start": 1.637,
+      "end": 1.788
+    },
+    {
+      "word": "o",
+      "start": 1.811,
+      "end": 1.834
+    },
+    {
+      "word": "melhor",
+      "start": 1.869,
+      "end": 2.183
+    },
+    {
+      "word": "olfato,",
+      "start": 2.241,
+      "end": 2.937
+    },
+    {
+      "word": "o",
+      "start": 3.03,
+      "end": 3.111
+    },
+    {
+      "word": "homem",
+      "start": 3.158,
+      "end": 3.529
+    },
+    {
+      "word": "ou",
+      "start": 3.657,
+      "end": 3.715
+    },
+    {
+      "word": "a",
+      "start": 3.75,
+      "end": 3.773
+    },
+    {
+      "word": "mulher?",
+      "start": 3.82,
+      "end": 4.249
+    },
+    {
+      "word": "Porque",
+      "start": 4.656,
+      "end": 4.934
+    },
+    {
+      "word": "a",
+      "start": 4.969,
+      "end": 5.004
+    },
+    {
+      "word": "ciência",
+      "start": 5.027,
+      "end": 5.352
+    },
+    {
+      "word": "já",
+      "start": 5.399,
+      "end": 5.492
+    },
+    {
+      "word": "respondeu,",
+      "start": 5.538,
+      "end": 6.304
+    },
+    {
+      "word": "e",
+      "start": 6.49,
+      "end": 6.618
+    },
+    {
+      "word": "tem",
+      "start": 6.676,
+      "end": 6.827
+    },
+    {
+      "word": "gente",
+      "start": 6.873,
+      "end": 7.14
+    },
+    {
+      "word": "que",
+      "start": 7.187,
+      "end": 7.256
+    },
+    {
+      "word": "não",
+      "start": 7.303,
+      "end": 7.407
+    },
+    {
+      "word": "vai",
+      "start": 7.442,
+      "end": 7.535
+    },
+    {
+      "word": "gostar",
+      "start": 7.581,
+      "end": 7.883
+    },
+    {
+      "word": "nadinha.",
+      "start": 7.93,
+      "end": 8.557
+    },
+    {
+      "word": "E",
+      "start": 8.893,
+      "end": 9.021
+    },
+    {
+      "word": "a",
+      "start": 9.102,
+      "end": 9.125
+    },
+    {
+      "word": "resposta",
+      "start": 9.183,
+      "end": 9.857
+    },
+    {
+      "word": "veio",
+      "start": 9.95,
+      "end": 10.275
+    },
+    {
+      "word": "de",
+      "start": 10.321,
+      "end": 10.379
+    },
+    {
+      "word": "uma",
+      "start": 10.403,
+      "end": 10.53
+    },
+    {
+      "word": "pesquisa",
+      "start": 10.577,
+      "end": 11.006
+    },
+    {
+      "word": "brasileira,",
+      "start": 11.053,
+      "end": 11.831
+    },
+    {
+      "word": "da",
+      "start": 11.993,
+      "end": 12.167
+    },
+    {
+      "word": "u-éfe-érre-jóta,",
+      "start": 12.225,
+      "end": 14.129
+    },
+    {
+      "word": "onde",
+      "start": 14.466,
+      "end": 14.791
+    },
+    {
+      "word": "os",
+      "start": 14.826,
+      "end": 14.896
+    },
+    {
+      "word": "pesquisadores",
+      "start": 14.965,
+      "end": 15.952
+    },
+    {
+      "word": "contaram",
+      "start": 16.08,
+      "end": 16.718
+    },
+    {
+      "word": "as",
+      "start": 16.811,
+      "end": 16.997
+    },
+    {
+      "word": "células",
+      "start": 17.043,
+      "end": 17.635
+    },
+    {
+      "word": "da",
+      "start": 17.694,
+      "end": 17.786
+    },
+    {
+      "word": "parte",
+      "start": 17.844,
+      "end": 18.158
+    },
+    {
+      "word": "do",
+      "start": 18.204,
+      "end": 18.297
+    },
+    {
+      "word": "cérebro",
+      "start": 18.344,
+      "end": 18.982
+    },
+    {
+      "word": "que",
+      "start": 19.389,
+      "end": 19.528
+    },
+    {
+      "word": "processa",
+      "start": 19.574,
+      "end": 20.306
+    },
+    {
+      "word": "o",
+      "start": 20.399,
+      "end": 20.538
+    },
+    {
+      "word": "cheiro,",
+      "start": 20.584,
+      "end": 21.13
+    },
+    {
+      "word": "o",
+      "start": 21.351,
+      "end": 21.478
+    },
+    {
+      "word": "bulbo",
+      "start": 21.571,
+      "end": 21.966
+    },
+    {
+      "word": "olfatório.",
+      "start": 21.989,
+      "end": 22.883
+    },
+    {
+      "word": "E,",
+      "start": 23.22,
+      "end": 23.742
+    },
+    {
+      "word": "em",
+      "start": 23.766,
+      "end": 23.951
+    },
+    {
+      "word": "média,",
+      "start": 24.009,
+      "end": 24.532
+    },
+    {
+      "word": "as",
+      "start": 24.567,
+      "end": 24.729
+    },
+    {
+      "word": "mulheres",
+      "start": 24.787,
+      "end": 25.194
+    },
+    {
+      "word": "tinham",
+      "start": 25.217,
+      "end": 25.484
+    },
+    {
+      "word": "quase",
+      "start": 25.542,
+      "end": 25.832
+    },
+    {
+      "word": "cinquenta",
+      "start": 25.913,
+      "end": 26.471
+    },
+    {
+      "word": "por",
+      "start": 26.529,
+      "end": 26.668
+    },
+    {
+      "word": "cento",
+      "start": 26.726,
+      "end": 27.04
+    },
+    {
+      "word": "mais",
+      "start": 27.098,
+      "end": 27.307
+    },
+    {
+      "word": "neurônios",
+      "start": 27.376,
+      "end": 27.922
+    },
+    {
+      "word": "ali",
+      "start": 27.992,
+      "end": 28.201
+    },
+    {
+      "word": "do",
+      "start": 28.247,
+      "end": 28.328
+    },
+    {
+      "word": "que",
+      "start": 28.386,
+      "end": 28.502
+    },
+    {
+      "word": "os",
+      "start": 28.549,
+      "end": 28.653
+    },
+    {
+      "word": "homens,",
+      "start": 28.723,
+      "end": 29.315
+    },
+    {
+      "word": "ou",
+      "start": 29.501,
+      "end": 29.629
+    },
+    {
+      "word": "seja,",
+      "start": 29.698,
+      "end": 30.116
+    },
+    {
+      "word": "amigas,",
+      "start": 30.186,
+      "end": 30.824
+    },
+    {
+      "word": "a",
+      "start": 30.952,
+      "end": 30.987
+    },
+    {
+      "word": "gente",
+      "start": 31.045,
+      "end": 31.289
+    },
+    {
+      "word": "ganha",
+      "start": 31.347,
+      "end": 31.579
+    },
+    {
+      "word": "deles",
+      "start": 31.637,
+      "end": 31.893
+    },
+    {
+      "word": "nisso",
+      "start": 31.962,
+      "end": 32.264
+    },
+    {
+      "word": "também,",
+      "start": 32.322,
+      "end": 32.868
+    },
+    {
+      "word": "e",
+      "start": 33.274,
+      "end": 33.402
+    },
+    {
+      "word": "o",
+      "start": 33.449,
+      "end": 33.495
+    },
+    {
+      "word": "mais",
+      "start": 33.553,
+      "end": 33.704
+    },
+    {
+      "word": "provável",
+      "start": 33.75,
+      "end": 34.273
+    },
+    {
+      "word": "é",
+      "start": 34.354,
+      "end": 34.389
+    },
+    {
+      "word": "que",
+      "start": 34.459,
+      "end": 34.528
+    },
+    {
+      "word": "a",
+      "start": 34.563,
+      "end": 34.586
+    },
+    {
+      "word": "gente",
+      "start": 34.633,
+      "end": 34.935
+    },
+    {
+      "word": "já",
+      "start": 34.993,
+      "end": 35.097
+    },
+    {
+      "word": "nasça",
+      "start": 35.167,
+      "end": 35.504
+    },
+    {
+      "word": "assim,",
+      "start": 35.527,
+      "end": 36.038
+    },
+    {
+      "word": "é",
+      "start": 36.328,
+      "end": 36.386
+    },
+    {
+      "word": "de",
+      "start": 36.525,
+      "end": 36.595
+    },
+    {
+      "word": "fábrica,",
+      "start": 36.688,
+      "end": 37.175
+    },
+    {
+      "word": "viu?",
+      "start": 37.21,
+      "end": 37.593
+    },
+    {
+      "word": "E",
+      "start": 38.232,
+      "end": 38.325
+    },
+    {
+      "word": "não",
+      "start": 38.418,
+      "end": 38.557
+    },
+    {
+      "word": "é",
+      "start": 38.615,
+      "end": 38.65
+    },
+    {
+      "word": "só",
+      "start": 38.719,
+      "end": 38.847
+    },
+    {
+      "word": "esse",
+      "start": 38.917,
+      "end": 39.103
+    },
+    {
+      "word": "estudo,",
+      "start": 39.126,
+      "end": 39.671
+    },
+    {
+      "word": "porque",
+      "start": 39.695,
+      "end": 39.962
+    },
+    {
+      "word": "nos",
+      "start": 40.02,
+      "end": 40.159
+    },
+    {
+      "word": "anos",
+      "start": 40.217,
+      "end": 40.38
+    },
+    {
+      "word": "oitenta",
+      "start": 40.438,
+      "end": 40.949
+    },
+    {
+      "word": "a",
+      "start": 40.972,
+      "end": 40.995
+    },
+    {
+      "word": "Néchonal",
+      "start": 41.041,
+      "end": 41.494
+    },
+    {
+      "word": "Geográfic",
+      "start": 41.552,
+      "end": 42.11
+    },
+    {
+      "word": "mandou",
+      "start": 42.237,
+      "end": 42.539
+    },
+    {
+      "word": "amostras",
+      "start": 42.597,
+      "end": 43.096
+    },
+    {
+      "word": "de",
+      "start": 43.154,
+      "end": 43.247
+    },
+    {
+      "word": "cheiro",
+      "start": 43.305,
+      "end": 43.607
+    },
+    {
+      "word": "pros",
+      "start": 43.642,
+      "end": 43.816
+    },
+    {
+      "word": "leitores",
+      "start": 43.874,
+      "end": 44.478
+    },
+    {
+      "word": "e",
+      "start": 44.942,
+      "end": 45.082
+    },
+    {
+      "word": "recebeu",
+      "start": 45.128,
+      "end": 45.569
+    },
+    {
+      "word": "um",
+      "start": 45.697,
+      "end": 45.825
+    },
+    {
+      "word": "milhão",
+      "start": 45.883,
+      "end": 46.243
+    },
+    {
+      "word": "e",
+      "start": 46.289,
+      "end": 46.312
+    },
+    {
+      "word": "meio",
+      "start": 46.382,
+      "end": 46.637
+    },
+    {
+      "word": "de",
+      "start": 46.684,
+      "end": 46.765
+    },
+    {
+      "word": "respostas,",
+      "start": 46.812,
+      "end": 47.88
+    },
+    {
+      "word": "numa",
+      "start": 48.216,
+      "end": 48.425
+    },
+    {
+      "word": "das",
+      "start": 48.483,
+      "end": 48.634
+    },
+    {
+      "word": "maiores",
+      "start": 48.704,
+      "end": 49.133
+    },
+    {
+      "word": "pesquisas",
+      "start": 49.203,
+      "end": 49.784
+    },
+    {
+      "word": "de",
+      "start": 49.842,
+      "end": 49.9
+    },
+    {
+      "word": "olfato",
+      "start": 49.958,
+      "end": 50.457
+    },
+    {
+      "word": "da",
+      "start": 50.515,
+      "end": 50.596
+    },
+    {
+      "word": "história.",
+      "start": 50.62,
+      "end": 51.374
+    },
+    {
+      "word": "E",
+      "start": 51.781,
+      "end": 51.873
+    },
+    {
+      "word": "adivinha",
+      "start": 51.943,
+      "end": 52.524
+    },
+    {
+      "word": "quem",
+      "start": 52.593,
+      "end": 52.756
+    },
+    {
+      "word": "mais",
+      "start": 52.814,
+      "end": 53.104
+    },
+    {
+      "word": "acertou",
+      "start": 53.162,
+      "end": 53.603
+    },
+    {
+      "word": "os",
+      "start": 53.627,
+      "end": 53.685
+    },
+    {
+      "word": "cheiros?",
+      "start": 53.708,
+      "end": 54.509
+    },
+    {
+      "word": "Nós,",
+      "start": 54.695,
+      "end": 55.217
+    },
+    {
+      "word": "as",
+      "start": 55.264,
+      "end": 55.391
+    },
+    {
+      "word": "mulheres,",
+      "start": 55.461,
+      "end": 55.925
+    },
+    {
+      "word": "claro.",
+      "start": 55.949,
+      "end": 56.541
+    },
+    {
+      "word": "Já",
+      "start": 57.005,
+      "end": 57.272
+    },
+    {
+      "word": "em",
+      "start": 57.365,
+      "end": 57.411
+    },
+    {
+      "word": "dois",
+      "start": 57.469,
+      "end": 57.748
+    },
+    {
+      "word": "mil",
+      "start": 57.876,
+      "end": 58.073
+    },
+    {
+      "word": "e",
+      "start": 58.108,
+      "end": 58.154
+    },
+    {
+      "word": "dezenove,",
+      "start": 58.201,
+      "end": 59.048
+    },
+    {
+      "word": "uma",
+      "start": 59.211,
+      "end": 59.397
+    },
+    {
+      "word": "revisão",
+      "start": 59.443,
+      "end": 59.966
+    },
+    {
+      "word": "juntou",
+      "start": 60,
+      "end": 60.36
+    },
+    {
+      "word": "milhares",
+      "start": 60.418,
+      "end": 61.08
+    },
+    {
+      "word": "de",
+      "start": 61.115,
+      "end": 61.185
+    },
+    {
+      "word": "testes",
+      "start": 61.277,
+      "end": 61.974
+    },
+    {
+      "word": "e",
+      "start": 62.102,
+      "end": 62.23
+    },
+    {
+      "word": "chegou",
+      "start": 62.276,
+      "end": 62.578
+    },
+    {
+      "word": "na",
+      "start": 62.624,
+      "end": 62.706
+    },
+    {
+      "word": "mesma",
+      "start": 62.775,
+      "end": 63.135
+    },
+    {
+      "word": "conclusão,",
+      "start": 63.182,
+      "end": 64.122
+    },
+    {
+      "word": "porque",
+      "start": 64.412,
+      "end": 64.714
+    },
+    {
+      "word": "em",
+      "start": 64.749,
+      "end": 64.807
+    },
+    {
+      "word": "média",
+      "start": 64.865,
+      "end": 65.283
+    },
+    {
+      "word": "a",
+      "start": 65.306,
+      "end": 65.329
+    },
+    {
+      "word": "gente",
+      "start": 65.376,
+      "end": 65.643
+    },
+    {
+      "word": "ganha",
+      "start": 65.701,
+      "end": 65.991
+    },
+    {
+      "word": "em",
+      "start": 66.026,
+      "end": 66.107
+    },
+    {
+      "word": "tudo:",
+      "start": 66.235,
+      "end": 66.792
+    },
+    {
+      "word": "sente",
+      "start": 67.083,
+      "end": 67.582
+    },
+    {
+      "word": "o",
+      "start": 67.652,
+      "end": 67.71
+    },
+    {
+      "word": "cheiro",
+      "start": 67.756,
+      "end": 68.081
+    },
+    {
+      "word": "mais",
+      "start": 68.139,
+      "end": 68.36
+    },
+    {
+      "word": "fraquinho,",
+      "start": 68.487,
+      "end": 69.556
+    },
+    {
+      "word": "diferencia",
+      "start": 69.683,
+      "end": 70.531
+    },
+    {
+      "word": "melhor",
+      "start": 70.577,
+      "end": 70.926
+    },
+    {
+      "word": "um",
+      "start": 71.007,
+      "end": 71.181
+    },
+    {
+      "word": "do",
+      "start": 71.251,
+      "end": 71.344
+    },
+    {
+      "word": "outro",
+      "start": 71.436,
+      "end": 71.831
+    },
+    {
+      "word": "e",
+      "start": 71.878,
+      "end": 71.97
+    },
+    {
+      "word": "ainda",
+      "start": 71.994,
+      "end": 72.272
+    },
+    {
+      "word": "acerta",
+      "start": 72.307,
+      "end": 72.795
+    },
+    {
+      "word": "mais",
+      "start": 72.864,
+      "end": 73.166
+    },
+    {
+      "word": "o",
+      "start": 73.236,
+      "end": 73.259
+    },
+    {
+      "word": "nome",
+      "start": 73.317,
+      "end": 73.584
+    },
+    {
+      "word": "do",
+      "start": 73.631,
+      "end": 73.712
+    },
+    {
+      "word": "cheiro.",
+      "start": 73.77,
+      "end": 74.269
+    },
+    {
+      "word": "Agora",
+      "start": 74.803,
+      "end": 75.349
+    },
+    {
+      "word": "vem",
+      "start": 75.407,
+      "end": 75.581
+    },
+    {
+      "word": "a",
+      "start": 75.651,
+      "end": 75.674
+    },
+    {
+      "word": "parte",
+      "start": 75.755,
+      "end": 76.127
+    },
+    {
+      "word": "que",
+      "start": 76.185,
+      "end": 76.289
+    },
+    {
+      "word": "pouca",
+      "start": 76.371,
+      "end": 76.684
+    },
+    {
+      "word": "gente",
+      "start": 76.731,
+      "end": 76.986
+    },
+    {
+      "word": "sabe,",
+      "start": 77.044,
+      "end": 77.59
+    },
+    {
+      "word": "porque",
+      "start": 77.636,
+      "end": 77.926
+    },
+    {
+      "word": "vários",
+      "start": 77.996,
+      "end": 78.344
+    },
+    {
+      "word": "estudos",
+      "start": 78.426,
+      "end": 78.971
+    },
+    {
+      "word": "mostram",
+      "start": 79.053,
+      "end": 79.471
+    },
+    {
+      "word": "que",
+      "start": 79.517,
+      "end": 79.621
+    },
+    {
+      "word": "o",
+      "start": 79.668,
+      "end": 79.691
+    },
+    {
+      "word": "olfato",
+      "start": 79.761,
+      "end": 80.306
+    },
+    {
+      "word": "da",
+      "start": 80.364,
+      "end": 80.446
+    },
+    {
+      "word": "mulher",
+      "start": 80.492,
+      "end": 80.864
+    },
+    {
+      "word": "muda",
+      "start": 80.945,
+      "end": 81.467
+    },
+    {
+      "word": "ao",
+      "start": 81.537,
+      "end": 81.676
+    },
+    {
+      "word": "longo",
+      "start": 81.723,
+      "end": 81.99
+    },
+    {
+      "word": "do",
+      "start": 82.036,
+      "end": 82.106
+    },
+    {
+      "word": "mês",
+      "start": 82.176,
+      "end": 82.582
+    },
+    {
+      "word": "e",
+      "start": 82.837,
+      "end": 82.965
+    },
+    {
+      "word": "fica",
+      "start": 83.011,
+      "end": 83.255
+    },
+    {
+      "word": "mais",
+      "start": 83.313,
+      "end": 83.511
+    },
+    {
+      "word": "sensível",
+      "start": 83.534,
+      "end": 84.37
+    },
+    {
+      "word": "perto",
+      "start": 84.428,
+      "end": 84.753
+    },
+    {
+      "word": "da",
+      "start": 84.799,
+      "end": 84.904
+    },
+    {
+      "word": "ovulação,",
+      "start": 84.927,
+      "end": 85.624
+    },
+    {
+      "word": "principalmente",
+      "start": 85.658,
+      "end": 86.32
+    },
+    {
+      "word": "pras",
+      "start": 86.378,
+      "end": 86.61
+    },
+    {
+      "word": "notas",
+      "start": 86.68,
+      "end": 87.005
+    },
+    {
+      "word": "de",
+      "start": 87.052,
+      "end": 87.098
+    },
+    {
+      "word": "almíscar,",
+      "start": 87.156,
+      "end": 88.05
+    },
+    {
+      "word": "aquele",
+      "start": 88.236,
+      "end": 88.526
+    },
+    {
+      "word": "cheirinho",
+      "start": 88.561,
+      "end": 88.921
+    },
+    {
+      "word": "de",
+      "start": 88.944,
+      "end": 89.025
+    },
+    {
+      "word": "pele",
+      "start": 89.072,
+      "end": 89.35
+    },
+    {
+      "word": "limpa",
+      "start": 89.408,
+      "end": 89.838
+    },
+    {
+      "word": "que",
+      "start": 89.884,
+      "end": 89.954
+    },
+    {
+      "word": "tá",
+      "start": 90.012,
+      "end": 90.093
+    },
+    {
+      "word": "em",
+      "start": 90.14,
+      "end": 90.198
+    },
+    {
+      "word": "muito",
+      "start": 90.244,
+      "end": 90.581
+    },
+    {
+      "word": "perfume.",
+      "start": 90.616,
+      "end": 91.37
+    },
+    {
+      "word": "Então,",
+      "start": 92.102,
+      "end": 92.508
+    },
+    {
+      "word": "amiga,",
+      "start": 92.531,
+      "end": 93.077
+    },
+    {
+      "word": "se",
+      "start": 93.263,
+      "end": 93.611
+    },
+    {
+      "word": "em",
+      "start": 93.704,
+      "end": 93.867
+    },
+    {
+      "word": "certos",
+      "start": 93.925,
+      "end": 94.424
+    },
+    {
+      "word": "dias",
+      "start": 94.459,
+      "end": 95.028
+    },
+    {
+      "word": "o",
+      "start": 95.19,
+      "end": 95.318
+    },
+    {
+      "word": "perfume",
+      "start": 95.388,
+      "end": 95.864
+    },
+    {
+      "word": "do",
+      "start": 95.91,
+      "end": 95.98
+    },
+    {
+      "word": "bói",
+      "start": 96.049,
+      "end": 96.386
+    },
+    {
+      "word": "parece",
+      "start": 96.456,
+      "end": 96.85
+    },
+    {
+      "word": "forte",
+      "start": 96.978,
+      "end": 97.442
+    },
+    {
+      "word": "demais,",
+      "start": 97.501,
+      "end": 98.104
+    },
+    {
+      "word": "talvez",
+      "start": 98.139,
+      "end": 98.453
+    },
+    {
+      "word": "ele",
+      "start": 98.511,
+      "end": 98.627
+    },
+    {
+      "word": "nem",
+      "start": 98.685,
+      "end": 98.812
+    },
+    {
+      "word": "tenha",
+      "start": 98.871,
+      "end": 99.079
+    },
+    {
+      "word": "exagerado,",
+      "start": 99.126,
+      "end": 100.194
+    },
+    {
+      "word": "é",
+      "start": 100.53,
+      "end": 100.577
+    },
+    {
+      "word": "você",
+      "start": 100.647,
+      "end": 100.844
+    },
+    {
+      "word": "que",
+      "start": 100.925,
+      "end": 100.995
+    },
+    {
+      "word": "tá",
+      "start": 101.041,
+      "end": 101.134
+    },
+    {
+      "word": "no",
+      "start": 101.192,
+      "end": 101.25
+    },
+    {
+      "word": "modo",
+      "start": 101.297,
+      "end": 101.552
+    },
+    {
+      "word": "agá-dê,",
+      "start": 101.575,
+      "end": 102.353
+    },
+    {
+      "word": "e",
+      "start": 102.643,
+      "end": 102.771
+    },
+    {
+      "word": "isso",
+      "start": 102.794,
+      "end": 102.98
+    },
+    {
+      "word": "explica",
+      "start": 103.003,
+      "end": 103.375
+    },
+    {
+      "word": "muita",
+      "start": 103.421,
+      "end": 103.665
+    },
+    {
+      "word": "coisa,",
+      "start": 103.746,
+      "end": 104.153
+    },
+    {
+      "word": "tipo",
+      "start": 104.176,
+      "end": 104.397
+    },
+    {
+      "word": "quando",
+      "start": 104.443,
+      "end": 104.606
+    },
+    {
+      "word": "você",
+      "start": 104.64,
+      "end": 104.815
+    },
+    {
+      "word": "pergunta",
+      "start": 104.884,
+      "end": 105.302
+    },
+    {
+      "word": "\"tá",
+      "start": 105.325,
+      "end": 105.465
+    },
+    {
+      "word": "sentindo",
+      "start": 105.534,
+      "end": 105.917
+    },
+    {
+      "word": "esse",
+      "start": 105.941,
+      "end": 106.126
+    },
+    {
+      "word": "cheiro?\"",
+      "start": 106.173,
+      "end": 106.568
+    },
+    {
+      "word": "e",
+      "start": 106.626,
+      "end": 106.649
+    },
+    {
+      "word": "ele",
+      "start": 106.672,
+      "end": 106.8
+    },
+    {
+      "word": "responde",
+      "start": 106.835,
+      "end": 107.415
+    },
+    {
+      "word": "\"que",
+      "start": 107.636,
+      "end": 108.019
+    },
+    {
+      "word": "cheiro?\".",
+      "start": 108.089,
+      "end": 108.739
+    },
+    {
+      "word": "Calma,",
+      "start": 109.075,
+      "end": 109.784
+    },
+    {
+      "word": "que",
+      "start": 109.865,
+      "end": 109.981
+    },
+    {
+      "word": "ele",
+      "start": 110.004,
+      "end": 110.144
+    },
+    {
+      "word": "não",
+      "start": 110.19,
+      "end": 110.294
+    },
+    {
+      "word": "tá",
+      "start": 110.341,
+      "end": 110.434
+    },
+    {
+      "word": "te",
+      "start": 110.503,
+      "end": 110.561
+    },
+    {
+      "word": "ignorando,",
+      "start": 110.596,
+      "end": 111.316
+    },
+    {
+      "word": "ele",
+      "start": 111.374,
+      "end": 111.572
+    },
+    {
+      "word": "só",
+      "start": 111.618,
+      "end": 111.734
+    },
+    {
+      "word": "veio",
+      "start": 111.804,
+      "end": 112.024
+    },
+    {
+      "word": "com",
+      "start": 112.059,
+      "end": 112.187
+    },
+    {
+      "word": "menos",
+      "start": 112.222,
+      "end": 112.454
+    },
+    {
+      "word": "equipamento",
+      "start": 112.5,
+      "end": 113.139
+    },
+    {
+      "word": "mesmo,",
+      "start": 113.197,
+      "end": 113.708
+    },
+    {
+      "word": "enquanto",
+      "start": 113.998,
+      "end": 114.416
+    },
+    {
+      "word": "você",
+      "start": 114.463,
+      "end": 114.672
+    },
+    {
+      "word": "percebe",
+      "start": 114.799,
+      "end": 115.403
+    },
+    {
+      "word": "a",
+      "start": 115.438,
+      "end": 115.461
+    },
+    {
+      "word": "nota",
+      "start": 115.542,
+      "end": 115.833
+    },
+    {
+      "word": "que",
+      "start": 115.879,
+      "end": 115.984
+    },
+    {
+      "word": "muda",
+      "start": 116.042,
+      "end": 116.309
+    },
+    {
+      "word": "depois",
+      "start": 116.355,
+      "end": 116.715
+    },
+    {
+      "word": "de",
+      "start": 116.761,
+      "end": 116.82
+    },
+    {
+      "word": "uma",
+      "start": 116.866,
+      "end": 117.11
+    },
+    {
+      "word": "hora",
+      "start": 117.168,
+      "end": 117.493
+    },
+    {
+      "word": "e",
+      "start": 117.516,
+      "end": 117.539
+    },
+    {
+      "word": "sabe",
+      "start": 117.597,
+      "end": 117.899
+    },
+    {
+      "word": "na",
+      "start": 117.934,
+      "end": 118.05
+    },
+    {
+      "word": "hora",
+      "start": 118.108,
+      "end": 118.282
+    },
+    {
+      "word": "quando",
+      "start": 118.329,
+      "end": 118.538
+    },
+    {
+      "word": "o",
+      "start": 118.561,
+      "end": 118.584
+    },
+    {
+      "word": "cheiro",
+      "start": 118.631,
+      "end": 118.921
+    },
+    {
+      "word": "não",
+      "start": 118.967,
+      "end": 119.083
+    },
+    {
+      "word": "é",
+      "start": 119.153,
+      "end": 119.188
+    },
+    {
+      "word": "dele,",
+      "start": 119.281,
+      "end": 119.815
+    },
+    {
+      "word": "e",
+      "start": 119.873,
+      "end": 120.035
+    },
+    {
+      "word": "aí,",
+      "start": 120.07,
+      "end": 120.244
+    },
+    {
+      "word": "querido,",
+      "start": 120.268,
+      "end": 120.639
+    },
+    {
+      "word": "pode",
+      "start": 120.674,
+      "end": 120.941
+    },
+    {
+      "word": "ir",
+      "start": 120.964,
+      "end": 121.011
+    },
+    {
+      "word": "se",
+      "start": 121.069,
+      "end": 121.162
+    },
+    {
+      "word": "explicando.",
+      "start": 121.196,
+      "end": 121.94
+    },
+    {
+      "word": "Por",
+      "start": 122.23,
+      "end": 122.404
+    },
+    {
+      "word": "isso",
+      "start": 122.45,
+      "end": 122.601
+    },
+    {
+      "word": "a",
+      "start": 122.625,
+      "end": 122.648
+    },
+    {
+      "word": "gente",
+      "start": 122.694,
+      "end": 122.915
+    },
+    {
+      "word": "tem",
+      "start": 122.95,
+      "end": 123.089
+    },
+    {
+      "word": "todo",
+      "start": 123.147,
+      "end": 123.391
+    },
+    {
+      "word": "o",
+      "start": 123.414,
+      "end": 123.437
+    },
+    {
+      "word": "direito",
+      "start": 123.495,
+      "end": 123.878
+    },
+    {
+      "word": "de",
+      "start": 123.936,
+      "end": 124.006
+    },
+    {
+      "word": "ter",
+      "start": 124.064,
+      "end": 124.192
+    },
+    {
+      "word": "mais",
+      "start": 124.25,
+      "end": 124.447
+    },
+    {
+      "word": "perfume",
+      "start": 124.529,
+      "end": 125.016
+    },
+    {
+      "word": "que",
+      "start": 125.063,
+      "end": 125.202
+    },
+    {
+      "word": "ele,",
+      "start": 125.33,
+      "end": 125.724
+    },
+    {
+      "word": "porque",
+      "start": 125.91,
+      "end": 126.154
+    },
+    {
+      "word": "nariz",
+      "start": 126.2,
+      "end": 126.467
+    },
+    {
+      "word": "prêmium",
+      "start": 126.56,
+      "end": 126.943
+    },
+    {
+      "word": "não",
+      "start": 127.001,
+      "end": 127.164
+    },
+    {
+      "word": "se",
+      "start": 127.21,
+      "end": 127.292
+    },
+    {
+      "word": "contenta",
+      "start": 127.35,
+      "end": 127.826
+    },
+    {
+      "word": "com",
+      "start": 127.872,
+      "end": 128
+    },
+    {
+      "word": "um",
+      "start": 128.058,
+      "end": 128.116
+    },
+    {
+      "word": "perfume",
+      "start": 128.174,
+      "end": 128.673
+    },
+    {
+      "word": "só,",
+      "start": 128.731,
+      "end": 129.172
+    },
+    {
+      "word": "e",
+      "start": 129.358,
+      "end": 129.486
+    },
+    {
+      "word": "da",
+      "start": 129.544,
+      "end": 129.637
+    },
+    {
+      "word": "próxima",
+      "start": 129.683,
+      "end": 130.043
+    },
+    {
+      "word": "vez",
+      "start": 130.09,
+      "end": 130.24
+    },
+    {
+      "word": "que",
+      "start": 130.31,
+      "end": 130.391
+    },
+    {
+      "word": "reclamarem",
+      "start": 130.426,
+      "end": 130.995
+    },
+    {
+      "word": "da",
+      "start": 131.042,
+      "end": 131.111
+    },
+    {
+      "word": "sua",
+      "start": 131.146,
+      "end": 131.274
+    },
+    {
+      "word": "coleção,",
+      "start": 131.309,
+      "end": 132.063
+    },
+    {
+      "word": "explica",
+      "start": 132.319,
+      "end": 132.795
+    },
+    {
+      "word": "que",
+      "start": 132.853,
+      "end": 132.957
+    },
+    {
+      "word": "são",
+      "start": 133.015,
+      "end": 133.189
+    },
+    {
+      "word": "quase",
+      "start": 133.236,
+      "end": 133.503
+    },
+    {
+      "word": "cinquenta",
+      "start": 133.549,
+      "end": 133.944
+    },
+    {
+      "word": "por",
+      "start": 133.99,
+      "end": 134.118
+    },
+    {
+      "word": "cento",
+      "start": 134.153,
+      "end": 134.467
+    },
+    {
+      "word": "mais",
+      "start": 134.525,
+      "end": 134.699
+    },
+    {
+      "word": "neurônios",
+      "start": 134.745,
+      "end": 135.221
+    },
+    {
+      "word": "pedindo",
+      "start": 135.279,
+      "end": 135.616
+    },
+    {
+      "word": "variedade,",
+      "start": 135.662,
+      "end": 136.463
+    },
+    {
+      "word": "e",
+      "start": 136.719,
+      "end": 136.858
+    },
+    {
+      "word": "quem",
+      "start": 136.928,
+      "end": 137.09
+    },
+    {
+      "word": "não",
+      "start": 137.114,
+      "end": 137.218
+    },
+    {
+      "word": "gostar",
+      "start": 137.265,
+      "end": 137.694
+    },
+    {
+      "word": "vai",
+      "start": 137.764,
+      "end": 137.88
+    },
+    {
+      "word": "reclamar",
+      "start": 137.903,
+      "end": 138.379
+    },
+    {
+      "word": "com",
+      "start": 138.449,
+      "end": 138.576
+    },
+    {
+      "word": "a",
+      "start": 138.646,
+      "end": 138.669
+    },
+    {
+      "word": "u-éfe-érre-jóta.",
+      "start": 138.751,
+      "end": 140.388
+    },
+    {
+      "word": "E",
+      "start": 140.922,
+      "end": 141.084
+    },
+    {
+      "word": "homem,",
+      "start": 141.177,
+      "end": 141.432
+    },
+    {
+      "word": "não",
+      "start": 141.456,
+      "end": 141.572
+    },
+    {
+      "word": "fica",
+      "start": 141.618,
+      "end": 141.85
+    },
+    {
+      "word": "triste",
+      "start": 141.885,
+      "end": 142.164
+    },
+    {
+      "word": "não,",
+      "start": 142.245,
+      "end": 142.454
+    },
+    {
+      "word": "tá?",
+      "start": 142.501,
+      "end": 142.861
+    },
+    {
+      "word": "Porque",
+      "start": 143.081,
+      "end": 143.441
+    },
+    {
+      "word": "isso",
+      "start": 143.476,
+      "end": 143.662
+    },
+    {
+      "word": "só",
+      "start": 143.708,
+      "end": 143.813
+    },
+    {
+      "word": "quer",
+      "start": 143.882,
+      "end": 144.022
+    },
+    {
+      "word": "dizer",
+      "start": 144.056,
+      "end": 144.416
+    },
+    {
+      "word": "que",
+      "start": 144.509,
+      "end": 144.614
+    },
+    {
+      "word": "ela",
+      "start": 144.637,
+      "end": 144.753
+    },
+    {
+      "word": "vai",
+      "start": 144.799,
+      "end": 144.915
+    },
+    {
+      "word": "notar",
+      "start": 144.95,
+      "end": 145.275
+    },
+    {
+      "word": "tudo,",
+      "start": 145.357,
+      "end": 145.891
+    },
+    {
+      "word": "então",
+      "start": 146.146,
+      "end": 146.715
+    },
+    {
+      "word": "escolhe",
+      "start": 146.773,
+      "end": 147.179
+    },
+    {
+      "word": "bem",
+      "start": 147.249,
+      "end": 147.47
+    },
+    {
+      "word": "o",
+      "start": 147.516,
+      "end": 147.539
+    },
+    {
+      "word": "seu",
+      "start": 147.586,
+      "end": 147.713
+    },
+    {
+      "word": "perfume",
+      "start": 147.76,
+      "end": 148.41
+    },
+    {
+      "word": "e",
+      "start": 148.457,
+      "end": 148.584
+    },
+    {
+      "word": "já",
+      "start": 148.654,
+      "end": 148.758
+    },
+    {
+      "word": "comenta",
+      "start": 148.828,
+      "end": 149.281
+    },
+    {
+      "word": "aqui",
+      "start": 149.304,
+      "end": 149.513
+    },
+    {
+      "word": "embaixo:",
+      "start": 149.536,
+      "end": 150.198
+    },
+    {
+      "word": "na",
+      "start": 150.535,
+      "end": 150.639
+    },
+    {
+      "word": "sua",
+      "start": 150.686,
+      "end": 150.848
+    },
+    {
+      "word": "casa,",
+      "start": 150.906,
+      "end": 151.452
+    },
+    {
+      "word": "quem",
+      "start": 151.58,
+      "end": 151.742
+    },
+    {
+      "word": "tem",
+      "start": 151.8,
+      "end": 151.928
+    },
+    {
+      "word": "o",
+      "start": 151.974,
+      "end": 151.998
+    },
+    {
+      "word": "melhor",
+      "start": 152.032,
+      "end": 152.311
+    },
+    {
+      "word": "nariz?",
+      "start": 152.357,
+      "end": 153.112
+    }
+  ]
+}

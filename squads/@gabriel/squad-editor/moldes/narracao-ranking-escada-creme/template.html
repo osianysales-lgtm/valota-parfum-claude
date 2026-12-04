@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MB;src:url(fontes/Montserrat-Black.ttf)}
+@font-face{font-family:MX;src:url(fontes/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:MV;src:url(fontes/Montserrat-VariableFont_wght.ttf)}
+@font-face{font-family:GB;src:url(fontes/GothamBlack.otf)}
+@font-face{font-family:AN;src:url(fontes/Anton-Regular.ttf)}
+:root{--pet:#0F2E33;--noite:#0A1F23;--luz:#1A4A52;--amb:#D49A4E;--cre:#F2E8D8;--ama:#FFC93C;--verde:#5BE35B}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cre)}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 1100px at 60% 45%,#FBF5EA 0%,var(--cre) 55%,#E6D6BC 100%)}
+#moldura{position:absolute;inset:34px;border:3px solid var(--amb);border-radius:26px;opacity:.55}
+/* título fixo = texto da referência */
+#tit{position:absolute;left:96px;top:262px;width:640px}
+#tit div{font-family:MV;font-weight:700;font-size:78px;line-height:1.04;color:var(--pet);letter-spacing:-.5px}
+#grife{position:absolute;left:770px;top:226px;width:210px;height:236px;border-radius:22px;background:#fff;box-shadow:0 18px 36px rgba(10,31,35,.25);overflow:hidden;display:flex;align-items:center;justify-content:center}
+#grife img{max-width:92%;max-height:92%}
+/* rodada (letra verde itálica da referência) */
+#rod{position:absolute;left:0;right:0;top:492px;text-align:center;height:110px}
+#rod span{position:absolute;left:0;right:0;font-family:AN;font-size:92px;line-height:1;letter-spacing:1px;color:var(--verde);
+ -webkit-text-stroke:5px var(--noite);paint-order:stroke fill;transform:skewX(-11deg);text-shadow:0 6px 0 rgba(10,31,35,.35);opacity:0}
+/* escada */
+.deg{position:absolute;left:66px;width:96px;font-family:GB;font-size:66px;color:var(--pet);text-align:right;line-height:1}
+.deg sup{font-size:40px;vertical-align:top;margin-left:2px}
+.card{position:absolute;left:176px;width:290px;height:174px;border-radius:24px;background:radial-gradient(circle at 50% 40%,var(--luz),var(--pet) 75%);
+ box-shadow:0 14px 30px rgba(10,31,35,.3);overflow:visible;border:4px solid transparent}
+.card .q{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:GB;font-size:84px;color:rgba(242,232,216,.35)}
+.card .fr{position:absolute;inset:12px 10px;display:flex;align-items:center;justify-content:center;opacity:0}
+.card .fr img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.card .cor{position:absolute;right:-18px;top:-22px;font-size:46px;opacity:0;font-family:'Apple Color Emoji'}
+.card .tr{position:absolute;left:-30px;top:-40px;font-size:70px;opacity:0;font-family:'Apple Color Emoji'}
+/* palco da direita */
+#palco{position:absolute;left:500px;top:640px;width:520px;height:700px}
+.sp{position:absolute;inset:0;opacity:0}
+.sp .fr{position:absolute;left:30px;top:30px;width:460px;height:470px;display:flex;align-items:flex-end;justify-content:center}
+.sp .fr img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 24px 26px rgba(10,31,35,.4))}
+.sp .glow{position:absolute;left:50%;top:55%;width:120%;height:100%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(212,154,78,.5),rgba(212,154,78,.14) 55%,rgba(212,154,78,0));z-index:-1}
+.sp .pos{position:absolute;left:0;top:0;width:118px;height:118px;border-radius:50%;background:var(--pet);color:var(--ama);font-family:GB;font-size:64px;display:flex;align-items:center;justify-content:center;padding-top:6px;box-shadow:0 12px 26px rgba(10,31,35,.35)}
+.sp .pos sup{font-size:34px;vertical-align:top}
+.sp .nm{position:absolute;left:-10px;right:-10px;top:520px;text-align:center}
+.sp .nm b{display:inline-block;font-family:GB;color:var(--pet);font-size:54px;line-height:1.02;letter-spacing:1px;text-shadow:0 4px 0 rgba(212,154,78,.45)}
+.sp .nm i{display:block;font-style:normal;font-family:MX;font-size:34px;color:var(--pet);letter-spacing:6px;margin-top:8px}
+#pref{position:absolute;left:500px;width:520px;top:1278px;text-align:center;opacity:0}
+#pref span{display:inline-block;font-family:MX;font-size:40px;color:var(--pet);background:var(--ama);padding:12px 30px 10px;border-radius:999px;box-shadow:0 10px 26px rgba(212,154,78,.45)}
+/* gancho: grife grande no palco */
+#gk{position:absolute;left:530px;top:680px;width:460px;height:560px;opacity:0}
+#gk .c{position:absolute;inset:0;border-radius:30px;background:#fff;box-shadow:0 26px 60px rgba(10,31,35,.3);display:flex;align-items:center;justify-content:center;overflow:hidden}
+#gk img{max-width:90%;max-height:92%}
+/* CTA */
+#cta{position:absolute;left:480px;top:640px;width:560px;height:700px;opacity:0;text-align:center}
+#cta .pr{display:inline-block;margin-top:10px;padding:14px;background:#fff;border-radius:24px;box-shadow:0 22px 50px rgba(10,31,35,.32)}
+#cta .pr img{width:470px;display:block;border-radius:14px}
+#cta .lk{display:inline-block;margin-top:34px;font-family:GB;font-size:60px;color:var(--pet);background:var(--ama);padding:16px 36px 10px;border-radius:999px;box-shadow:0 12px 30px rgba(212,154,78,.45)}
+#cta .sl{display:inline-block;margin-top:28px;font-family:MX;font-size:38px;line-height:1.25;color:var(--cre);background:var(--pet);padding:14px 30px 12px;border-radius:26px}
+/* placar final */
+#fin{position:absolute;left:490px;top:640px;width:550px;height:700px;opacity:0}
+.ln{position:absolute;left:0;right:0;height:200px;border-radius:26px;background:rgba(255,255,255,.55);box-shadow:0 12px 28px rgba(10,31,35,.16);opacity:0}
+.ln .rn{position:absolute;left:24px;top:22px;font-family:AN;font-size:52px;color:var(--verde);-webkit-text-stroke:4px var(--noite);paint-order:stroke fill;transform:skewX(-11deg);transform-origin:left}
+.ln .nmf{position:absolute;left:28px;top:110px;font-family:GB;font-size:44px;color:var(--pet)}
+.ln .ff{position:absolute;right:20px;top:14px;width:150px;height:172px;display:flex;align-items:center;justify-content:center}
+.ln .ff img{max-width:100%;max-height:100%;filter:drop-shadow(0 10px 12px rgba(10,31,35,.4))}
+.ln .tr{position:absolute;right:-16px;top:-30px;font-size:68px;font-family:'Apple Color Emoji';opacity:0}
+/* legenda */
+#leg{position:absolute;left:90px;right:90px;top:1418px;height:160px;display:flex;align-items:center;justify-content:center;text-align:center}
+#leg .cx{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:10px 14px}
+#leg span{font-family:MX;font-size:60px;color:var(--pet);margin:0 9px;display:inline-block;text-transform:uppercase;letter-spacing:.5px;padding:0 8px;border-radius:10px}
+#leg span.h{background:var(--amb);color:var(--noite)}
+</style></head><body>
+<div id="bg"></div><div id="moldura"></div>
+<div id="tit"><div>Ranking de</div><div>inspirados</div></div>
+<div id="grife"><img></div>
+<div id="rod"></div>
+<div id="escada"></div>
+<div id="palco"></div>
+<div id="pref"><span>MEU PREFERIDO ❤️</span></div>
+<div id="gk"><div class="c"><img></div></div>
+<div id="cta"><div class="pr"><img src="grupo-whatsapp.png"></div><br><span class="lk">LINK NA BIO</span><br><span class="sl">SEM ÁRABE FALSO,<br>SEM OFERTA FALSA</span></div>
+<div id="fin"></div>
+<div id="leg"><div class="cx"></div></div>
+<script>
+/*DADOS*/
+const D=window.D,$=s=>document.querySelector(s);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=p=>1-Math.pow(1-p,3),eb=p=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+function add(par,html){const w=document.createElement('div');w.innerHTML=html.trim();const e=w.firstChild;par.appendChild(e);return e}
+function pop(e,t0,t,{d=0.32,s0=0.8,y=0,x=0,fim=null,base=''}={}){const g=cl((t-t0)/d);const o=fim==null?1:1-cl((t-fim)/0.25);
+ e.style.opacity=(t<t0?0:eo(g)*o).toFixed(3);e.style.transform=`${base} translate(${(x*(1-eo(g))).toFixed(1)}px,${(y*(1-eo(g))).toFixed(1)}px) scale(${(s0+(1-s0)*eb(g)).toFixed(3)})`;return g}
+document.querySelector('#grife img').src=D.GRIFE.card;document.querySelector('#gk img').src=D.GRIFE.card;
+// rodadas
+const RS=D.RODADAS.map(r=>add($('#rod'),`<span>${r.nome}</span>`));
+// escada 1º no topo → 4º embaixo
+const Y0=640,PASSO=196;
+const SLOT={};[1,2,3,4].forEach(p=>{const y=Y0+(p-1)*PASSO;
+ add($('#escada'),`<div class="deg" style="top:${y+46}px">${p}<sup>º</sup></div>`);
+ const c=add($('#escada'),`<div class="card" style="top:${y}px"><div class="q">?</div><div class="fr"><img></div><div class="cor">❤️</div><div class="tr">🏆</div></div>`);
+ SLOT[p]={c,q:c.querySelector('.q'),fr:c.querySelector('.fr'),img:c.querySelector('.fr img'),cor:c.querySelector('.cor'),tr:c.querySelector('.tr')}});
+// palco: 1 cena por item de cada rodada
+const SP=[];D.RODADAS.forEach((r,ri)=>r.itens.forEach((it,ii)=>{const P=D.PERF[it.k];
+ const e=add($('#palco'),`<div class="sp"><div class="fr"><div class="glow"></div><img src="${P.img}"></div><div class="pos">${it.pos}<sup>º</sup></div><div class="nm"><b>${P.nome}</b><i>${P.marca}</i></div></div>`);
+ const fim=ii<r.itens.length-1?r.itens[ii+1].t:r.t1;SP.push({e,t0:it.t,t1:fim,pos:it.pos,k:it.k,ri})}));
+// placar final
+const LN=D.FINAL.linhas.map(([rn,k],i)=>add($('#fin'),`<div class="ln" style="top:${i*228}px"><div class="rn">${rn}</div><div class="nmf">${D.PERF[k].nome}</div><div class="ff"><img src="${D.PERF[k].img}"></div>${k==='hawas'?'<div class="tr">🏆</div>':''}</div>`));
+// encolhe nome comprido do palco pra caber em 540 px
+let ajustado=false;function ajustar(){if(ajustado||!document.fonts||document.fonts.status!=='loaded')return;ajustado=true;
+ document.querySelectorAll('.sp .nm b').forEach(b=>{let fs=54;while(b.scrollWidth>540&&fs>34){fs-=2;b.style.fontSize=fs+'px'}if(b.scrollWidth>540){b.style.whiteSpace='normal';b.style.width='540px'}});
+ document.querySelectorAll('.ln .nmf').forEach(b=>{let fs=44;while(b.scrollWidth>350&&fs>30){fs-=2;b.style.fontSize=fs+'px'}})}
+const leg=$('#leg'),cx=leg.querySelector('.cx');let legAtual=-1;
+window.render=function(t){ajustar();
+ const R=D.RODADAS;
+ // rodada atual (a do CTA continua mostrando FIXAÇÃO na escada; o título da rodada some no CTA e no final)
+ let ri=-1;R.forEach((r,i)=>{if(t>=r.t0)ri=i});
+ RS.forEach((s,i)=>{if(i===ri&&t<R[i].t1){pop(s,R[i].t0,t,{s0:1.4,d:.28,base:'skewX(-11deg)'})}else s.style.opacity=0});
+ // escada: cada slot mostra o perfume da rodada vigente (ou da última rodada, durante CTA/final)
+ [1,2,3,4].forEach(p=>{const S=SLOT[p];let k=null,tp=null;
+   if(ri>=0){const it=R[ri].itens.find(x=>x.pos===p);if(t>=it.t){k=it.k;tp=it.t}}
+   const troca=ri>0?cl((t-R[ri].t0)/0.3):1;
+   if(k){S.img.src=D.PERF[k].img;const g=pop(S.fr,tp,t,{s0:.5,x:200});S.q.style.opacity=(0.0).toFixed(2);
+     S.c.style.borderColor=p===1&&t>=tp?'var(--ama)':'transparent';
+     S.c.style.boxShadow=p===1&&t>=tp?`0 0 ${(20+8*Math.sin(t*4)).toFixed(1)}px rgba(255,201,60,.7),0 14px 30px rgba(10,31,35,.3)`:'0 14px 30px rgba(10,31,35,.3)'}
+   else{S.fr.style.opacity=0;S.q.style.opacity=(ri>0?troca:1).toFixed(2);S.c.style.borderColor='transparent';S.c.style.boxShadow='0 14px 30px rgba(10,31,35,.3)'}
+   S.cor.style.opacity=(k==='hawas'&&t>=D.PREFERIDO)?1:0;
+   S.tr.style.opacity=(p===1&&k==='hawas'&&t>=D.FINAL.t_levou)?cl((t-D.FINAL.t_levou)/0.25).toFixed(2):0;
+   if(p===1&&t>=D.FINAL.t_levou){const g=cl((t-D.FINAL.t_levou)/0.4);S.tr.style.transform=`scale(${(0.4+0.6*eb(g)).toFixed(3)}) rotate(${(-12*(1-g)).toFixed(1)}deg)`}});
+ // palco
+ const gkOn=R.length&&t<R[0].itens[0].t;pop($('#gk'),0,t,{s0:.85,y:40,fim:R[0].itens[0].t-0.25});if(!gkOn&&t>R[0].itens[0].t)$('#gk').style.opacity=0;
+ SP.forEach(s=>{if(t>=s.t0-0.05&&t<s.t1){pop(s.e,s.t0,t,{s0:.8,y:50,fim:s.t1-0.2});const gl=s.e.querySelector('.glow');gl.style.opacity=(0.7+0.3*Math.sin((t-s.t0)*4)).toFixed(2)}else s.e.style.opacity=0});
+ // meu preferido: entra no "preferido" e fica enquanto o Hawas estiver no palco nessa rodada
+ const spH=SP.find(s=>s.k==='hawas'&&s.t0<=D.PREFERIDO&&D.PREFERIDO<s.t1);
+ if(spH&&t>=D.PREFERIDO&&t<spH.t1)pop($('#pref'),D.PREFERIDO,t,{s0:.6,fim:spH.t1-0.2});else $('#pref').style.opacity=0;
+ // CTA
+ const C=D.CTA,ctaFim=R[2].t0;if(t>=C.t0&&t<ctaFim){$('#cta').style.opacity=(cl((t-C.t0)/0.3)*(1-cl((t-(ctaFim-0.25))/0.25))).toFixed(3);
+   pop($('#cta .pr'),C.t0,t,{s0:.8,y:40});pop($('#cta .lk'),C.t_link,t,{s0:.6});pop($('#cta .sl'),C.t_slogan,t,{s0:.7})}else $('#cta').style.opacity=0;
+ // final
+ const F=D.FINAL;if(t>=F.t0){$('#fin').style.opacity=cl((t-F.t0)/0.3).toFixed(3);
+   LN.forEach((l,i)=>{pop(l,F.t0+0.15*i,t,{s0:.85,x:120});const tr=l.querySelector('.tr');if(tr){const tt=F.t_levou;
+     const g=cl((t-tt)/0.35);tr.style.opacity=(t>=tt?g:0).toFixed(2);tr.style.transform=`scale(${(0.4+0.6*eb(g)).toFixed(3)})`}})}else $('#fin').style.opacity=0;
+ // legenda
+ let gi=-1;for(let i=0;i<D.LEG.length;i++){if(t>=D.LEG[i].t0&&t<D.LEG[i].t1){gi=i;break}}
+ if(gi!==legAtual){legAtual=gi;cx.innerHTML=gi<0?'':D.LEG[gi].p.map(w=>`<span class="${w.h?'h':''}">${w.w}</span>`).join('')}
+ leg.style.opacity=gi>=0&&t<D.FALA_FIM+0.1?1:0;
+};
+</script></body></html>
